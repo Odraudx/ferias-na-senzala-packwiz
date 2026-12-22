@@ -1,0 +1,11 @@
+	[Compatibility.vampirism]
+		enable_compat_vampirism = true
+
+	[Compatibility.evilcraft]
+		enable_compat_evilcraft = true
+
+	[Compatibility.ctov]
+		enable_compat_ctov = true
+
+	[Compatibility.guardvillagers]
+		enable_compat_guardvillagers = true

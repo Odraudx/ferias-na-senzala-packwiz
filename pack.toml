@@ -1,0 +1,13 @@
+name = "Férias na Senzala"
+author = "Odraudx"
+version = "1.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "e859d6a73f83917ae6d9b519128240e7e187a6c6457de24b7dc8a9e2bae2a88b"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.266"

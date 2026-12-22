@@ -1,0 +1,1385 @@
+{
+	"chapters/basic_tools.snbt": {
+		quest.5CD65553EF60029B.quest_desc: {
+			new: [""]
+			old: ["The Skyseeker's Pickaxe teleports blocks mined straight into the player's inventory."]
+		}
+	}
+	"chapters/eternal_starlight.snbt": {
+		quest.0576C32B0FB360B0.quest_desc: {
+			new: [
+				"The &l&9Lunar Monstrosity&r has 200 &4Hearts&r and will only take 1 damage from each hit unless you use Fire. \\n\\nIt has a few attacks including Ground Spikes, Projectiles, and Exploding Tangled Heads! \\n\\nWhen you kill it, it will drop Arrows, Ingots, Tangled Skulls, &9Tenacious Petals&r, &5Tenacious Vines&r, &9Soul Dew&r, and a chance at a rare Weapon!"
+				"{image:atm:textures/questpics/eternal/starlight_lunar.png width:100 height:125 align:center}"
+			]
+			old: [
+				"The Lunar Monstrosity has 200 Hearts and will only take 1 damage from each hit unless you use Fire. \\n\\nIt has a few attacks including Ground Spikes, Projectiles, and Exploding Tangled Heads! \\n\\nWhen you kill it, it will drop Arrows, Ingots, Tangled Skulls, Tenacious Petals, Trapped Souls, and a chance at a rare Weapon!"
+				"{image:atm:textures/questpics/eternal/starlight_lunar.png width:100 height:125 align:center}"
+			]
+		}
+		quest.5244B2D6B5FA0487.title: {
+			new: "&5Crystallized Desert"
+			old: "Crystallized Desert"
+		}
+		quest.636848ED1115A0B3.quest_desc: {
+			new: [
+				"&8Ratlins&r are peaceful Mobs that can spawn on the Surface. \\n\\nOn death they will drop Ratlin Meat, Leather, and Cave Moss. \\n\\nThe latter which can be used to Breed them together!"
+				"{image:atm:textures/questpics/eternal/starlight_rat.png width:100 height:100 align:center}"
+			]
+			old: [
+				"Ratlins are peaceful Mobs that can spawn on the Surface. \\n\\nOn death they will drop Ratlin Meat, Leather, and Cave Moss. \\n\\nThe latter which can be used to Breed them together!"
+				"{image:atm:textures/questpics/eternal/starlight_rat.png width:100 height:100 align:center}"
+			]
+		}
+		quest.4A5EA948F5DCEB73.quest_desc: {
+			new: ["&7Deepsilver&r used to be called Swamp Silver and only Spawned in &9Dark Swamps&r. \\n\\nNow it is found everywhere underground... that is probably why they changed the name!"]
+			old: ["Swamp Silver can be rarely found within the Nightfall Mud. \\n\\nIt can be used to craft Armor and Tools!"]
+		}
+		quest.17EC65B33AC5F0B4.quest_desc: {
+			new: [
+				"&8Thirst Walkers&r are neutral Mobs that spawn on the surface of the &5Crystallized Deserts&r. \\n\\nWhen aggro-ed they will hit you and give you Hunger. \\n\\nThey have 20 &4Hearts&r and can drop &8Tooth of Hunger&r on death."
+				"{image:atm:textures/questpics/eternal/starlight_thirst.png width:100 height:125 align:center}"
+			]
+			old: [
+				"Thirst Walkers are neutral Mobs that spawn on the surface of the Crystallized Deserts. \\n\\nWhen aggro-ed they will hit you and give you Hunger. \\n\\nThey have 20 Hearts and can drop Tooth of Hunger on death."
+				"{image:atm:textures/questpics/eternal/starlight_thirst.png width:100 height:125 align:center}"
+			]
+		}
+		quest.2E29DC243E8AD61E.quest_desc: {
+			new: [
+				"&9Shimmer Lacewings&r don't do or drop anything, they just add atmosphere. \\n\\nThey also resemble the only bug I tolerate!"
+				"{image:atm:textures/questpics/eternal/starlight_shimmer.png width:150 height:100 align:center}"
+			]
+			old: [
+				"Shimmer Lacewings don't do or drop anything, they just add atmosphere. \\n\\nThey also resemble the only bug I tolerate!"
+				"{image:atm:textures/questpics/eternal/starlight_shimmer.png width:150 height:100 align:center}"
+			]
+		}
+		quest.1533D98B3B2A758E.quest_desc: {
+			new: ["&7Shattered Swords&r can either be dropped from &7Lonestar Skeletons&r or crafted using the dropped &7Blades&r. \\n\\nThe &7Shattered Sword&r is used more like a Trident than a Sword, instead of hitting you'll throw it. Then, you can Right Click to bring back the &7Blade&r like a Loyalty Trident, and Right Click again to reload it if needed."]
+			old: ["Shattered Swords can either be dropped from Lonestar Skeletons or crafted using the dropped Blades. \\n\\nThe Shattered Sword is used more like a Trident than a Sword, instead of hitting you'll throw it. Then, you can Right Click to bring back the Blade like a Loyalty Trident, and Right Click again to reload it if needed."]
+		}
+		quest.40C776497D68367F.quest_desc: {
+			new: ["Vines, &dRed &fand &bBlue Crystal Moss Carpets&r, &3Lunar Berries&r, Cave Moss, and &dRed &fand &bBlue Crystal Roots&r. \\n\\nThese can be used in your Offhand with the Seeking Eye to find the &9Cursed Garden&r."]
+			old: ["Vines, Red and Blue Crystal Moss Carpets, Lunar Berries, Cave Moss, and Red and Blue Crystal Roots. \\n\\nThese can be used in your Offhand with the Seeking Eye to find the Cursed Garden."]
+		}
+		quest.70A82A5D17D558FB.quest_desc: {
+			new: ["The &bEnergy Sword&r can only be dropped from the &b&lStarlight Golem&r. \\n\\nIt works like a normal Sword but with Right Click you can dash at them while swinging it, like Genji from Overwatch! "]
+			old: ["The Energy Sword can only be dropped from the Starlight Golem. \\n\\nIt works like a normal Sword but with Right Click you can dash at them while swinging it, like Genji from Overwatch! "]
+		}
+		quest.252AD9C886DE45C8.title: {
+			new: "&9Twilight Gaze"
+			old: "Twilight Gaze"
+		}
+		quest.7FF77463F2A0E210.quest_desc: {
+			new: ["Nightfall Mud can only be found within the &9Dark Swamps&r. \\n\\nYou can make more Blocks out of it!"]
+			old: ["Nightfall Mud can only be found within the Dark Swamps. \\n\\nYou can make more Blocks out of it!"]
+		}
+		quest.375F0A098589CF29.title: {
+			new: "&bGolem Forge"
+			old: "Golem Forge"
+		}
+		quest.10AB188AC6FB24D3.quest_desc: {
+			new: [
+				"The &b&lStarlight Golem&r has 220 &4Hearts&r and 2 Modes. \\n\\n1st mode is his attack mode, here he can't be damaged instead you'll have to wait for his attacks to go before hitting him. He attacks with Fireballs, Ground Pound, or a devastating Laser Beam! \\n\\nHis 2nd mode is his charging mode; in this one he'll begin taking power from the Energy Blocks which will need to be turned off in order to damage him. \\n\\nOn death he will drop plenty of Ingots and Arrows, &bGolem Steel&r, Forge Armor Trim, and maybe even the Energy Sword!"
+				"{image:atm:textures/questpics/eternal/starlight_golem.png width:150 height:100 align:center}"
+			]
+			old: [
+				"The Starlight Golem has 220 Hearts and 2 Modes. \\n\\n1st mode is his attack mode, here he can't be damaged instead you'll have to wait for his attacks to go before hitting him. He attacks with Fireballs, Ground Pound, or a devastating Laser Beam! \\n\\nHis 2nd mode is his charging mode; in this one he'll begin taking power from the Energy Blocks which will need to be turned off in order to damage him. \\n\\nOn death he will drop plenty of Ingots and Arrows, Golem Steel, Forge Armor Trim, and maybe even the Energy Sword!"
+				"{image:atm:textures/questpics/eternal/starlight_golem.png width:150 height:100 align:center}"
+			]
+		}
+		quest.17D82EEA20D02EC8.quest_desc: {
+			new: ["Lining the &bSea&r floor is &5Dusted Gravel&r. \\n\\nIt can be used as a replacement for normal &7Gravel&r and can rarely drop &5Dusted Shards&r which can make other Blocks!"]
+			old: ["Lining the Sea floor is Dusted Gravel. \\n\\nIt can be used as a replacement for normal Gravel and can rarely drop Dusted Shards which can make other Blocks!"]
+		}
+		quest.63362CC33B39C627.title: {
+			new: "&bStarlit Sea"
+			old: "Starlit Sea"
+		}
+		quest.40786B63E2901D11.quest_desc: {
+			new: [
+				"Let's see how do I describe the &9Cursed Garden&r... it's a big freakin' maze! \\n\\nThere's entrances on each side and you must find your way to the middle where the &9&lLunar Monstrosity&r is!\\n\\nAll around the maze you can find chests full of Loot and &9Tangled&r!"
+				"{image:atm:textures/questpics/eternal/starlight_maze.png width:150 height:150 align:center}"
+			]
+			old: [
+				"Let's see how do I describe the Cursed Garden... it's a big freakin' maze! \\n\\nThere's entrances on each side and you must find your way to the middle where the Lunar Monstrosity is! \\n\\nAll around the maze you can find chests full of Loot and Tangled!"
+				"{image:atm:textures/questpics/eternal/starlight_maze.png width:150 height:150 align:center}"
+			]
+		}
+		quest.6314B892B569A0A5.quest_desc: {
+			new: ["The &9&lStarlight&r! \\n\\nA Dimension where it is constantly &9Dusk&r, and no you can't change that. \\n\\nThere is dozens of Biomes, Mobs, Bosses, and even just Blocks to find! Can you discover them all?"]
+			old: ["The Starlight! \\n\\nA Dimension where it is constantly Dusk, and no you can't change that. \\n\\nThere is dozens of Biomes, Mobs, Bosses, and even just Blocks to find! Can you discover them all?"]
+		}
+		quest.1AB17923F87AE264.quest_desc: {
+			new: [
+				"The Yeti is a name that strikes fear into all those who explore the Cold! An abominable furry creature that lives in the harshest coldest climate eating anything that dare venture there! \\n\\nWell not this Yeti, these ones are cute and friendly! They'd rather roll around than eat you. \\n\\nHeck they don't even fight back and only have 10 &4Hearts&r. \\n\\nOn death they will drop their Fur and String, the former which can be used as a replacement for Wool."
+				"{image:atm:textures/questpics/eternal/starlight_yeti.png width:100 height:100 align:center}"
+			]
+			old: [
+				"The Yeti is a name that strikes fear into all those who explore the Cold! An abominable furry creature that lives in the harshest coldest climate eating anything that dare venture there! \\n\\nWell not this Yeti, these ones are cute and friendly! They'd rather roll around than eat you. \\n\\nHeck they don't even fight back and only have 10 Hearts. \\n\\nOn death they will drop their Fur and String, the former which can be used as a replacement for Wool."
+				"{image:atm:textures/questpics/eternal/starlight_yeti.png width:100 height:100 align:center}"
+			]
+		}
+		quest.68B2D3B985FC1378.quest_desc: {
+			new: [
+				"A bright and beautiful Forest, full of &cTorreya Trees&r and &eVines&r."
+				"{image:atm:textures/questpics/eternal/starlight_torreya.png width:200 height:100 align:center}"
+			]
+			old: [
+				"A bright and beautiful Forest, full of Torreya Trees and Vines."
+				"{image:atm:textures/questpics/eternal/starlight_torreya.png width:200 height:100 align:center}"
+			]
+		}
+		quest.362F4CFD1B8B12B1.quest_desc: {
+			new: ["All living things will die in Ether as if it were Lava. Funny enough you can put it in a Bucket though! \\n\\nThe only way to get it is finding it in the Ether River. \\n\\nWhen Water touches Ether it will form &aThioquartz Blocks&r!"]
+			old: ["All living things will die in Ether as if it were Lava. Funny enough you can put it in a Bucket though! \\n\\nThe only way to get it is finding it in the Ether River. \\n\\nWhen Water touches Ether it will form Thioquartz Blocks!"]
+		}
+		quest.484ABFF266C8791E.quest_desc: {
+			new: ["&eOrbflora&r are plants that grow from the &bSea&r floor. \\n\\nThey can be harvested anytime but if you want the &eOrbflora Lights&r you'll need to wait! \\n\\nWhen they grow to the Sea Level they will flower. After flowering they will grow the &eLight&r!"]
+			old: ["Orbflora are plants that grow from the Sea floor. \\n\\nThey can be harvested anytime but if you want the Orbflora Lights you'll need to wait! \\n\\nWhen they grow to the Sea Level they will flower. After flowering they will grow the Light!"]
+		}
+		quest.03B40AB768FC0161.title: {
+			new: "&3Shimmer River"
+			old: "Shimmer River"
+		}
+		quest.49DC0BD7DC1B893C.title: {
+			new: "&5The Abyss"
+			old: "The Abyss"
+		}
+		quest.6EC289857CDC4969.title: {
+			new: "&bEnts"
+			old: "Ents"
+		}
+		quest.1815A439BA9879B7.quest_desc: {
+			new: [
+				"The &dWarm Shore&r is a pretty boring Biome and is mostly for connecting the &bStarlit Sea&r and land. \\n\\nIt has &dTwilight Sand&r with Stone beneath it. I also found, more than usual, &eSaltpeter&r here."
+				"{image:atm:textures/questpics/eternal/starlight_shore.png width:200 height:100 align:center}"
+			]
+			old: [
+				"The Warm Shore is a pretty boring Biome and is mostly for connecting the Starlit Sea and land. \\n\\nIt has Twilight Sand with Stone beneath it. I also found, more than usual, Saltpeter here."
+				"{image:atm:textures/questpics/eternal/starlight_shore.png width:200 height:100 align:center}"
+			]
+		}
+		quest.29A1E1FF02BD9219.quest_desc: {
+			new: [
+				"A &3Forest&r as blue as the Ocean. \\n\\nThe &3Starlight Forest&r is by far the most common biome in the &9&lStarlight&r. \\n\\nIt has dozens of &3Lunar Trees&r covering it entirely with plenty of Mobs, passive and hostile, below it."
+				"{image:atm:textures/questpics/eternal/starlight_forest.png width:200 height:100 align:center}"
+			]
+			old: [
+				"A Forest as blue as the Ocean. \\n\\nThe Starlight Forest is by far the most common biome in the Starlight. \\n\\nIt has dozens of Lunar Trees covering it entirely with plenty of Mobs, passive and hostile, below it."
+				"{image:atm:textures/questpics/eternal/starlight_forest.png width:200 height:100 align:center}"
+			]
+		}
+		quest.4147D247E4D754D0.quest_desc: {
+			new: [
+				"&7Gleeches&r are tiny little mobs that spawn in the &5Crystallized Desert&r. \\n\\nThey relentlessly want your blood and that means even through violent ways. Thankfully they only have 4 &4Hearts&r! \\n\\nOn death they might drop their &7Eggs&r which can be thrown as a projectile."
+				"{image:atm:textures/questpics/eternal/starlight_gleech.png width:100 height:100 align:center}"
+			]
+			old: [
+				"Gleeches are tiny little mobs that spawn in the Crystallized Desert. \\n\\nThey relentlessly want your blood and that means even through violent ways. Thankfully they only have 4 Hearts! \\n\\nOn death they might drop their Eggs which can be thrown as a projectile."
+				"{image:atm:textures/questpics/eternal/starlight_gleech.png width:100 height:100 align:center}"
+			]
+		}
+		quest.5466CB622A637DCD.quest_desc: {
+			new: ["Abyssal Fruit grows on Abyssal Kelp, which naturally generates in &5The Abyss&r. \\n\\nIt grows like &2Kelp&r from the floor up, but also works like &eGlowberries&r as in Fruit grows and can be collected from it."]
+			old: ["Abyssal Fruit technically can spawn in any body of water but its the only one that lives within the Shimmer Rivers. \\n\\nIt grows like Kelp from the floor up, but also works like Glowberries as in Fruit grows and can be collected from it."]
+		}
+		quest.342EEB042DEC2B8C.quest_desc: {
+			new: ["Magma and Geysers both spawn on the bottom of &5The Abyss&r. \\n\\nMagma will help you get down below and help keep your breath. \\n\\nGeysers just look cool!"]
+			old: ["Magma and Geysers both spawn on the bottom of The Abyss. \\n\\nMagma will help you get down below and help keep your breath. \\n\\nGeysers just look cool!"]
+		}
+		quest.3D26E7BFE0AA964A.quest_desc: {
+			new: [
+				"The Luminofish is a glowing fish that lives within &5The Abyss&r.\\n\\nThey act just like normal Fish. You can fish for them, put them in a Bucket, you can even cook them!"
+				"{image:atm:textures/questpics/eternal/starlight_fish1.png width:100 height:100 align:center}"
+			]
+			old: [
+				"The Luminofish is a glowing fish that lives within The Abyss.\\n\\nThey act just like normal Fish. You can fish for them, put them in a Bucket, you can even cook them!"
+				"{image:atm:textures/questpics/eternal/starlight_fish1.png width:100 height:100 align:center}"
+			]
+		}
+		quest.60FDCA2FDFE74056.title: {
+			new: "&dScarlet Forest"
+			old: "Scarlet Forest"
+		}
+		quest.29A1E1FF02BD9219.title: {
+			new: "&3Starlight Forest"
+			old: "Starlight Forest"
+		}
+		quest.6EC289857CDC4969.quest_desc: {
+			new: [
+				"&bEnts&r are another peaceful Mob spawning on the Surface of the &9&lStarlight&r. These spawning in the forests! \\n\\nThese little trees can drop Sticks, &3Lunar Berries&r, and &3Lunar Leaves&r on death. \\n\\nYou can use &3Lunar Berries&r to Breed them!"
+				"{image:atm:textures/questpics/eternal/starlight_ent.png width:100 height:100 align:center}"
+			]
+			old: [
+				"Ents are another peaceful Mob spawning on the Surface of the Starlight. These spawning in the forests! \\n\\nThese little trees can drop Sticks, Lunar Berries, and Lunar Leaves on death. \\n\\nYou can use Lunar Berries to Breed them!"
+				"{image:atm:textures/questpics/eternal/starlight_ent.png width:100 height:100 align:center}"
+			]
+		}
+		quest.713EF442D59501BA.quest_desc: {
+			new: ["The &5Chain of &9Souls&r can be crafted from drops by &9&lLunar Monstrosity&r. \\n\\nIt's a grappling hook! Tap Right Click to send it and once it hits something it will start reeling you in. Then, you have to Right Click again to detach it."]
+			old: ["The Chain of Souls can only be crafted from drops by the Tangled Hatred and Lunar Monstrosity. \\n\\nIt's a grappling hook! Tap Right Click to send it and once it hits something it will start reeling you in. Then, you have to Right Click again to detach it. \\n\\nAlso needed for the ATM Star!"]
+		}
+		quest.713548E540B18E07.quest_desc: {
+			new: ["The &9Moonring Bow&r can only drop from the &9&lLunar Monstrosity&r. \\n\\nIt shoots Arrows like a normal Bow but Ground Spikes will come the same direction the Arrow went!"]
+			old: ["The Moonring Bow can only drop from the Lunar Monstrosity. \\n\\nIt shoots Arrows like a normal Bow but Ground Spikes will come the same direction the Arrow went!"]
+		}
+		quest.50674FE3C6BE9990.title: {
+			new: "&3Dense Starlight Forest"
+			old: "Dense Starlight Forest"
+		}
+		quest.4DBC3B4D38CC6152.title: {
+			new: "&dCrystallized Moth"
+			old: "Crystallized Moth"
+		}
+		quest.7B5D34650BBD97D9.quest_desc: {
+			new: ["&5Aethersent&r is Dropped from &5Creteors&r and from &5Meteor Showers&r. \\n\\nMost &5Meteor Showers&r Drop a ton of them so don't worry!"]
+			old: ["Very rarely in the Starlight Dimension a Meteor Shower might occur. \\n\\nMost times the Meteors are tiny and disappear before hitting the ground. \\n\\nBut some are bigger and survive, there you will find Aethersent Ore!"]
+		}
+		quest.252AD9C886DE45C8.quest_desc: {
+			new: [
+				"&9Twilight Gaze&r are a neutral Fish located in &5The Abyss&r. \\n\\nIf you hit one, all will attack you, similar to Wolves or Zombified Piglins. If you get too far from &5The Abyss&r they will stop following you and swim back to the depths. \\n\\nThey don't drop anything on death so maybe don't hit them..."
+				"{image:atm:textures/questpics/eternal/starlight_gaze.png width:150 height:100 align:center}"
+			]
+			old: [
+				"Twilight Gaze are a neutral Fish located in The Abyss. \\n\\nIf you hit one, all will attack you, similar to Wolves or Zombified Piglins. If you get too far from The Abyss they will stop following you and swim back to the depths. \\n\\nThey don't drop anything on death so maybe don't hit them..."
+				"{image:atm:textures/questpics/eternal/starlight_gaze.png width:150 height:100 align:center}"
+			]
+		}
+		quest.29283BF1B6ED3634.quest_desc: {
+			new: ["The &7Mechanical &3Crossbow&r is made like a normal Crossbow just with &bGolem Steel&r. \\n\\nIt works like a normal Crossbow just much stronger! And can be enchanted to do even more!"]
+			old: ["The Mechanical Crossbow is made like a normal Crossbow just with Golem Steel. \\n\\nIt works like a normal Crossbow just much stronger! And can be enchanted to do even more!"]
+		}
+		quest.298963543B99734E.quest_desc: {
+			new: ["The &bStarlit Seas&r spawn their own versions of Coral! \\n\\nJust don't be like me and forget Silk Touch to pick them up..."]
+			old: ["The Starlit Seas spawn their own versions of Coral! \\n\\nJust don't be like me and forget Silk Touch to pick them up..."]
+		}
+		quest.29EC143D7E0347DE.quest_desc: {
+			new: ["The &8Dagger of Hunger&r is made with the &8Teeth of Hunger&r. No, I am not saying Tooths. \\n\\nThe &8Dagger&r has a Hunger Value. When you hit Mobs it will go up, when it's inactive it will decrease. When it gets to 100% you'll get boosts. And if it goes to 0% it will start killing you. \\n\\nWhen you hit Mobs (or Players) it will also give the Hunger effect. \\n\\nI don't blame it, I get angry when hungry too."]
+			old: ["The Dagger of Hunger is made with the Teeth of Hunger. No, I am not saying Tooths. \\n\\nThe Dagger has a Hunger Value. When you hit Mobs it will go up, when it's inactive it will decrease. When it gets to 100% you'll get boosts. And if it goes to 0% it will start killing you. \\n\\nWhen you hit Mobs (or Players) it will also give the Hunger effect. \\n\\nI don't blame it, I get angry when hungry too."]
+		}
+		quest.7A16D2EB63359294.title: {
+			new: "&3Aurora Deer"
+			old: "Aurora Deer"
+		}
+		quest.02B574B09AB45D09.quest_desc: {
+			new: [
+				"&bFreezes&r work similar to &cBlazes&r, they'll fly up and shoot a ball at you. \\n\\nJust &bFreezes&r only throw 1 ball and it will make you cold instead of warm. \\n\\nThey have 16 &4Hearts&r and will drop &bFrozen Tubes&r on death."
+				"{image:atm:textures/questpics/eternal/starlight_freeze.png width:150 height:100 align:center}"
+			]
+			old: [
+				"Freezes work similar to Blazes, they'll fly up and shoot a ball at you. \\n\\nJust Freezes only throw 1 ball and it will make you cold instead of warm. \\n\\nThey have 16 Hearts and will drop Frozen Tubes on death."
+				"{image:atm:textures/questpics/eternal/starlight_freeze.png width:150 height:100 align:center}"
+			]
+		}
+		quest.0576C32B0FB360B0.title: {
+			new: "&9&lLunar Monstrosity"
+			old: "Lunar Monstrosity"
+		}
+		quest.5424A0E1292B13EE.quest_desc: {
+			new: ["Around the &9&lStarlight&r you might find Hot Ponds. \\n\\n(These aren't a biome or structure so you'll need to just look around to find them!) \\n\\nWithin them you can find &6Thermal Springstone&r."]
+			old: ["Around the Starlight you might find Hot Ponds. \\n\\n(These aren't a biome or structure so you'll need to just look around to find them!) \\n\\nWithin them you can find Thermal Springstone."]
+		}
+		quest.1815A439BA9879B7.title: {
+			new: "&dWarm Shore"
+			old: "Warm Shore"
+		}
+		quest.3CAD0701EC16C2D8.title: {
+			new: "&9Dark Swamp"
+			old: "Dark Swamp"
+		}
+		quest.4147D247E4D754D0.title: {
+			new: "&7Gleech"
+			old: "Gleech"
+		}
+		quest.7D7BD1458CF12021.quest_desc: {
+			new: ["It is a Desert of course there's &5Cacti&r! \\n\\nThe &5Cacti&r when fully grown can grow Fruit on top of them!"]
+			old: ["It is a Desert of course there's Cacti! \\n\\nThe Cacti when fully grown can grow Fruit on top of them!"]
+		}
+		quest.36BCCF7395658A5C.quest_desc: {
+			new: ["The Bosses in the &9&lStarlight&r live in their structures. These aren't common (thankfully) so you might need assistance aka the Seeking Eyes. \\n\\nSeaking Eyes work like &aEnder Eyes&r, Right Click with them to throw them and follow them to get to the structures. \\n\\nTo set the structure you'll need a certain Item in your Offhand, items like..."]
+			old: ["The Bosses in the Starlight live in their structures. These aren't common (thankfully) so you might need assistance aka the Seeking Eyes. \\n\\nSeaking Eyes work like Ender Eyes, Right Click with them to throw them and follow them to get to the structures. \\n\\nTo set the structure you'll need a certain Item in your Offhand, items like..."]
+		}
+		quest.5DFE3CB5B0130A7A.quest_desc: {
+			new: ["There's plenty of plant life on top of the &3Shimmer River&r, some you can stand on!"]
+			old: ["There's plenty of plant life on top of the Shimmer River, some you can stand on!"]
+		}
+		quest.4D4DE266A2A325B0.quest_desc: {
+			new: ["&4Redstone&r, &bGolem Steel&r, and &8Oxidized Golem Steel&r are Items used for finding the &bGolem Forge&r. \\n\\nHold one of these (most likely &4Redstone&r which does spawn in the &9&lStarlight&r underground) in your Offhand and use the Seeking Eye to find the &bGolem Forge&r which btw is underground!"]
+			old: ["Redstone, Golem Steel, and Oxidized Golem Steel are Items used for finding the Golem Forge. \\n\\nHold one of these (most likely Redstone which does spawn in the Starlight underground) in your Offhand and use the Seeking Eye to find the Golem Forge which btw is underground!"]
+		}
+		quest.4DBC3B4D38CC6152.quest_desc: {
+			new: [
+				"&dCrystallized Moths&r spawn deep below the &5Crystallized Deserts&r. \\n\\nThey are neutral and I recommend not hitting them because they do a ton of damage! \\n\\nThey also have 10 &4Hearts&r and can drop &bStarlight &dCrystals&r or &9Shivering Gel&r on death. \\n\\nThese pretty guys and gals can be Tamed by Feeding them Meat! Then they will Fight for you."
+				"{image:atm:textures/questpics/eternal/starlight_moth.png width:125 height:100 align:center}"
+			]
+			old: [
+				"Crystallized Moths spawn deep below the Crystallized Deserts. \\n\\nThey are neutral and I recommend not hitting them because they do a ton of damage! \\n\\nThey also have 10 Hearts and can drop Starlight Crystals or Shivering Gel on death."
+				"{image:atm:textures/questpics/eternal/starlight_moth.png width:125 height:100 align:center}"
+			]
+		}
+		quest.4A54288FD22C903D.quest_desc: {
+			new: ["&2Green Velvetumoss&r spawns in the &eLush Shallow Sea&r, while &4Red Velvetumoss&r spawns in &5The Abyss&r. \\n\\nYou can mine &2green&r ones to get &2Velvetumoss Balls&r which can either be eaten or made into a &aSlimeball&r! \\n\\nThe &4Red&r ones will spawn pretty plants!"]
+			old: ["Velvetumoss spawns within The Abyss. \\n\\nYou can mine green ones to get Velvetumoss Balls which can either be eaten or made into a Slimeball! \\n\\nThe Red ones will spawn pretty plants!"]
+		}
+		quest.7FBB431AC055FE93.quest_desc: {
+			new: ["The &7Soulit Spectator&r is crafted with a &9Soul Dew&r and a &9Nightfal Spider Eye&r. \\n\\nIt works similar to a Sticky Camera from Tom Clancy's Splinter Cell. You can Right Click to send the &7Spectator&r and after a bit you will be able to see out of it. You can even see yourself with it! \\n\\nIt can't be ended early so careful when you use it. It also has durability and a cooldown."]
+			old: ["The Soulit Spectator is crafted with a Trapped Soul and a Nightfal Spider Eye. \\n\\nIt works similar to a Sticky Camera from Tom Clancy's Splinter Cell. You can Right Click to send the Spectator and after a bit you will be able to see out of it. You can even see yourself with it! \\n\\nIt can't be ended early so careful when you use it. It also has durability and a cooldown."]
+		}
+		quest.40786B63E2901D11.title: {
+			new: "&9Cursed Garden"
+			old: "Cursed Garden"
+		}
+		quest.2DA8CE213AC3869B.quest_desc: {
+			new: ["&bStarlight &dCrystals&r can be found all over and even under the &5Crystallized Deserts&r. \\n\\nThey work similar to &5Amethyst&r and even sound like it!"]
+			old: ["Starlight Crystals can be found all over and even under the Crystallized Deserts. \\n\\nThey work similar to Amethyst and even sound like it!"]
+		}
+		quest.1ECD4331DDFBBB52.quest_desc: {
+			new: ["&cTorreya Trees&r are huge purple/pink Trees that stand around 40 Blocks tall. \\n\\nThe Leaves will sprout out in every direction and the &eTorreya Vines&r hang from them."]
+			old: ["Torreya Trees are huge purple/pink Trees that stand around 40 Blocks tall. \\n\\nThe leaves will sprout out in every direction and the Torreya Vines hang from them."]
+		}
+		quest.02B574B09AB45D09.title: {
+			new: "&bFreeze"
+			old: "Freeze"
+		}
+		quest.6E970CF05B96EB20.quest_desc: {
+			new: ["In order to damage the &b&lGolem&r you'll need to turn off his power supply! \\n\\nTo do so you'll need to Right Click the Energy Blocks when they turn blue. \\n\\nYou can usually find 2 in the corners of the boss room and 2 above him!"]
+			old: ["In order to damage the Golem you'll need to turn off his power supply! \\n\\nTo do so you'll need to Right Click the Energy Blocks when they turn blue. \\n\\nYou can usually find 2 in the corners of the boss room and 2 above him!"]
+		}
+		quest.3C74DAE7EC844A98.quest_desc: {
+			new: ["The &3Lunar Berries&r are an excellent Food Source, plus very easy to get! \\n\\nThey spawn growing down from &3Lunar Tree Leaves&r, you can pluck the &3Berries&r off the Vines like &eGlow Berries&r. \\nJust these give much more Food Points and Saturation!"]
+			old: ["The Lunar Berries are an excellent Food Source, plus very easy to get! \\n\\nThey spawn growing down from Lunar Tree Leaves, you can pluck the Berries off the Vines like Glow Berries. \\nJust these give much more Food Points and Saturation!"]
+		}
+		quest.375F0A098589CF29.quest_desc: {
+			new: [
+				"Using your Seeking Eyes you might become confused why they've suddenly gone underground. That's probably because the &bGolem Forge&r is deep underground, like in the negative Y levels. \\n\\nThere's many winding rooms each full of Loot, &cLava&f, and &bFreezes&r! The room we are looking for holds the &b&lStarlight Golem&r!"
+				"{image:atm:textures/questpics/eternal/starlight_golemforge.png width:200 height:100 align:center}"
+			]
+			old: [
+				"Using your Seeking Eyes you might become confused why they've suddenly gone underground. That's probably because the Golem Forge is deep underground, like in the negative Y levels. \\n\\nThere's many winding rooms each full of Loot, Lava, and Freezes! The room we are looking for holds the Starlight Golem!"
+				"{image:atm:textures/questpics/eternal/starlight_golemforge.png width:200 height:100 align:center}"
+			]
+		}
+		quest.3CAD0701EC16C2D8.quest_desc: {
+			new: [
+				"&9Dark Swamps&r litter the world of the &9&lStarlight&r. \\n\\nHere you can find plenty of plants, animals, and of course Mud."
+				"{image:atm:textures/questpics/eternal/starlight_swamp.png width:200 height:100 align:center}"
+			]
+			old: [
+				"Dark Swamps litter the world of the Starlight. \\n\\nHere you can find plenty of plants, animals, and of course Mud."
+				"{image:atm:textures/questpics/eternal/starlight_swamp.png width:200 height:100 align:center}"
+			]
+		}
+		quest.68B2D3B985FC1378.title: {
+			new: "&cTorreya Forest"
+			old: "Torreya Forest"
+		}
+		quest.636848ED1115A0B3.title: {
+			new: "&8Ratlins"
+			old: "Ratlins"
+		}
+		quest.6314B892B569A0A5.title: {
+			new: "&9&lEternal Starlight"
+			old: "Eternal Starlight"
+		}
+		quest.3991EEEFDD263A91.title: {
+			new: "&9Nightfall Spiders"
+			old: "Nightfall Spiders"
+		}
+		quest.6B00D5DBB3552F15.title: {
+			new: "&9Tangled"
+			old: "Tangled"
+		}
+		quest.6B00D5DBB3552F15.quest_desc: {
+			new: [
+				"&9Tangled&r are enemies that spawn within the &9Cursed Garden&r. \\n\\nThey have 10 &4Hearts&r and will attack by smacking you. If you get hit, you'll get a small amount of Poison. \\n\\nOn death they will drop Vines and Bones but also will spawn a Tangled Skull! \\n\\nTangled Skulls act similar to Vexes, they will fly around through blocks and hit you. They only have 5 &4Hearts&r and on death will give you them as an Item."
+				"{image:atm:textures/questpics/eternal/starlight_tangled.png width:150 height:100 align:center}"
+			]
+			old: [
+				"Tangled are enemies that spawn within the Cursed Garden. \\n\\nThey have 10 Hearts and will attack by smacking you. If you get hit, you'll get a small amount of poison. \\n\\nOn death they will drop Vines and Bones but also will spawn a Tangled Skull! \\n\\nTangled Skulls act similar to Vexes, they will fly around through blocks and hit you. They only have 5 Hearts and on death will give you them as an Item."
+				"{image:atm:textures/questpics/eternal/starlight_tangled.png width:150 height:100 align:center}"
+			]
+		}
+		quest.50674FE3C6BE9990.quest_desc: {
+			new: [
+				"Just like the normal &3Starlight Forest&r just with much less spacing within Trees!"
+				"{image:atm:textures/questpics/eternal/starlight_dense.png width:200 height:100 align:center}"
+			]
+			old: [
+				"Just like the normal Starlight Forest just with much less spacing within Trees!"
+				"{image:atm:textures/questpics/eternal/starlight_dense.png width:200 height:100 align:center}"
+			]
+		}
+		quest.00453FF528AA0B1C.quest_desc: {
+			new: ["&7Lonestar Skeletons&r are hostile Mobs that can spawn anywhere. \\n\\nThey have 10 &4Hearts&r and will throw their Sword at you to attack you. \\n\\nOn death they can drop Bones, &7Deepsilver Nuggets&r, and &7Shattered Swords&r."]
+			old: ["Lonestar Skeletons are hostile Mobs that can spawn anywhere. \\n\\nThey have 10 Hearts and will throw their Sword at you to attack you. \\n\\nOn death they can drop Bones, Swamp Silver Nuggets, Shattered Swords, and the drops added by Corail for Undead Mobs."]
+		}
+		quest.3991EEEFDD263A91.quest_desc: {
+			new: [
+				"&9Nightfall Spiders&r, like &7Lonestar Skeletons&r, are Hostile and spawn anywhere. \\n\\nThey have 5 &4Hearts&r and attack by hitting you. After hitting you they will give you the Glowing effect for a few seconds. \\n\\nOn death they will drop String and their eyes!"
+				"{image:atm:textures/questpics/eternal/starlight_spider.png width:100 height:100 align:center}"
+			]
+			old: [
+				"Nightfall Spiders, like Lonestar Skeletons, are Hostile and spawn anywhere. \\n\\nThey have 5 Hearts and attack by hitting you. After hitting you they will give you the Glowing effect for a few seconds. \\n\\nOn death they will drop String and their eyes!"
+				"{image:atm:textures/questpics/eternal/starlight_spider.png width:100 height:100 align:center}"
+			]
+		}
+		quest.127D085D6C9DB690.quest_desc: {
+			new: ["&eSaltpeter&r can be found anywhere Underground but very common in the &dWarm Shore&r Biome. \\n\\nIt needs a Stone Pickaxe to mine it and when mined it will drop a couple &eSaltpeter Powder&r. Yes, Fortune works on it! \\n\\nThe &ePowder&r can be used as a replacement for other Niters."]
+			old: ["Saltpeter can be found anywhere Underground but very common in the Warm Shore Biome. \\n\\nIt needs a Stone Pickaxe to mine it and when mined it will drop a couple Saltpeter Powder. Yes, Fortune works on it! \\n\\nThe Powder can be used as a replacement for other Niters."]
+		}
+		quest.49D1EA8E812A12F6.quest_desc: {
+			new: ["It's just a neat plant. \\n\\nYou'll need a Sickle to collect it! \\n\\nI don't know why, I've never cared about plants, but Reeds are cool to me. Maybe it's the being by &9Water&r, or Cattails looking like Corndogs. I don't know but I like them."]
+			old: ["It's just a neat plant. \\n\\nYou'll need a Swamp Silver Sickle to collect it! \\n\\nI don't know why I've never cared about plants but Reeds are cool to me. Maybe it's the being by Water, or Cattails looking like Corndogs. I don't know but I like them."]
+		}
+		quest.2D457E53BB6D63C7.quest_desc: {
+			new: [
+				"Highest points in the &9&lStarlight&r is the Permafrost Forests which lie upon Mountains. \\n\\nBeing so far up makes them much colder making them covered in Snow and Ice! \\n\\nAtleast the friendly Mobs seem to enjoy the Cold!"
+				"{image:atm:textures/questpics/eternal/starlight_permafrost.png width:200 height:100 align:center}"
+			]
+			old: [
+				"Highest points in the Starlight is the Permafrost Forests which lie upon Mountains. \\n\\nBeing so far up makes them much colder making them covered in Snow and Ice! \\n\\nAtleast the friendly Mobs seem to enjoy the Cold!"
+				"{image:atm:textures/questpics/eternal/starlight_permafrost.png width:200 height:100 align:center}"
+			]
+		}
+		quest.0F0D41F29386333A.quest_desc: {
+			new: ["&dScarlet Trees&r range in size and shape and even sometimes fallen down! \\n\\nBut all have &dpink Leaves&r! Including the ones on the ground."]
+			old: ["Scarlet Trees range in size and shape and even sometimes fallen down! \\n\\nBut all have pink leaves! Including the ones on the ground."]
+		}
+		quest.0C096EE635645E43.quest_desc: {
+			new: ["The &dCrystal &bCrossbow&r is a crafted like a &7Mechanical &3Crossbow&r just with &bCrystals&r instead of sticks. \\n\\nIt shoots Arrows and does same damage as a normal Crossbow but this one gives Crystal Infection. Crystal Infection does 1 damage every second with the Crystals that spawn on them! And yes it will kill them."]
+			old: ["The Crystal Crossbow is a crafted like a Mechanical Crossbow just with Crystals instead of sticks. \\n\\nIt shoots Arrows and does same damage as a normal Crossbow but this one gives Crystal Infection. Crystal Infection does 1 damage every second with the Crystals that spawn on them! And yes it will kill them."]
+		}
+		quest.0F4783FA019C4567.quest_desc: {
+			new: ["&4Amaramber&r is found rarely by stripping &cTorreya Logs&r. \\n\\nIt can be crafted into Ingots to make Armor and Tools or used in other recipes like a campfire which will you give you regen!"]
+			old: ["Amaraber is found rarely by stripping Torreya Logs. \\n\\nIt can be crafted into Ingots to make Armor and Tools or used in other recipes like a campfire which will you give you regen!"]
+		}
+		quest.5244B2D6B5FA0487.quest_desc: {
+			new: [
+				"&5Crystallized Desert&r looks like a normal Desert but shaded &5Purple&r. \\n\\nAlso with added giant crystals, I don't think normal Deserts have that..."
+				"{image:atm:textures/questpics/eternal/starlight_desert.png width:200 height:100 align:center}"
+			]
+			old: [
+				"Crystallized Desert looks like a normal Desert but shaded Purple. \\n\\nAlso with added giant crystals, I don't think normal Deserts have that..."
+				"{image:atm:textures/questpics/eternal/starlight_desert.png width:200 height:100 align:center}"
+			]
+		}
+		quest.4C23D7E3DC8327C2.quest_desc: {
+			new: ["In order to kill the &9&lLunar Monstrosity&r you'll need to set it on Fire! \\n\\nYou can use Flint and Steel or a &eSaltpeter Matchbox&r. \\n\\nPersonally I think the &eMatchbox&r is more fitting!"]
+			old: ["In order to kill the Lunar Monstrosity you'll need to set it on Fire! \\n\\nYou can use Flint and Steel or a Saltpeter Matchbox. \\n\\nPersonally I think the Matchbox is more fitting!"]
+		}
+		quest.4D4DE266A2A325B0.title: {
+			new: "&l&bGolem&r Items"
+			old: "Golem Items"
+		}
+		quest.4D53D9BBD8279282.quest_desc: {
+			new: ["&3Lunar Trees&r can range from massive towering &3Trees&r, to itty bitty ones. They adapt to take as much room as they can! (That would explain &3Dense Forests&r). \\n\\nThey plant like normal Saplings and can have &3Lunar Berries&r spawn from their leaves!"]
+			old: ["Lunar Trees can range from massive towering Trees, to itty bitty ones. They adapt to take as much room as they can! (That would explain Dense Forests). \\n\\nThey plant like normal Saplings and can have Lunar Berries spawn from their leaves!"]
+		}
+		quest.62F33BBE7BDFE404.quest_desc: {
+			new: ["&5Wand of &bTeleportation&r is another drop from the &9Lunar Monstrosity&r, and only that! \\n\\nYou can hold Right Click with the Wand to start it, then when you release it will teleport you to the Block you were looking at last! \\n\\nThere is a range but it's pretty far. And there is a cooldown after use!"]
+			old: ["Wand of Teleportation is another drop from the Lunar Monstrosity, and only that! \\n\\nYou can hold Right Click with the Wand to start it, then when you release it will teleport you to the Block you were looking at last! \\n\\nThere is a range but it's pretty far. And there is a cooldown after use!"]
+		}
+		quest.2E29DC243E8AD61E.title: {
+			new: "&9Shimmer Lacewing"
+			old: "Shimmer Lacewing"
+		}
+		quest.00453FF528AA0B1C.title: {
+			new: "&7Lonestar Skeletons"
+			old: "Lonestar Skeletons"
+		}
+		quest.516AC1F0E0BCAE55.quest_desc: {
+			new: ["&bFrozen Tubes&r are dropped from &bFreezes&r in the &bGolem Forge&r. \\n\\nThey can be thrown like Potions to hurt whoever it hits."]
+			old: ["Frozen Tubes are dropped from Freezes in the Golem Forge. \\n\\nThey can be thrown like Potions to hurt whoever it hits."]
+		}
+		quest.54DE8AAAE2181F18.quest_desc: {
+			new: ["The &dMoonring Greatsword&r no longer needs Drops from both Bosses, now it only needs you to Kill the &9&lLunar Monstrosity&r. \\n\\nIt works like a normal Sword, just before 1.9. It can block attacks like a shield, but it can't be spammed for full damage."]
+			old: ["The Moonring Greatsword needs to be crafted from drops by both Bosses! Obviously making it the hardest to get and the most powerful! \\n\\nIt works like a normal Sword, just before 1.9. It can block attacks like a shield, but it can't be spammed for full damage."]
+		}
+		quest.60FDCA2FDFE74056.quest_desc: {
+			new: [
+				"IT'S &dPINK&r! \\n\\nHere you will find &dScarlet Trees&r with their dropped leaves piled below them. You can also find Glowing Mushrooms here!"
+				"{image:atm:textures/questpics/eternal/starlight_scarlet.png width:200 height:100 align:center}"
+			]
+			old: [
+				"IT'S PINK! \\n\\nHere you will find Scarlet Trees with their dropped leaves piled below them. You can also find Glowing Mushrooms here!"
+				"{image:atm:textures/questpics/eternal/starlight_scarlet.png width:200 height:100 align:center}"
+			]
+		}
+		quest.25E782DB4309A1B8.quest_desc: {
+			new: ["&3Aurora Deer Antlers&r are dropped by &3Aurora Deers&r on death. \\n\\nIt can be used as a Sword or a Hoe."]
+			old: ["Aurora Deer Antlers are dropped by Aurora Deers on death. \\n\\nIt can be used as a Sword or a Hoe."]
+		}
+		quest.7A16D2EB63359294.quest_desc: {
+			new: [
+				"&3Aurora Deers&r are friendly hooved animals who also live in the cold. \\n\\nThese &3Deers&r won't try to harm you but if you get in their way when you run you might feel some &3Antlers&r. \\n\\n&3Antlers&r which can also be dropped by them on death which can be used as either a weapon or a hoe! \\n\\nThey might also drop Leather or Aurora Deer Steak."
+				"{image:atm:textures/questpics/eternal/starlight_deer.png width:200 height:100 align:center}"
+			]
+			old: [
+				"Aurora Deers are friendly hooved animals who also live in the cold. \\n\\nThese Deers won't try to harm you but if you get in their way when you run you might feel some Antlers. \\n\\nAntlers which can also be dropped by them on death which can be used as either a weapon or a hoe! \\n\\nThey might also drop Leather or Aurora Deer Steak."
+				"{image:atm:textures/questpics/eternal/starlight_deer.png width:200 height:100 align:center}"
+			]
+		}
+		quest.17EC65B33AC5F0B4.title: {
+			new: "&8Thirst Walker"
+			old: "Thirst Walker"
+		}
+		quest.429785E8F64929CE.quest_desc: {
+			new: ["In order to get to the &9&lStarlight Dimension&r you'll need to find &7Portal Ruins&r in the &2&lOverworld&r. \\n\\nThere you will find a &7&lGatekeeper&r, Right Click to initiate a conversation and challenge them to a duel! Careful, they are very tough. \\n\\nThe Gatekeeper will also deem you worthy if you have defeated the Ender Dragon, and allow you to skip the duel.\\n\\nOnce you win the duel you'll be gifted a few Items, the &3Orb of Prophecy&r being one. Right Click the &7Portal&r with the &3Orb&r to activate it! Then, walk in to get to the..."]
+			old: ["In order to get to the Starlight Dimension you'll need to find Portal Ruins in the Overworld. \\n\\nThere you will find a Gatekeeper, Right Click to initiate a conversation and challenge them to a duel! Careful, they are very tough. \\n\\nOnce you win the duel you'll be gifted a few Items, the Orb of Prophecy being one. Right Click the Portal with the Orb to activate it! Then, walk in to get to the..."]
+		}
+		quest.40C776497D68367F.title: {
+			new: "&9&lMonstrosity&r Items"
+			old: "Monstrosity Items"
+		}
+		quest.15195F456D8AD4C8.quest_desc: {
+			new: ["When Ether touches &9Water&r, &aThioquartz&r will form. This can happen naturally with random generation or you can make it happen! \\n\\nThese aren't how we get Shards though, those are from &aBudding Thioquartz&r!"]
+			old: ["When Ether touches Water Thioquartz will form. This can happen naturally with random generation or you can make it happen! \\n\\nThese aren't how we get Shards though, those are from Budding Thioquartz!"]
+		}
+		quest.37355F60E45777FE.quest_desc: {
+			new: ["The &3Orb of Prophecy&r can be crafted or obtained through beating the &7&lGatekeeper&r! \\n\\nIt's main use is activating the Portal, but there will be more uses for it!"]
+			old: ["The Orb of Prophecy can be crafted or obtained through beating the Gatekeeper! \\n\\nIt's main use is activating the Portal, but there will be more uses for it!"]
+		}
+		quest.3D4032E7119AF8B7.quest_desc: {
+			new: ["&5Sonar Bombs&r are made with &9Shivering Gel&r which is dropped from &dCrystallized Moths&r. \\n\\nThey can be thrown to damage any Mob (and Player) in a huge area! It will also shake the players screen and play a loud sound effect. \\n\\nIt is disorienting so only use it on your friends!"]
+			old: ["Sonar Bombs are made with Shivering Gel which is dropped from Crystallized Moths. \\n\\nThey can be thrown to damage any Mob (and Player) in a huge area! It will also shake the players screen and play a loud sound effect. \\n\\nIt is disorienting so only use it on your friends!"]
+		}
+		quest.49DC0BD7DC1B893C.quest_desc: {
+			new: ["&5The Abyss&r are deep trenches within &bStarlit Seas&r. These going as far down as -50! \\n\\nThey have multiple colored layers of Stone lining them and hold many different Blocks, Mosses, and Fish!"]
+			old: ["The Abyss are deep trenches within Starlit Seas. These going as far down as -50! \\n\\nThey have multiple colored layers of Stone lining them and hold many different Blocks, Mosses, and Fish!"]
+		}
+		quest.10AB188AC6FB24D3.title: {
+			new: "&b&lStarlight Golem"
+			old: "Starlight Golem"
+		}
+		quest.770C0975CA61CE46.quest_desc: {
+			new: ["&bGlacite&r can be found deep underground in the Permafrost Forests. \\n\\nIt can be used to craft Armor and Tools which help against Freezing damage!"]
+			old: ["Glacite can be found deep underground in the Permafrost Forests. \\n\\nIt can be used to craft Armor and Tools which help against Freezing damage!"]
+		}
+		quest.03B40AB768FC0161.quest_desc: {
+			new: [
+				"&3Shimmer Rivers&r are friendly rivers. These won't go out of their way to kill you. \\n\\nThey sometimes connect &bSeas&r together and go through Forests. \\n\\nClearly they have &9Water&r but within the &9Water&r is plenty of goods!"
+				"{image:atm:textures/questpics/eternal/starlight_river.png width:200 height:100 align:center}"
+			]
+			old: [
+				"Shimmer Rivers are friendly rivers. These won't go out of their way to kill you. \\n\\nThey sometimes connect Seas together and go through Forests. \\n\\nClearly they have Water but within the Water is plenty of goods!"
+				"{image:atm:textures/questpics/eternal/starlight_river.png width:200 height:100 align:center}"
+			]
+		}
+		quest.47CB136D7764B86D.quest_desc: {
+			new: ["&eTorreya Vines&r are found hanging from &cTorreya Trees&r. \\n\\nThey are hanging because they can't be placed any other way... \\n\\nThe bulb at the bottom of them will emit Light!"]
+			old: ["Torreya Vines are found hanging from Torreya Trees. \\n\\nThey are hanging because they can't be placed any other way... \\n\\nThe bulb at the bottom of them will emit Light!"]
+		}
+	}
+	"chapters/elmystical_agriculturerr.snbt": {
+		quest.0EFEDB0DD90DFC81.quest_desc: {
+			new: ["The Harvester can auto-harvest crops and re-plant them. Items collected by the Harvester are put into its internal inventory."]
+			old: ["The Harvester can auto-harvest crops and re-plant them. Items collected by the Harvester are put into it's internal inventory."]
+		}
+		quest.224CE21E56703F6E.quest_desc: {
+			new: ["The Wand can be used to activate the Infusion Altar, just right-click on the altar to activate the infusion process."]
+			old: ["The Wand can be used to activate the Infusion Alter, just right-click on the altar to activate the infusion process."]
+		}
+		quest.0B37355262121DD5.quest_desc: {
+			new: ["The &aInfusion Altar&r is how you make all of the seeds. Place down the Altar first and it'll show you where to place the Pedestals after.\\n\\nIn order for the Infusing to start, the Altar requires a &4Redstone signal&r."]
+			old: ["The &aInfusion Altar&r is how you make all of the seeds. Place down the Altar first and it'll show you where to place the Pedestals after.\\n\\nIn order for the Infusing to start, the Alter requires a &4Redstone signal&r."]
+		}
+		quest.37B297640F537383.quest_desc: {
+			new: ["The Unattuned Augment is used in an Infusion Altar to create various augments. Get &eHaste&r, &1Night Vision&r, &bFall Damage Resistance&r, &6Fire Resistance&r, and much more with these amazing augments!"]
+			old: ["The Unattuned Augment is used in an Infusion Alter to create various augments. Get &eHaste&r, &1Night Vision&r, &bFall Damage Resistance&r, &6Fire Resistance&r, and much more with these amazing augments!"]
+		}
+	}
+	"chapters/mi_electric.snbt": {
+		quest.1B4CD5AC8F6C3307.quest_desc: {
+			new: ["The &#4497DBOverdrive module&r preserves the efficiency of the machine even when the recipe is not currently running. In return, it locks the machine to its current recipe and makes it always use power."]
+			old: ["The &#4497DBOverdrive module&r preserves the efficiency of the machine even when the recipe is not currently running. In return it locks the machine for the recipe."]
+		}
+	}
+	"chapters/apotheosis_2.snbt": {
+		quest.7F6B66566C211735.quest_desc: {
+			new: ["Runes of Debilitation used on the spawner will reduce the max health of the mob spawned. This can decrease their health to as low as 20%"]
+			old: ["Dripstone used on the spawner will reduce the max health of the mob spawned. This can decrease their health to as low as 20%"]
+		}
+		quest.18E0F5A78F696FA3.quest_desc: {
+			new: ["Runes of Echoes give a special effect to the spawner. Any mobs spawned will have the loot that they drop multiplied."]
+			old: ["Echo shards give a special effect to the spawner. Any mobs spawned will have the loot that they drop multiplied."]
+		}
+		quest.42D7C8CD8E6F5CD7.quest_desc: {
+			new: ["By using a Rune of Stupor on a Spawner you suck the souls out the mobs that will be spawned, only leaving a hollow husk of what they used to be. The mobs will lose all AI so they will do basically what an armor stand does. They can't hit you, can't teleport, can't move on their own. They sit there ready to be killed, how exciting!"]
+			old: ["By using a Chorus Fruit on a Spawner you suck the souls out the mobs that will be spawned, only leaving a hollow husk of what they used to be. The mobs will lose all AI so they will do basically what an armor stand does. They can't hit you, can't teleport, can't move on their own. They sit there ready to be killed, how exciting!"]
+		}
+		quest.30EB438C66324213.quest_desc: {
+			new: ["A Rune of Solitude will do part what the Spawner Upgrade Runes do but much better. Players no longer need to be near the spawner. As long as its chunk-loaded it will spawn."]
+			old: ["A Nether Star will do what the Prismarine Shards do but much better. Players no longer need to be near the spawner. As long as its chunk-loaded it will spawn."]
+		}
+		quest.4F7F8F4ED1CA0550.quest_desc: {
+			new: ["A Rune of Immolation used on the spawner will have the mobs spawn on fire. Perfect for a nice Steak."]
+			old: ["A Campfire used on the spawner will have the mobs spawn on fire. Perfect for a nice Steak."]
+		}
+		quest.167E1474644C9908.quest_desc: {
+			new: ["The Quartz makes whatever the other item does, it does the opposite for the Spawner. With Quartz in your offhand and the other Spawner Modification item in your main it will do the opposite of its role. With Quartz and Runes of Spawning Range instead of increasing Spawn Range it will decrease it. With Quartz and Runes of Debilitation it'll increase Starting Health."]
+			old: ["The Quartz makes whatever the other item does, it does the opposite for the Spawner. With Quartz in your offhand and the other Spawner Modification item in your main it will do the opposite of its role. With Quartz and Blaze Rods instead of increasing Spawn Range it will decrease it. With Quartz and Ghast Tears it'll decrease Max Entities."]
+		}
+		quest.0F89BFD4A3F63A48.quest_desc: {
+			new: ["Some mobs (mostly monsters) need certain Light Levels to spawn. Hostile ones needing lower levels and passive needing higher ones. Using a Rune of Perpetual Twilight makes it so you never have to worry about Light Levels as it ignores them! This does not ignore other requirements for spawning like livestock animals needing Grass."]
+			old: ["Some mobs (mostly monsters) need certain Light Levels to spawn. Hostile ones needing lower levels and passive needing higher ones. Using a Soul Lantern makes it so you never have to worry about Light Levels as it ignores them! This does not ignore other requirements for spawning like livestock animals needing Grass."]
+		}
+		quest.6F71FD826C29C31A.quest_desc: {
+			new: ["This one might be new to ones returning from earlier versions. By using a Rune of Youth on a Spawner, it will only spawn in baby versions of the mobs in it. This only works with Vanilla baby versions of mobs, not modded."]
+			old: ["This one might be new to ones returning from earlier versions. By using a turtle egg on a spawner, it will only spawn in baby versions of the mobs in it. This only works with Vanilla baby versions of mobs, not modded."]
+		}
+	}
+	"chapters/ice__fire.snbt": {
+		quest.131164DA08BB87B3.title: {
+			new: "Rule the &bSkys&r with the Hippogryph"
+			old: "Rule the &bSkys&r with the Hippogryth"
+		}
+		quest.5D6A4E574823446F.quest_desc: {
+			new: [
+				"&8Trolls&r spawn in the biomes listed below on solid ground, in darkness, outside Peaceful difficulty, and at least 1,000 blocks from the world spawn. Caves can provide the darkness and space they need. \\n\\nAll &8Trolls&r will have 500 &4Hearts &fand 10 &7Armor Points&r. \\n\\nThey will swing their &8Weapons&r at you to deal a bit of Damage, but if they can't reach you they will smack the Ground with their &8Weapon&r to deal more Damage and Knockback! \\n\\nThankfully &8Trolls&r have a weakness! Just like real life Trolls, they hate the &eSun&r and will turn to &7Stone&r when exposed to it! If only it wasn't always &9Nighttime&r in &b&lThe Other&r. \\n\\nAll &8Trolls&r are around 4 Blocks Tall and have Tusks with Glowing Eyes. They also can all hold &8Troll Axes &fand &8Hammers&r. \\n\\n&8Forest Trolls&r have Grey Skin with no hair but Yellow Eyes. They will hold, along with the &8Axes &fand &8Hammers&r, &8Mossy Stone Columns&r and &8Tree Trunks&r. These spawn in &cAncient Crimson Forest&r. \\n&8Frost Trolls&r have Light Blue/Grey Skin, with White hair. They will also hold &8Frosted Tree Trunks&f and &8Frosted Columns&r as Weapons. The spawn in &bAncient Warped Forests&r. \\n\\n&8Mountain Trolls&r look like a lighter version of &8Forest Trolls&r, but these ones will hold regular &8Stone Columns&r and won't hold &8Tree Trunks&r. These spawn in &3The Other&r Biome."
+				"{image:atm:textures/questpics/iceandfire/iaf_troll.png width:100 height:200 align:center}"
+			]
+			old: [
+				"All &8Trolls&r will have 500 &4Hearts &fand 10 &7Armor Points&r. \\n\\nThey will swing their &8Weapons&r at you to deal a bit of Damage, but if they can't reach you they will smack the Ground with their &8Weapon&r to deal more Damage and Knockback! \\n\\nThankfully &8Trolls&r have a weakness! Just like real life Trolls, they hate the &eSun&r and will turn to &7Stone&r when exposed to it! If only it wasn't always &9Nighttime&r in &b&lThe Other&r. \\n\\nAll &8Trolls&r are around 4 Blocks Tall and have Tusks with Glowing Eyes. They also can all hold &8Troll Axes &fand &8Hammers&r. \\n\\n&8Forest Trolls&r have Grey Skin with no hair but Yellow Eyes. They will hold, along with the &8Axes &fand &8Hammers&r, &8Mossy Stone Columns&r and &8Tree Trunks&r. These spawn in &cAncient Crimson Forest&r. \\n&8Frost Trolls&r have Light Blue/Grey Skin, with White hair. They will also hold &8Frosted Tree Trunks&f and &8Frosted Columns&r as Weapons. The spawn in &bAncient Warped Forests&r. \\n\\n&8Mountain Trolls&r look like a lighter version of &8Forest Trolls&r, but these ones will hold regular &8Stone Columns&r and won't hold &8Tree Trunks&r. These spawn in &3The Other&r Biome."
+				"{image:atm:textures/questpics/iceandfire/iaf_troll.png width:100 height:200 align:center}"
+			]
+		}
+		quest.131164DA08BB87B3.quest_desc: {
+			new: ["Hippogryphs can be Tamed! \\n\\nJust from a distance with Rabbit Feet. Toss some Rabbit Feet near them and they will Eat it. \\n\\nThey are like most Tame by Food Mobs, who knows how many they need! They might only want 1 Rabbit Foot while another might need an entire Stack of Rabbits Feet! \\n\\nOnce they lay down, that is how you know they are Tamed. Then, you can Shift Right Click it to open its Inventory. Now we can give it Saddles to Ride it, Chests to Store Items, and even Armor! \\n\\nWhen Flying you can use Space Bar to Fly up, this needs time to accelerate. WASD to move forward, back, left, or right. And (X) to go down. \\n\\nWe can even use (G) to Attack Mobs like with a &eDeath Worm&r!"]
+			old: ["Hippogryths can be Tamed! \\n\\nJust from a distance with Rabbit Feet. Toss some Rabbit Feet near them and they will Eat it. \\n\\nThey are like most Tame by Food Mobs, who knows how many they need! They might only want 1 Rabbit Foot while another might need an entire Stack of Rabbits Feet! \\n\\nOnce they lay down, that is how you know they are Tamed. Then, you can Shift Right Click it to open its Inventory. Now we can give it Saddles to Ride it, Chests to Store Items, and even Armor! \\n\\nWhen Flying you can use Space Bar to Fly up, this needs time to accelerate. WASD to move forward, back, left, or right. And (X) to go down. \\n\\nWe can even use (G) to Attack Mobs like with a &eDeath Worm&r!"]
+		}
+		quest.2D71532A99C167AA.quest_desc: {
+			new: [
+				"&3Amphitheres&r are giant Neutral half Bird half Snake Monsters found within &aOverworld jungles&r, most likely praised as Gods from Mesoamerican Tribes. \\n\\nThey have the body of a Snake with the wings and head of a Bird. These wings allow them to Fly above the &aOverworld jungles&r. \\n\\nThey also come in these Colors: Magenta, Red, Orange, Cyan, and Blue. \\n\\nThey all have 50 &4Hearts&r with no Armor. They don't need Armor when they have Speed! \\n\\nWhen Flying they won't Attack you, even if you provoked them. Instead they will try running away. If you hit them with a Projectile though, they will come Crashing down and forced to stay on the Ground. \\n\\nOn the Ground they will Bite you, Whip their Tail at you, and even use their powerful wings to throw gusts of wind at you!"
+				"{image:atm:textures/questpics/iceandfire/iaf_amphithere.png width:200 height:100 align:center}"
+			]
+			old: [
+				"&3Amphitheres&r are giant Neutral half Bird half Snake Monsters found within &eThe Other Desert&r, most likely praised as Gods from Mesoamerican Tribes. \\n\\nThey have the body of a Snake with the wings and head of a Bird. These wings allow them to Fly above the &eThe Other Desert&r. \\n\\nThey also come in these Colors: Magenta, Red, Orange, Cyan, and Blue. \\n\\nThey all have 50 &4Hearts&r with no Armor. They don't need Armor when they have Speed! \\n\\nWhen Flying they won't Attack you, even if you provoked them. Instead they will try running away. If you hit them with a Projectile though, they will come Crashing down and forced to stay on the Ground. \\n\\nOn the Ground they will Bite you, Whip their Tail at you, and even use their powerful wings to throw gusts of wind at you!"
+				"{image:atm:textures/questpics/iceandfire/iaf_amphithere.png width:200 height:100 align:center}"
+			]
+		}
+		quest.1713E5D74658F095.quest_desc: {
+			new: [
+				"&cSirens&r look just like Mermaids, half Woman half Fish. \\n\\nThe top half is the woman part by the way. And they will change form when aggravated. \\n\\nThey spawn in groups in &cSiren Islands&r. Don't worry, even being half Fish they can still move on Land to Kill you... just slower. \\n\\nThey have 150 &4Hearts&r and no Armor. To make up for the lack of Armor they will &cHypnotise&r you with their Song if you aren't wearing Earplugs. \\n\\nBesides &cHypnotism&r, they also have some Attacks. In the &9Water&r they will charge at you and Bite you. On land they will smack you with their Claws."
+				"{image:atm:textures/questpics/iceandfire/iaf_siren.png width:250 height:100 align:center}"
+			]
+			old: [
+				"&cSirens&r look just like Mermaids, half Woman half Fish. \\n\\nThe top half is the woman part by the way. And they will change form when aggrovated. \\n\\nThey spawn in groups in &cSiren Islands&r. Don't worry, even being half Fish they can still move on Land to Kill you... just slower. \\n\\nThey have 150 &4Hearts&r and no Armor. To make up for the lack of Armor they will &cHypnotise&r you with their Song if you aren't wearing Earplugs. \\n\\nBesides &cHypnotism&r, they also have some Attacks. In the &9Water&r they will charge at you and Bite you. On land they will smack you with their Claws."
+				"{image:atm:textures/questpics/iceandfire/iaf_siren.png width:250 height:100 align:center}"
+			]
+		}
+	}
+	"chapters/storage.snbt": {
+		quest.0682DC1F2417DAEB.quest_desc: {
+			new: ["Functional Storage is a storage mod that adds various useful items to help with storage and ways of storing stacks of the same items.\\n\\nThis can be useful for items like Cobblestone, Dirt and more."]
+			old: ["Functional Storage is a storage mod that adds varuious useful items to help with storage and ways of storing stacks of the same items.\\n\\nThis can be useful for items like Cobblestone, Dirt and more."]
+		}
+	}
+	"chapters/pneumaticcraft.snbt": {
+		quest.7040CA41C0A3C2F2.quest_desc: {
+			new: [
+				"&3PCB Blueprints&r ON SALE NOW for 8 Emeralds. (Only for a limited time)."
+				"{@pagebreak}"
+			]
+			old: [
+				"&3PCB Blueprints&r ON SALE NOW for 8 Emeralds. (Only for a limited time)."
+				"{@pagebreak}"
+				"(new page placeholder text)"
+			]
+		}
+	}
+	"chapters/basic_armor.snbt": {
+		quest.34D14B807A2DAC0F.quest_desc: {
+			new: ["You think &5&lMekanism&r and &l&7Modern Industrialization&r can have all the fun? \\n\\nThis &5Quantum Armor&r has default stats similar to &cNetherite Armor&r but, like the &aMekaSuit&r it can use Energy as a shield to Negate 30% of Damage. \\n\\nIt also has upgrades which can be installed to make you even more powerful! Like Flight, Night Vision, and even the ability to recharge. \\n\\nBut the best part is that it can Linked to your Storage System! Then, you can automatically take Energy out from it and take out any Item from it no where you are. "]
+			old: ["You think &5&lMekanism&r and &l&7Modern Industrialization&r can have all the fun? \\n\\nThis &5Quantum Armor&r has default stats similar to &cNetherite Armor&r but, like the &aMekaSuit&r it can use Energy as a shield. \\nIt also has upgrades which can be installed to make you even more powerful! Like Flight, Night Vision, and even the ability to recharge. \\n\\nBut the best part is that it can Linked to your Storage System! Then, you can automatically take Energy out from it and take out any Item from it no where you are. "]
+		}
+		quest.3403D7502F7BC897.quest_desc: {
+			new: ["Quite literally invincible, nothing can hit you and do damage. (Except the Chaos Guardian's Laser Beam.) \\n\\nCurrently you need to upgrade &cNetherite Armor&r with a &eQuantum &bUpgrade&r but your friends in the &6&lATM Team&r are working at making that recipe harder! \\n\\nAnd you can't do anything to stop it! &lBWAHAHAHAHA"]
+			old: ["Quite literally invincible, nothing can hit you and do damage. \\n\\nCurrently you need to upgrade &cNetherite Armor&r with a &eQuantum &bUpgrade&r but your friends in the &6&lATM Team&r are working at making that recipe harder! \\n\\nAnd you can't do anything to stop it! &lBWAHAHAHAHA"]
+		}
+	}
+	"chapters/mahou_tsukai.snbt": {
+		quest.565703CBB06CEABF.quest_desc: {
+			new: ["I know why you are all here for; you're here for the &4&lMorgan Sword&r. \\n\\nIt is one of the powerful swords of all the &6&lATM Modpacks&r. \\n\\nFollow these Quests and you'll become an unstoppable force!"]
+			old: ["I know why you all are here for, you're here for the &4&lMorgan Sword&r. \\n\\nOne of the powerful Swords of all the &6&lATM Modpacks&r. \\n\\nFollow these Quests and you'll become an unstoppable force!"]
+		}
+	}
+	"chapters/undergarden.snbt": {
+		quest.073BA8470EA37A00.quest_desc: {
+			new: [
+				"Another Sea, just this one is much colder."
+				"{image:atm:textures/questpics/undergarden/undergarden_icy.png width:200 height:100 align:center}"
+			]
+			old: [
+				"Another Sea, just this one is much colder."
+				"{image:atm:textures/questpics/undergarden/undergarden_icey.png width:200 height:100 align:center}"
+			]
+		}
+		quest.30582B5FBED35FD1.quest_desc: {
+			new: ["&cUtheric Clusters&r and &cShards&r can be Dropped by multiple different Mobs, especially the &cRot&r Monsters. \\n\\n9 &cShards&r make 1 &cCluster&r. \\n\\nWe will then need to use an Infuser to combine &3Rogdorium&r and a &cUtheric Cluster&r to Craft &cUtheric Crystal&r."]
+			old: ["&cUtherium&r can either be Mined or dropped from &cRot Mobs&r. "]
+		}
+		quest.53FDC6C536E50A1A.quest_desc: {
+			new: ["&bGwiblings&r are friendly fish in the Seas. \\n\\nThey are smaller than &bGwibs&r and act like &2&lVanilla&r Fish!"]
+			old: ["&bGwiblings&r are friendly fish in the Seas. \\n\\nThey are smaller than &bGwibs&r and act like Vanilla Fish!"]
+		}
+		quest.70FD8856BFCD9AEE.quest_desc: {
+			new: [
+				"The largest and most dangerous &cRot Mob&r. \\n\\nThey have 80 Hearts, which I think qualifies as a Boss. \\n\\nLike all &cRot Mobs&r they will target &2Stoneborns&r and &7Forgottens&r and will drop &cUtheric Shards&r."
+				"{image:atm:textures/questpics/undergarden/undergarden_rotbeast.png width:100 height:100 align:center}"
+			]
+			old: [
+				"The largest and most dangerous &cRot Mob&r. \\n\\nThey have 80 Hearts, which I think qualifies as a Miniboss. \\n\\nLike all &cRot Mobs&r they will target &2Stoneborns&r and &7Forgottens&r and will drop &cUtheric Shards&r."
+				"{image:atm:textures/questpics/undergarden/undergarden_rotbeast.png width:100 height:100 align:center}"
+			]
+		}
+		quest.51E2728C5E35A152.quest_desc: {
+			new: ["Froststeel spawns in the Frozen Biomes: Frostfields, Frosty Smogstem Forests, and probably Icy Seas. \\n\\nIt spawns in Shiverstone which replaces Depthrock in these Biomes. The Shiverstone will act similar to Ice as in it is slippery and slows you down a little. \\n\\nYou might also find some Nuggets in Munchers bellies!"]
+			old: ["Froststeel spawns in the Frozen Biomes: Frostfields, Frosty Smogstem Forests, and probably Icey Seas. \\n\\nIt spawns in Shiverstone which replaces Depthrock in these Biomes. The Shiverstone will act similar to Ice as in it is slippery and slows you down a little. \\n\\nYou might also find some Nuggets in Munchers bellies!"]
+		}
+		quest.744DBE831C120B2F.quest_desc: {
+			new: [
+				"Is that rock moving? Oh wait that isn't a rock, it's a &aMog&r! \\n\\n&aMogs&r can be bred together with Depthrock Pebbles and on death might drop more Pebbles or Mogmoss! \\n\\nMogmoss can be used in many different recipes!"
+				"{image:atm:textures/questpics/undergarden/undergarden_mog.png width:100 height:100 align:center}"
+			]
+			old: [
+				"Is that rock moving? Oh wait that isn't a rock, it's a &2Mog&r! \\n\\n&2Mogs&r can be bred together with Depthrock Pebbles and on death might drop more Pebbles or Mogmoss! \\n\\nMogmoss can be used in many different recipes!"
+				"{image:atm:textures/questpics/undergarden/undergarden_mog.png width:100 height:100 align:center}"
+			]
+		}
+		quest.4D836B9D9E3B898F.title: {
+			new: "&aStoneborn&r"
+			old: "&2Stoneborn&r"
+		}
+		quest.744DBE831C120B2F.title: {
+			new: "&aMog&r"
+			old: "&2Mog&r"
+		}
+		quest.4D836B9D9E3B898F.quest_desc: {
+			new: [
+				"&aStoneborns&r are the perfect mix of Villagers and Iron Golems. \\n\\nYou can trade with them by Right Clicking them. \\n\\nAnd they will fight off Hostile Mobs (or Players who hit them)."
+				"{image:atm:textures/questpics/undergarden/undergarden_stoneborn.png width:100 height:150 align:center}"
+			]
+			old: [
+				"&2Stoneborns&r are the perfect mix of Villagers and Iron Golems. \\n\\nYou can trade with them by Right Clicking them. \\n\\nAnd they will fight off Hostile Mobs (or Players who hit them)."
+				"{image:atm:textures/questpics/undergarden/undergarden_stoneborn.png width:100 height:150 align:center}"
+			]
+		}
+		quest.76CDC18D7A208512.quest_desc: {
+			new: ["In The &2&lUndergarden&r, &cRot Mobs&r: &cRotling&f, &cRotwalker&f, &cRotbelcher&f, and the &cRotbeast&r can infect you with &cUtherium&r. \\n\\nIt will show up as Red Bars above your Hunger Bars if you catch it. After 4 full Bars red lines will appear on your screen. At 8 Bars the Bars will start shaking to warn you it's getting worse. At 10 Bars all of them will glow and this is when you start taking Damage. \\n\\n&cRot&r will slowly go away on its own unless it is full. You can also get Purity from Mysterious Totems or Eat &3Rogdorium&r to get rid of it. \\n\\nBoth of these come from the Depths, which Spawn below Y Level 0. You'll need a &aForgotten Pickaxe&r or another Pickaxe of the same Tier like &6Allthemodium&r to reach it. \\n\\nThe only way to prevent the &cRot&r is by Infusing your Armor with &3Rogdorium&r using the Infuser."]
+			old: ["In The &2&lUndergarden&r, &cRot Mobs&r can infect you with &cUtherium&r. In lower doses, this infection will decay over time. In high enough doses, it won't decay, and will have to be cured with &3Rogdorium&r, which is only found deep in the Dreadrock regions. You can either consume it, or infuse your armor with it to ward off this infection. I'll even give you some &3Rogdorium&r on the house!"]
+		}
+		quest.17C2C8F64B4AE6EE.quest_desc: {
+			new: [
+				"&2Dwellers&r are the Cows of &2&lUndergarden&r. \\n\\nThey are Passive and will drop Leather and Dweller Meat on death. \\n\\nThank God they can't be milked, I don't want any milk these &2Dwellers&r make."
+				"{image:atm:textures/questpics/undergarden/undergarden_dweller.png width:100 height:100 align:center}"
+			]
+			old: [
+				"&2Dwellers&r are the Cows of &2&lUndergarden&r. \\nThey are Passive and will drop Leather and Dweller Meat on death. \\n\\nThank God they can't be milked, I don't want any milk these &2Dwellers&r make."
+				"{image:atm:textures/questpics/undergarden/undergarden_dweller.png width:100 height:100 align:center}"
+			]
+		}
+	}
+	"chapters/allthemodium.snbt": {
+		quest.5BA986D7928BF09F.quest_desc: {
+			new: ["The Piglich is a Boss added by &6&lAllthemodium&r. \\n\\nHe has 9999 Hearts and currently has no attacks but trust me when he does they will be devastating! \\n\\nWhen killed he'll drop his Heart which will be needed for Alloys and the ATM Star! \\n\\n(Look into ways of farming them like with HNN or EnderIO!)"]
+			old: ["The Piglich is a Boss added by &6&lAllthemodium&r. \\n\\nHas he 1000 Hearts and currently has no attacks but trust me when he does they will be devastating! \\n\\nWhen killed he'll drop his Heart which will be needed for Alloys and the ATM Star! \\n\\n(Look into ways of farming them like with HNN or EnderIO!)"]
+		}
+	}
+	"chapters/pylons.snbt": {
+		quest.18246A48C20B29D8.quest_desc: {
+			new: ["The Infusion Pylon works similar as a Beacon just much better and cheaper! \\nWhen a Potion Effect is put in by a Potion Filter, it will continuously give you the Potion Effect while you're in the set Chunk area."]
+			old: ["The Infusion Pylon works similar as a Beacon just much better and cheaper! \\nWhen a Potion Effect is put in by a Potion Filter, it will continuously give you the Potion Effect no matter where you are! \\n\\nYou heard me right, no longer is there a set radius for the Infusion Pylon, now it will reach you wherever."]
+		}
+		quest.011F787E620DE9E8.quest_desc: {
+			new: ["To set the Mob Filter you just have to click the Mob you never want to see again, or prevent accidentally killing, with the Mob Filter. \\n\\nEach Filter can only hold 1 Mob so if you want Zombies, Skeletons, Spiders, Creepers, and Endermen to no longer spawn you'll need 5 Mob Filters. \\n\\nYou can exchange the Mob in it by simplying clicking a different Mob with it."]
+			old: ["To set the Mob Filter you just have to click the Mob you never want to see again, with the Mob Filter. \\n\\nEach Filter can only hold 1 Mob so if you want Zombies, Skeletons, Spiders, Creepers, and Endermen to no longer spawn you'll need 5 Mob Filters. \\n\\nYou can exchange the Mob in it by simplying clicking a different Mob with it."]
+		}
+		quest.12ED1EE85E146A4B.quest_desc: {
+			new: ["Harvester Pylons work as a very simple Auto-Farm. Put the Pylon on or in the Water Source and it will automatically harvest and replant Crops that are fully grown in the set area around it. \\n\\nThe area can be set to 3x3, 5x5, 7x7, or 9x9 Blocks around the Pylon. \\n\\nIt will need a Hoe to use on the Plants and will need an Inventory like a chest above it to put the Crops. Do all that and if it's turned On it will start farming!\\n\\n(Careful when using a lot of modifiers with it like Lilypads or fertilizer as when it goes very fast farming it can be a TPS eater)."]
+			old: [
+				"Harvester Pylons work as a very simple Auto-Farm. Put the Pylon on or in the Water Source and it will automatically harvest and replant Crops that are fully grown in the set area around it. "
+				""
+				"The area can be set to 3x3, 5x5, 7x7, or 9x9 Blocks around the Pylon. "
+				""
+				"It will need a Hoe to use on the Plants and will need an Inventory like a chest above it to put the Crops. Do all that and if it's turned On it will start farming!"
+			]
+		}
+		quest.5B5FC539BD1F4A73.quest_desc: {
+			new: ["This Pylon is all about blocking Mob Spawns. \\n\\nYou can use Mob Filters to block spawns of only certain Mobs or use the Lifeless Filter to block all Mob spawns! \\n\\nYou can stack multiple Mob Filters to block off more spawns. Plus you can change the Working Area for how far it blocks those Mob Spawns. \\n\\nIf you use the Lifeless Filter it will ignore all those settings."]
+			old: [
+				"This Pylon is all about blocking Mob Spawns. "
+				""
+				"You can use Mob Filters to block spawns of only certain Mobs or use the Lifeless Filter to block all Mob spawns! "
+				""
+				"You can stack multiple Mob Filters to block off more spawns. Plus you can change the Working Area for how far it blocks those Mob Spawns. "
+				""
+				"If you use the Lifeless Filter it will ignore all those settings."
+			]
+		}
+		quest.5C2C29ECA67F9B49.quest_desc: {
+			new: ["With the Lifeless Filter you will never have to worry about any Mob spawns within a 25x25 Block area. \\n\\nThat's enough to cover every distance Mobs spawn near the player. Hostile or Passive. \\n\\nThis includes every Y Level as well, above or below the Pylon, so no more worrying about lighting up caves! \\n\\nThere's no Whitelisting with this Filter, it will prevent every Mob Spawn."]
+			old: [
+				"With the Lifeless Filter you will never have to worry about any Mob spawns within a 25x25 Chunk area. "
+				""
+				"This doesn't include Forced Spawns though, that is Mobs spawned from Spawners or even Spawn Eggs!"
+				""
+				"The 25x25 will cover every distance Mobs spawn near the player. Hostile or Passive. "
+				""
+				"This includes every Y Level as well, above or below the Pylon, so no more worrying about lighting up caves! "
+				""
+				"There's no Whitelisting with this Filter, it will prevent every Mob Spawn."
+			]
+		}
+	}
+	"chapters/bounty_board.snbt": {
+		quest.08D1CC753F6B4283.quest_desc: {
+			new: ["The Elder Guardian was considered a third Boss for Minecraft before the Warden, but I consider him a Miniboss. \\n\\nThe Elder Guardians spawn in Ocean Monuments. Three of them spawn there and will inflict Mining Fatigue on anyone nearby. \\n\\nIf you want the treasures of the Ocean Monument, you'll need to find and kill them! (Tip: I've always found 1 in the top Room, 1 on the far left, and 1 on the far right!) \\n\\nThey have 80 Hearts and attack like normal Guardians, Lasers and Thorns! \\n\\nOn death they will drop: Sponges, Prismarine, and their lunch..."]
+			old: ["The Elder Guardian was considered a third Boss for Minecraft before the Warden, but I consider him a Miniboss. \\n\\nThe Elder Guardians spawn in Ocean Monuments. Three of them spawn there and will inflict Mining Fatigue on anyone nearby. \\n\\nIf you want the treasures of the OCean Monument, you'll need to find and kill them! (Tip: I've always found 1 in the top Room, 1 on the far left, and 1 on the far right!) \\n\\nThey have 80 Hearts and attack like normal Guardians, Lasers and Thorns! \\n\\nOn death they will drop: Sponges, Prismarine, and their lunch..."]
+		}
+		quest.3813F5C1760C3A79.quest_desc: {
+			new: ["Piglin Brutes being here might cause controversy but I consider them Minibosses. \\n\\nThey spawn in Bastions with regular Piglins but these are Hostile not Neutral. Personally I hate that, especially since if you hit them all Piglins will turn Hostile on you. \\n\\nThey have 50 Hearts and a Golden Axe to hit you. Usually Golden Axes barely do any damage, but when they use it, it is god tier somehow! \\n\\nThey drop nothing and act more like an obstacle for Bastions!"]
+			old: ["Piglin Brutes being here might cause controversey but I consider them Minibosses. \\n\\nThey spawn in Bastions with regular Piglins but these are Hostile not Neutral. Personally I hate that, especially since if you hit them all Piglins will turn Hostile on you. \\n\\nThey have 50 Hearts and a Golden Axe to hit you. Usually Golden Axes barely do any damage, but when they use it, it is god somehow! \\n\\nThey drop nothing and act more like an obstacle for Bastions!"]
+		}
+	}
+	"chapters/building_tips.snbt": {
+		quest.1972B36F72808D55.quest_desc: {
+			new: ["Only some of these stones are chipped though."]
+			old: ["Only some of theses stones are chipped though."]
+		}
+		quest.3E4B27759C973006.quest_desc: {
+			new: ["&l&6Framed Blocks&r is the single most important Building Mod. In fact if you give me a Modpack and &l&6Framed Blocks&r is not in it, I won't play. It is that important! \\n\\n&l&6Framed Blocks&r gives us mock Blocks that can be filled in with any Block that isn't a Block Entity (Block Entities are Blocks like Crafting Table, Furnace, or Enrichment Chamber). \\n\\nThese Frames can be just about any shape or anything! From vertical Slabs, to slopes, even quarter blocks! \\n\\nYou want &5Netherite&r Stairs? Then use Framed Blocks! You want a Haybale Crafting Table? You can get it! You want perfect angles in your build? Then start making &l&6Framed Blocks&r!"]
+			old: ["&l&6Framed Blocks&r is the single most important Building Mod. Infact if you give me a Modpack and &l&6Framed Blocks&r is not in it, I won't play. It is that important! \\n\\n&l&6Framed Blocks&r gives us mock Blocks that can be filled in with any Block that isn't a Block Entity (Block Entities are Blocks like Crafting Table, Furnace, or Enrichment Chamber). \\n\\nThese Frames can be just about any shape or anything! From vertical Slabs, to slopes, even quarter blocks! \\n\\nYou want &5Netherite&r Stairs? Then use Framed Blocks! You want a Haybale Crafting Table? You can get it! You want perfect angles in your build? Then start making &l&6Framed Blocks&r!"]
+		}
+		quest.53CE66D760CEFD7E.quest_desc: {
+			new: ["Sinks, Toilets, and Baths! \\n\\nEverything you need to keep fresh and hygienic! \\n\\nAll of them hold Water and yes you can sit on the Toilets."]
+			old: ["Sinks, Toilets, and Baths! \\n\\nEverything you need to keep fresh and hygenic! \\n\\nAll of them hold Water and yes you can sit on the Toilets."]
+		}
+		quest.6B0D84B730C6C76C.quest_desc: {
+			new: ["The 16 Colors &2&lMinecraft&r gives you isn't enough? \\n\\nWell I guess you could have 18 more! \\n\\n&l&cDy&6en&ea&ami&bcs&r gives us 18 more Dyes all which can be used for the exact same Items and Blocks &2&lMinecraft's&r Dyes do! \\n\\nYou want a &6Peach&r Candle? You can get one! You want a &dBubblegum&r Shulker? Why not! You want a &eFluorescent&r Bed? Of course!"]
+			old: ["The 16 Colors &2&lMinecraft&r gives you isn't enough? \\n\\nWell I guess you could have 18 more! \\n\\n&l&cDy&6en&ea&ami&bcs&r gives us 18 more Dyes all which can be used for the exact same Items and Blocks &2&lMinecraft's&r Dyes do! \\n\\nYou want a &6Peach&r Candle? You can get one! You want a &dBumblegum&r Shulker? Why not! You want a &eFluorscent&r Bed? Of course!"]
+		}
+		quest.22D2CFDDB06C720C.quest_desc: {
+			new: ["Tools are very important in &2&lMinecraft&r but so is inventory space. So why not clear some space up by making a Paxel! \\nPaxels are a combination of Pickaxes (P), Axes (axe), and Shovels (els). \\n\\nThey can strip wood, make paths, and mine any blocks a pickaxe/axe/shovel of its tier can!"]
+			old: ["Tools are very important in &2&lMinecraft&r but so is inventory space. So why not clear some space up by making a Paxel! \\nPaxels are a combination of Pickaxes (P), Axes (axe), and Shovels (els). \\n\\nThey can strip wood, make paths, and mine any blocks that same pickaxe/axe/shovel tier can!"]
+		}
+		quest.027E6E294D9E1375.quest_desc: {
+			new: ["Take notes &lCorail&r! This is how you do Holidays! (I say this with 100% love, we love you &lCorail&r!) \\n\\nThis addition adds plenty of decorations for Christmas and Halloween. \\n\\nFrom Christmas Trees, Presents, and Lights for Christmas to Pumpkins, Spiders, and Witch Hats for Halloween."]
+			old: ["Take notes &lCorail&r! This is how you do Holidays! (I say this will 100% love, we love you &lCorail&r!) \\n\\nThis addition adds plenty of decorations for Christmas and Halloween. \\n\\nFrom Christmas Trees, Presents, and Lights for Christmas to Pumpkins, Spiders, and Witch Hats for Halloween."]
+		}
+		quest.5E5D5D28D82F6891.quest_desc: {
+			new: ["&l&9X&cy&aC&8r&aa&cf&9t&r adds plenty of Glasses with its &lWorld Core&r! \\n\\nFrom ones you can walk through, to glowing ones, to stronger ones!"]
+			old: ["&l&9X&cy&aC&8r&aa&cf&9t&r adds plenty of Glasses with it's &lWorld Core&r! \\n\\nFrom ones you can walk through, to glowing ones, to stronger ones!"]
+		}
+		quest.3FD9DC6B7844A79C.quest_desc: {
+			new: ["I've always hated how boring Concrete is, especially in real life. \\n\\nWell at least in &2&lMinecraft&r with the &l&bChipped&r Mod we can get different designs with it!"]
+			old: ["I've always hated how boring Concrete is, especially in real life. \\n\\nWell atleast in &2&lMinecraft&r with the &l&bChipped&r Mod we can get different designs with it!"]
+		}
+		quest.10A2E758D7743DD0.quest_desc: {
+			new: ["The &5&lEternal Starlight&r is home to plenty of unique Items, Mobs, and Blocks. \\n\\nTrees as well! \\n\\nYou can find these Trees all over the Dimension in almost every Biome."]
+			old: ["The &5&lEternal Starlight&r is home to plenty of unique Items, Mobs, and Blocks. \\n\\nTrees aswell! \\n\\nYou can find these Trees all over the Dimension in almost every Biome."]
+		}
+		quest.3889D0255074CE85.quest_desc: {
+			new: ["&bMacaw&r decided the furniture wasn't enough, he needed his Macaw home to have more than just natural lighting from his &b&lMacaw Windows&r. \\n\\nSo now we have &b&lMacaw's Lights and Lamps&r which adds all sorts of Light Sources. \\n\\nFrom Lamps to Lanterns to Chandeliers!"]
+			old: ["&bMacaw&r decided the furniture wasn't enough, he needed his Macaw home to have more than just natural lighting from his &b&lMacaw Windows&r. \\n\\nSo now we have &b&lMacaw's Lights and Lamps&r which adds all sorts of Light Sources. \\n\\nFrom Lamps to Lanterns to Chanderliers!"]
+		}
+	}
+	"chapters/occultism.snbt": {
+		quest.690B89D23134B624.quest_desc: {
+			new: [
+				"Grab your chalks, draw your &dRonaza's Contact&r ritual, and get ready to create the ULTIMATE CHALK!"
+				""
+				"Instead of having to lug around a full set of 16 chalks, you can use the Rainbow Chalk to paint a color-changing Rune that counts as any of them!"
+			]
+			old: [
+				"Grab your chalks, draw your &dRonaza's Contact&r ritual, and get ready to create the ULTIMATE CHALK*!"
+				""
+				"Instead of having to lug around a full set of 16 chalks, you can use the Rainbow Chalk to paint a color-changing Rune that counts as any of them!"
+				""
+				"&8*Does not include Foundation Chalk. Make the Void Chalk to include those&r"
+			]
+		}
+		quest.54378277B8D28B1D.quest_desc: {
+			new: ["An alternative to the Rainbow Chalk, for those who prefer the colors of Foundation Chalk.\\n\\nHas the same function as the Rainbow Chalk, except all the runes will cycle between Foundation Chalk colors."]
+			old: [
+				"An \"upgrade\" to the Rainbow Chalk, for those who don't like the rapid color-switching runes ruining their tediously crafted aesthetic. "
+				""
+				"Has the same function as the Rainbow Chalk, except all the runes will show up as white. Additionally, it works for foundation chalk as well."
+			]
+		}
+	}
+	"chapters/apothic_enchanting.snbt": {
+		quest.001A348054127235.quest_desc: {
+			new: ["&5Budding Amethyst&r can be useful for Crafting Recipes and even just Growing &5Amethyst&r! \\n\\nWith a &5Amethyst Block&r, &a60 Eterna&r, between &c30% &fand &c50% Quanta&r, and &550% Arcana&r we can &d&lInfuse&r one. \\n\\nTo get all those stats we can use 10 &9Deepshelves&r (not &9Dormant&r ones), 2 &2Melonshelves&r, and 7 &7Basic Bookshelves&r.\\n\\nOr, if you chose &bSeashelves&r, you can use 11 &bCrystalline Seashelves&r and 1 &bInfused Seashelf&r."]
+			old: ["&5Budding Amethyst&r can be useful for Crafting Recipes and even just Growing &5Amethyst&r! \\n\\nWith a &5Amethyst Block&r, &a60 Eterna&r, between &c30% &fand &c50% Quanta&r, and &550% Arcana&r we can &d&lInfuse&r one. \\n\\nTo get all those stats we can use 15 &4Glowing Hellshelves&r and 4 &2Melonshelves&r."]
+		}
+		quest.377D6CF86BC1C64F.quest_desc: {
+			new: ["The &8Tome of Scrapping&r will only take off half the &5Enchantments&r, while the &8Tome of Superior Scrapping&r will take every &5Enchantment&r off the Item! \\n\\nBoth of these &8Tomes&r will break the Item in use though. \\n\\nTo &d&lInfuse&r our &8Tome of Scrapping&r into a &8Tome of Superior Scrapping&r you can use 3 &9Echoing Sculkshelves&r and 15 &7Basic Bookshelves&r.\\n\\nOr, if you want this &8Tome&r on &2&lFrontier&r, you can use 8 &bCrystalline Seashelves&r."]
+			old: ["The &8Tome of Scrapping&r will only take off half the &5Enchantments&r, while the &8Tome of Superior Scrapping&r will take every &5Enchantment&r off the Item! \\n\\nBoth of these &8Tomes&r will break the Item in use though. \\n\\nTo &d&lInfuse&r our &8Tome of Scrapping&r into a &8Tome of Superior Scrapping&r we can use 3 &9Echoing Sculkshelves&r and 15 Bookshelves, or 4 Draconium Blocks."]
+		}
+		quest.784466C3813AA506.quest_desc: {
+			new: ["Ever wanted to pick up mobs? We...have Soul Gems and Creature Catchers for that.\\n\\nLet's just ignore those for now and focus on the option &5&lApotheosis&r offers. The &5Flimsy Ender Lead&r is the cheapest variant of &5Ender Lead&r, but also the weakest, and most fragile. It can only hold animals, and breaks after 8 uses."]
+			old: ["Ever wanted to pick up mobs? We...have Soul Gems, Mob Imprisonment Tools, and Creature Catchers for that.\\n\\nLet's just ignore those for now and focus on the option &5&lApotheosis&r offers. The &5Flimsy Ender Lead&r is the cheapest variant of &5Ender Lead&r, but also the weakest, and most fragile. It can only hold animals, and breaks after 8 uses."]
+		}
+		quest.79AF63E77AD70A93.quest_desc: {
+			new: ["&7Basic Bookshelves&r are your starting point, but definitely not your end point. Atleast not &7Basic Bookshelves&r. \\n\\nWith only &7Basic Bookshelves&r you can only get &aEterna&r up and to a max of 30. \\n(I will explain the &5Enchantment Levels&r soon but just know you need them up)\\n\\n(&7Basic Bookshelves&r and vanilla &7Bookshelves&r are interchangeable)"]
+			old: ["&7Bookshelves&r are your starting point, but definitely not your end point. Atleast not normal &7Bookshelves&r. \\n\\nWith only normal &7Bookshelves&r you can only get &aEterna&r up and to a max of 30. \\n(I will explain the &5Enchantment Levels&r soon but just know you need them up)"]
+		}
+		quest.3D31B94CC42BCE43.quest_desc: {
+			new: ["The &8Tome of Extraction&r is the &8Tome&r we are looking for! It will take off all &5Enchantments&r and leave the Item alone!\\n\\nTo make it we'll need to &d&lInfuse&r our &8Tome of Superior Scrapping&r. \\n\\nWe can just use our previous &9Sculkshelf&r setup for this."]
+			old: ["The &8Tome of Extraction&r is the &8Tome&r we are looking for! It will take off all &5Enchantments&r and leave the Item alone! \\n\\nTo make it we'll need to &d&lInfuse&r our &8Tome of Superior Scrapping&r. \\n\\nWe can just use our previous setup for this."]
+		}
+		quest.235E3C386E8D36A3.quest_desc: {
+			new: [
+				"This is where the seperation of &4Hellshelves&r and &bSeashelves&r end! \\n\\nFirst, we'll need to Craft a &9Dormant Deepshelf&r. These are just 6 &8Cracked Deepslate Tiles&r and 3 &7Books&r. \\n\\nThen, we'll need &a60 Eterna&r, &c40% Quanta&r, and &540% Arcana&r. We can get that with 12 &bCrystalline Seashelves&r or 13 &4Glowing Hellshelves&r! \\n\\nFinally, we can &d&lInfuse&r our &9Dormant Deepshelves&r into regular &9Deepshelves&r!"
+				"{image:atm:textures/questpics/apothic/enchant_deepshelf.png width:100 height:100 align:center}"
+			]
+			old: [
+				"This is where the seperation of &4Hellshelves&r and &bSeashelves&r end! \\n\\nFirst, we'll need to Craft a &9Dormant Deepshelf&r. These are just 6 &8Cracked Deepslate Tiles&r and 3 &7Books&r. \\n\\nThen, we'll need &a60 Eterna&r, &c40% Quanta&r, and &540% Arcana&r. We can get that with 12 &bCrystalline Seashelves&r or 12 &4Glowing Hellshelves&r! \\n\\nFinally, we can &d&lInfuse&r our &9Dormant Deepshelves&r into regular &9Deepshelves&r!"
+				"{image:atm:textures/questpics/apothic/enchant_deepshelf.png width:100 height:100 align:center}"
+			]
+		}
+		quest.61217D80BFF8A858.quest_desc: {
+			new: ["The third and final tier of &5Ender Lead&r is here! This one is unbreakable and can even bind mobs to Spawners. It will require a considerably more tricky &d&lInfusion&r setup. We'll need at least &a75 Eterna&r, &c85% Quanta&r, and between &560-85% Arcana&r.\\n\\nYou can get this with 4 &9Soul-Touched Sculkshelves&r, 4 &9Echoing Sculkshelves&r, 3 &7Stoneshelves&r, and 2 &7Basic Bookshelves&r. Oh, and you also need a Witch in the Ender Lead used for this &d&lInfusion&r."]
+			old: ["The third and final tier of &5Ender Lead&r is here! This one is unbreakable and can even bind mobs to Spawners. It will require a considerably more tricky &d&lInfusion&r setup. We'll need at least &a75 Eterna&r, &c85% Quanta&r, and between &560-85% Arcana&r.\\n\\nYou can get this with 4 &9Soul-Touched Sculkshelves&r, 4 &9Echoing Sculkshelves&r, 3 &7Stoneshelves&r, and 2 vanilla Bookshelves. Oh, and you also need a Witch in the Ender Lead used for this &d&lInfusion&r."]
+		}
+		quest.0F3A0A4DC18E5E55.quest_desc: {
+			new: ["&aEterna&r sets the &5Enchantment Level&r which determines what &5Enchantments&r you can or will get! \\n\\nIt's default is &a0&r and max is determined by your &lWorld Tier&r.\\n\\n&a30&r on &9&lHaven&r.\\n&a45&r on &2&lFrontier&r.\\n&a60&r on &e&lAscent&r.\\n&a75&r on &6&lSummit&r.\\n&a100&r on &4&lPinnacle&r.\\n\\nCheck out the Apotheosis Gear chapter or the linked quests in this chapter to learn more about &lWorld Tiers&r!\\n\\nAlmost all &7Bookshelves&r will give &aEterna&r but each has max they can set it to."]
+			old: ["&aEterna&r sets the &5Enchantment Level&r which determines what &5Enchantments&r you can or will get! \\n\\nIt's default is &a0&r and max is &a100&r. \\n\\nAlmost all &7Bookshelves&r will give &aEterna&r but each has max they can set it to."]
+		}
+		quest.78BFDD3A9B996655.quest_desc: {
+			new: ["A considerable step up from the &5Flimsy Ender Lead&r. Now, it can hold hostile mobs as well, and will break after 64 uses. To get this, we will need at least &a45 Eterna&r, &c25% Quanta&r, and &540% Arcana&r.\\n\\nThis can be achieved with 9 &bCrystalline Seashelves&r, or, if you chose &4Hellshelves&r, 9 &4Glowing Hellshelves&r and 8 Candles (Tip: You can fit up to 4 candles into one block)"]
+			old: ["A considerable step up from the &5Flimsy Ender Lead&r. Now, it can hold hostile mobs as well, and will break after 64 uses. To get this, we will need at least &a45 Eterna&r, &c25% Quanta&r, and &540% Arcana&r.\\n\\nThis can be achieved with 9 &bCrystalline Seashelves&r, or, if you prefer &4Hellshelves&r, 9 &4Glowing Hellshelves&r and 8 Candles (Tip: You can fit up to 4 candles into one block)"]
+		}
+		quest.24C757B8AA6841F6.quest_desc: {
+			new: ["&5&lApotheosis&r knows how annoying &3Tridents&r can be to get so they made it easier... well kinda easier! \\n\\nYou can now make an &3Inert Trident&r and &d&lInfuse&r it to get a normal &3Trident&r. \\n\\nThe &3Trident&r requires between &a40 Eterna&r, &c20%-50% Quanta&r, and atleast &535% Arcana&r. \\n\\nYou can get this with 5 &7Basic Bookshelves&r and 3 &9Echoing Sculkshelves&r.\\n\\nOr, if you really want a &3Trident&r on &2&lFrontier&r, you can also get this with 2 &bCrystalline Seashelves&r and 4 &bInfused Seashelves&r."]
+			old: ["&5&lApotheosis&r knows how annoying &3Tridents&r can be to get so they made it easier... well kinda easier! \\n\\nYou can now make an &3Inert Trident&r and &d&lInfuse&r it to get a normal &3Trident&r. \\n\\nThe &3Trident&r requires between &a40 Eterna&r, &c20%-50% Quanta&r, and atleast &535% Arcana&r. \\n\\nYou can get this with 1 &7Bookshelf&r, 4 &9Echoing Sculkshelf&r, and 1 &2Melonshelf&r."]
+		}
+		quest.45161821C221EF0B.quest_desc: {
+			new: ["Once we get those 15 &4Hellshelves&r around our &5Enchantment Table&r, we'll have &a45 Eterna&r and &c30% Quanta&r in our &5Table&r. \\n\\nThis is the perfect amount to &d&lInfuse&r our &4Hellshelves&r! \\n\\n&4Infused Hellshelves&r give &a5 Eterna&r with a max of &a60 Eterna&r, along with &c5% Quanta&r. \\n\\nThese can be Crafted with other Items to make different &7Bookshelves&r, for the ones we want we'll need 13 &4Infused Hellshelves&r! \\n\\nOf course, with me being soooo generous, you'll only need to collect 8!"]
+			old: ["Once we get those 15 &4Hellshelves&r around our &5Enchantment Table&r, we'll have &a45 Eterna&r and &c30% Quanta&r in our &5Table&r. \\n\\nThis is the perfect amount to &d&lInfuse&r our &4Hellshelves&r! \\n\\n&4Infused Hellshelves&r give &a5 Eterna&r with a max of &a60 Eterna&r, along with &c5% Quanta&r. \\n\\nThese can be Crafted with other Items to make different &7Bookshelves&r, for the ones we want we'll need 12 &4Infused Hellshelves&r! \\n\\nOf course, with me being soooo generous, you'll only need to collect 8!"]
+		}
+		quest.7C758209D06ED0E3.quest_desc: {
+			new: ["By combining an &4Infused Hellshelf&r with some &eGlowstone&r we can make &4Glowing Hellshelves&r! \\n\\nThese have the same &aEterna&r and &cQuanta&r, but give &53.3333% Arcana&r. \\n\\nThis will be helpful in later &d&lInfusions&r, like if we wish to use 13 of them to &d&lInfuse&r a &9Dormant Deepshelf&f into a &9Deepshelf&r!"]
+			old: ["By combining an &4Infused Hellshelf&r with some &eGlowstone&r we can make &4Glowing Hellshelves&r! \\n\\nThese have the same &aEterna&r and &cQuanta&r, but give &53% Arcana&r. \\n\\nThis will be helpful in later &d&lInfusions&r, like if we wish to use 12 of them to &d&lInfuse&r a &9Dormant Deepshelf&f into a &9Deepshelf&r!"]
+		}
+		quest.78E66F1DE42C747A.quest_desc: {
+			new: ["&9Echo Shards&r can be pretty annoying to farm, plus we'll need a lot of them! So why not have an easier way of Farming them. \\n\\nWith &d&lInfusion&r we can make 1 &9Echo Shard&r into 4! \\n\\nWe'll need &a70 Eterna&r, &c50% Quanta&r, and &550% Arcana&r. \\n\\nTo get that, we can use either of the following:\\n\\n14 &9Deepshelves&r, that aren't &9Dormant&r!\\n13 &4Glowing Hellshelves&r and 2 &9Deepshelves&r!\\n12 &bCrystalline Seashelves&r and 2 &9Deepshelves&r!"]
+			old: ["&9Echo Shards&r can be pretty annoying to farm, plus we'll need a lot of them! So why not have an easier way of Farming them. \\n\\nWith &d&lInfusion&r we can make 1 &9Echo Shard&r into 4! \\n\\nWe'll need &a70 Eterna&r, &c50% Quanta&r, and &550% Arcana&r. \\n\\nTo get that, we can use 12 &4Glowing Hellshelves&r and 2 &9Deepshelves&r, that aren't &9Dormant&r!"]
+		}
+	}
+	"chapters/forbidden__arcanus.snbt": {
+		quest.79C9875A1A494762.quest_desc: {
+			new: ["If you'd rather not use &9Corrupt Souls&r to grow Edelwood, you can rest on Luck! \\n\\nThe Wandering Trader has a chance of selling Growing Edelwood to you, which can be planted to grow Edelwood. \\n\\nWandering Trader is very random though, try using Trader Carpets to at least know where he'll spawn!"]
+			old: ["If you'd rather not use &9Corrupt Souls&r to grow Edelwood, you can rest on Luck! \\n\\nThe Wandering Trader has a chance of selling Growing Edelwood to you, which can be planted to grow Edelwood. \\n\\nWandering Trader is very random though, try using Trader Carpets to atleast know where he'll spawn!"]
+		}
+		quest.580148D1141446A6.quest_desc: {
+			new: [
+				"&c&lNether&r too scary for you? Then, you can look for Souls in the &2&lOverworld&r!\\n\\nWithin your World (I made you go to Dark Forests because old &l&6Forbidden \\& Arcanus&r used to have Blocks there) you might find some Lost Souls wandering around.\\n\\nYou can kill them for the Souls that they drop! It is much less efficient though...\\n"
+				"If you are having troubles finding Souls, you might wanna look into Soul Looting enchantment on your sword. Killing mobs with this enchantment will occasionally spawn Souls."
+			]
+			old: [
+				"&c&lNether&r too scary for you? Then, you can look for Souls in the &2&lOverworld&r!\\n\\nWithin your World (I made you go to Dark Forests because old &l&6Forbidden \\& Arcanus&r used to have Blocks there) you might find some Lost Souls wandering around.\\n\\nYou can kill them for the Souls that they drop! It is much less efficient though...\\n"
+				"If you are having troubles finding Souls, you might wanna look into Soul Looting enchantment on your sword. Killing mobs with this enchantment will occassionally spawn Souls."
+			]
+		}
+	}
+	"chapters/applied_energistics_2.snbt": {
+		quest.79D2617E01481281.quest_desc: {
+			new: ["To get started with AE2, you will need to mine an important resource for the mod known as &bCertus Quartz&f. You will find Certus Quartz Crystals in Meteorites that you can mine for Certus Quartz &eDust&f and &eCrystals&f."]
+			old: ["To get started with AE2, you will need to mine an important resource for the mod known as &bCertus Quartz&f. You will find Certus Quartz Crystals in Meteroites that you can mine for Certus Quartz &eDust&f and &eCrystals&f."]
+		}
+		quest.51236544BFEF487B.quest_desc: {
+			new: ["It is time to find &eMeteorites&r that contain &bSky Stone&r. They are found buried underground, typically near the surface, and contain a &bMysterious Cube&f in its center.\\n\\nThis cube contains all of the different &ePresses&r used in the Inscriber to make AE2's special crafting components.\\n\\nThe easiest way to locate a meteorite is by crafting a &eMeteorite Compass&r by placing a compass inside of a Charger."]
+			old: ["It is time to find &eMeteorites&f that contain &bSky Stone&f. These can be either on the surface or underground, and contain a &bMysterious Cube&f in its center.\\n\\nThis cube contains all of the different &ePresses&f used in the Inscriber to make AE2's special crafting components.\\n\\nThe easiest way to locate a meteorite is by crafting a &eMeteorite Compass&r by placing a compass inside of a Charger."]
+		}
+		quest.33ADE41526C39AFD.quest_desc: {
+			new: ["This card is pretty much the Void Upgrade from any Sophisticated Mod. \\n\\nWhenever a Card this is assigned to is Full, all Items that come into it will be Voided. \\n\\nThis is very helpful for when you don't want autofarms filling up your Storage past capacity."]
+			old: ["This behaviour is comparable to something like a Functional Storage drawer, wherein each compartment holds a set number of stacks as opposed to allowing items from one compartment to leak into the others and crowd other kinds of items out."]
+		}
+		quest.1710B3D05215A71E.quest_desc: {
+			new: [
+				"&bP2P&f (point-to-point) is a powerful system within AE2, allowing for the transfer of items, fluids and even more without the need for any intermediary ME storage. "
+				""
+				"Right-clicking on a P2P tunnel with certain items will &eattune&f the tunnel into one capable of transferring something else, such as items through pipes, energy through cables, redstone signals and (by default) even ME connections themselves. "
+				""
+				"P2P tunnels must be linked to one another with the use of a &eMemory Card&f, detailed in the next quest."
+			]
+			old: [
+				"&bP2P&f (peer-to-peer) is a powerful system within AE2, allowing for the transfer of items, fluids and even more without the need for any intermediary ME storage. "
+				""
+				"Right-clicking on a P2P tunnel with certain items will &eattune&f the tunnel into one capable of transferring something else, such as items through pipes, energy through cables, redstone signals and (by default) even ME connections themselves. "
+				""
+				"P2P tunnels must be linked to one another with the use of a &eMemory Card&f, detailed in the next quest."
+			]
+		}
+	}
+	"chapters/chapter_2_the_star.snbt": {
+		quest.55BF254B1831359B.title: {
+			new: "&5Galgadorian Drills"
+			old: "&5Galadorian Drills"
+		}
+		quest.3BE5CD0C7CC4BCC6.quest_desc: {
+			new: [
+				"Soul Lava is a part of &6&lAllthemodium&r. It can be found in &b&lThe Other&r very rarely underground, or common in Piglin Villages!\\n\\nWe'll need to take a Bucket of &9Soul Lava&r and pour it over a Ghostly Bee egg to make a &9Soul Lava Bee egg&r.\\n"
+				"{image:atm:textures/questpics/soul_lava_process.png width:100 height:100 align:center}"
+			]
+			old: [
+				"Soul Lava is a part of &6&lAllthemodium&r. It can be found in &b&lThe Other&r very rarely underground, or common in Piglich Villages!\\n\\nWe'll need to take a Bucket of &9Soul Lava&r and pour it over a Ghostly Bee egg to make a &9Soul Lava Bee egg&r.\\n\\nThen, you'll need to squish them or poke them for it's DNA to make a Spawn Egg!\\n"
+				"{image:atm:textures/questpics/soul_lava_process.png width:100 height:100 align:center}"
+			]
+		}
+		quest.2F76D074AEA84A4D.quest_desc: {
+			new: ["By Right Clicking an &dEnder Dragon&r with an empty &bData Model&r, you can make the &dEnder Dragon &bData Model&r. \\n\\nThe Quest needs any version of it, but the &d&lDragon Soul&r needs the &bData Model&r to be &6Self Aware&r. \\n\\nIn order to get it &6Self Aware&r you need to keep killing the &dDragon&r or make a crap-ton of &a&lTraining&r simulations!"]
+			old: ["By Right Clicking an &dEnder Dragon&r with an empty &bData Model&r, you can make the &dEnder Dragon &bData Model&r. \\n\\nThe Quest needs any version of it, but the &d&lDragon Soul&r needs the &bData Model&r to be &6Self Aware&r. \\n\\nIn order to get it &6Self Aware&r you need to keep killing the &dDragon&r or make a crap-ton of Predictions!"]
+		}
+		quest.0848056FDD3F9BDA.quest_desc: {
+			new: ["A &9Singularity&r is a theorized point of ultimate density. Scientists believe the Universe we live in once was a &9Singularity&r. Every molecule in our Universe, in a single point smaller than a grain of sand. \\n\\nOf course with &l&bAE2&r drifting along the line of theoretical sciences they have their own &9Singularity&r. \\n\\nThere's 2 ways of crafting it but each require condensing a multitude of Items into one point!"]
+			old: ["A &9Singularity&r is a theorized point of ultimate density. Scientists believe the Universe we live in once was a &9Singularity&r. Every molecule in our Universe, in a single point smaller than a grain of sand. \\n\\nOf course with &l&bAE2&r drifting along the line of theoritical sciences they have their own &9Singularity&r. \\n\\nThere's 2 ways of crafting it but each require condensing a multitude of Items into one point!"]
+		}
+		quest.55BF254B1831359B.quest_desc: {
+			new: ["&5Galgadorian Drills&r are the greatest Drills we can attach to our Carts. \\n\\nBecause of its greatness, that also means crafting it will be more difficult... \\nLet's just say you'll need a lot of &3Stabilized Metal&r! Follow the recipes!"]
+			old: ["&5Galadorian Drills&r are the greatest Drills we can attach to our Carts. \\n\\nBecause of its greatness, that also means crafting it will be more difficult... \\nLet's just say you'll need a lot of &3Stabilized Metal&r! Follow the recipes!"]
+		}
+		quest.2CECCA9D05D3EF12.quest_desc: {
+			new: ["The &2Eternal Stella&r is quite expensive. You'll need a Tier 3 Forge first! \\n\\nThen, you'll need &7Stellarite Piece&r which you can mine for. And you have to get 3 &aXpetried Orbs&r which you can no longer mine for. Instead you'll have to feed a Black Hole &aEXP&r to get it! \\n\\nFinally, you'll need an &6AllTheModium Ingot&r to get the &2Eternal Stella&r. It makes sense why it is so expensive as it can be combined with any Tool to make it Invincible!"]
+			old: ["The &2Eternal Stella&r is quite expensive. You'll need a Tier 3 Forge first! \\n\\nThen, you'll need &7Stellarite Piece&r which you can mine for. And you have to get 3 &aXpetried Orbs&r which you can no longer mine for. Instead you'll have to feed a Black Hole &aEXP&r to get it! \\n\\nFinally, you'll need an &6AllTheModium Ingot&r to get the &2Eternal Stella&r. It makes sense why it is so expensive as it can be combined with any Tool to make it Invincibile!"]
+		}
+	}
+	"chapters/mi_digital.snbt": {
+		quest.50F97171D25CD2EE.quest_desc: {
+			new: ["&#6EDDFFHighly Advanced Upgrades&r add &#FFEB6E512EU/t&r of capacity per upgrade."]
+			old: ["&#6EDDFFTurbo Upgrades&r add &#FFEB6E512EU/t&r of capacity per upgrade."]
+		}
+	}
+	chapter.snbt: {
+		chapter.5D8E83698AEF1092.title: {
+			new: "Ice and Fire"
+			old: "&bIce &fand &cFire"
+		}
+	}
+	"chapters/justdirethings.snbt": {
+		quest.60A4994078500F63.quest_desc: {
+			new: ["Celestigem is a new material added by JDT. Celestigem is acquired by performing Goo Spread on Diamond Blocks using tier three goo or higher."]
+			old: ["Celestigem is a new material added by JDT. Celestigem is acquired by performing Goo Spread on Diamond Blocks using tier three goo or higher. Celestigem Ore is affected by fortune."]
+		}
+		quest.5BD5737703F3F077.quest_desc: {
+			new: ["Ferricore is a new material added by JDT. Ferricore is acquired by performing Goo Spread on Iron Blocks using tier one goo or higher."]
+			old: ["Ferricore is a new material added by JDT. Ferricore is acquired by performing Goo Spread on Iron Blocks using tier one goo or higher. Ferricore Ore is affected by fortune."]
+		}
+		quest.1705175C20CE91DD.quest_desc: {
+			new: ["Eclipse Alloy is a new material added by JDT. Eclipse Alloy is acquired by performing Goo Spread on Netherite Blocks using tier four goo."]
+			old: ["Eclipse Alloy is a new material added by JDT. Eclipse Alloy is acquired by performing Goo Spread on Netherite Blocks using tier four goo. Eclipse Alloy Ore is affected by fortune."]
+		}
+		quest.2D86D4403E0F4EB9.quest_desc: {
+			new: [
+				"Blazegold is a new material added by JDT. Blazegold is acquired by performing Goo Spread on Gold Blocks using tier two goo or higher."
+				""
+				"Blazegold grants the intrinsic ability of Lava Repair to tools and Armor. Lava Repair, repairs the tool/armor when dropped into a lava source block, converting the source block into obsidian in exchange for repairing the tool/armor."
+			]
+			old: [
+				"Blazegold is a new material added by JDT. Blazegold is acquired by performing Goo Spread on Gold Blocks using tier two goo or higher. Blazegold Ore is affected by fortune."
+				""
+				"Blazegold grants the intrinsic ability of Lava Repair to tools and Armor. Lava Repair, repairs the tool/armor when dropped into a lava source block, converting the source block into obsidian in exchange for repairing the tool/armor."
+			]
+		}
+	}
+	"chapters/basic_logistics.snbt": {
+		quest.308935C85364B04D.quest_desc: {
+			new: ["With each Card holding their own data it can be pretty annoying constantly changing each Cards settings. So let's just clone them instead! \\n\\nLeft Click a Card with the Cloner to copy its Data, then Right Click a Card to give it that Data!"]
+			old: ["With each Card holding their own data it can be pretty annoying constantly changing each Cards settings. So lets just clone them instead! \\n\\nLeft Click a Card with the Cloner to copy its Data, then Right Click a Card to give it that Data!"]
+		}
+	}
+	"chapters/railcraft.snbt": {
+		quest.020E6AF37A0421C8.quest_desc: {
+			new: [
+				"The Water Tank is like having a barrel outside. Just this barrel is much bigger. It collects water and can hold water for Steam Locomotives. \\n\\nThe amount of water it makes is dependent on the biome and visible to the sky. \\n\\nIt's made by a 3x3x3 Water Tank blocks with the center being hollow."
+				"{image:atm:textures/questpics/railcraft/rail_tank.png width:100 height:100 align:center}"
+			]
+			old: [
+				"The Water Tank is like having a barrel outside. Just this barrel is much bigger. It collects water and can hold water for Steam Locomotives. \\n\\nThe amount of water is makes is dependent on the biome and visible to the sky. \\n\\nIt's made by a 3x3x3 Water Tank blocks with the center being hollow."
+				"{image:atm:textures/questpics/railcraft/rail_tank.png width:100 height:100 align:center}"
+			]
+		}
+	}
+	"chapters/cataclysm.snbt": {
+		quest.21A0FD474FBB49F7.quest_desc: {
+			new: [
+				"Another structure to cover the barrenness of &5The End&r, the &dRuined Citadel&r. \\n\\nThe &dRuined Citadel&r is a Palace of &5Obsidian&r, Endstone, and &dPurpur&r. \\n\\nIn the palace you'll find Chests, Shulker Boxes, Shulkers, and even the unique &dVoid Stone&r! \\n\\nJust be careful of the afformentioned Shulkers, &dEndermaptera&r, and &dEnder Golems&r."
+				"{image:atm:textures/questpics/cataclysm/cataclysm_citadel.png width:200 height:100 align:center}"
+			]
+			old: [
+				"Another structure to cover the barreness of &5The End&r, the &dRuined Citadel&r. \\n\\nThe &dRuined Citadel&r is a Palace of &5Obsidian&r, Endstone, and &dPurpur&r. \\n\\nIn the palace you'll find Chests, Shulker Boxes, Shulkers, and even the unique &dVoid Stone&r! \\n\\nJust be careful of the afformentioned Shulkers, &dEndermaptera&r, and &dEnder Golems&r."
+				"{image:atm:textures/questpics/cataclysm/cataclysm_citadel.png width:200 height:100 align:center}"
+			]
+		}
+		quest.696A33E7D91A487E.quest_desc: {
+			new: ["&9Cindaria&r are Jellyfish/Human Mobs that protect &9Acropolis&r. They are Greenish/Purple-ish and transparent. \\n\\nThey have 60 &4Hearts&r with no Armor. \\n\\nThey also wield what looks like an Umbrella but is actually a deadly Weapon! \\n\\nIf you are too close, they'll swing their Weapon to Hit you with it. If you are farther, they will Shoot a &9Lightning Spear&r at you. \\n\\n&9Lightning Spears&r bounce off Walls, thankfully the &9Acropolis&r doesn't have many of those! \\n\\nOn Death, the &9Cindaria&r will Drop &9Lacrima&r."]
+			old: ["&9Cindaria&r are Jellyfish/Human Mobs that protect &9Acropolis&r. They are Greenish/Purple-ish and transparent. \\n\\nThey have 60 &4Hearts&r with no Armor. \\n\\nThey also wield what looks like an Umbrella but is actually a deadly Weaon! \\n\\nIf you are too close, they'll swing their Weapon to Hit you with it. If you are farther, they will Shoot a &9Lightning Spear&r at you. \\n\\n&9Lightning Spears&r bounce off Walls, thankfully the &9Acropolis&r doesn't have many of those! \\n\\nOn Death, the &9Cindaria&r will Drop &9Lacrima&r."]
+		}
+		quest.655FF7295B688354.quest_desc: {
+			new: ["The &9Clawdian&r is the miniboss of &9Acropolis&r. \\n\\nThey are huge lobsters who hold an even bigger Axe! \\n\\nThey have 2250 &4Hearts&r and 12 Armor Points. \\n\\nThey like to use their Axe and Feet to Attack you. From swinging their Axe at you to do moderate Damage. To smashing the ground with an Axe to unleash a Shockwave. To stomping on the ground to unleash an even bigger Shockwave and &9Waves&r at you! \\n\\nIf you get too far they'll charge after you, Breaking Blocks in their way! \\n\\nIf you can Kill one, they'll Drop their &9Claw&r! Kinda graphic but thankfully it's just fantasy violence!"]
+			old: ["The &9Clawdian&r is the miniboss of &9Acropolis&r. \\n\\nThey are huge lobsters who hold an even bigger Axe! \\n\\nThey have 225 &4Hearts&r and 12 Armor Points. \\n\\nThey like to use their Axe and Feet to Attack you. From swinging their Axe at you to do moderate Damage. To smashing the ground with an Axe to unleash a Shockwave. To stomping on the ground to unleash an even bigger Shockwave and &9Waves&r at you! \\n\\nIf you get too far they'll charge after you, Breaking Blocks in their way! \\n\\nIf you can Kill one, they'll Drop their &9Claw&r! Kinda graphic but thankfully it's just fantasy violence!"]
+		}
+		quest.71055E7BBB337C4D.quest_desc: {
+			new: [
+				"The &3&lMaledictus&r can be brought back from Valhalla or whatever the Norse version of Hell is, by Right Clicking the &3Cursed Tombstone&r. \\n\\nHe has 8,400 &4Hearts&r and massive Wings.\\n\\nHe will swing at you with his 2 &3Annihilators&r and can even ground pound you with them, making a Shockwave of course! \\n\\nHis Wings allow him to maneuver and do many more attacks. He can charge at you, breaking all Blocks in his way or even dodge attacks! \\n\\nHe can fly into the air and from there can either shoot at you with his &3Cursed Bow&r or drop down with his &3Soul Render&r. The &3Cursed Bow&r will shoot 4 Arrows at you. With his &3Soul Render&r he will bring a shower of &3Phantom Halberds&r down on you."
+				"{image:atm:textures/questpics/cataclysm/cataclysm_maledictus.png width:125 height:100 align:center}"
+			]
+			old: [
+				"The &3&lMaledictus&r can be brought back from Valhalla or whatever the Norse version of Hell is, by Right Clicking the &3Cursed Tombstone&r. \\n\\nHe has 8,400 &4Hearts&r and massive Wings.\\n\\nHe will swing at you with his 2 &3Annihilators&r and can even ground pound you with them, making a Shockwave of course! \\n\\nHis Wings allow him to manevure and do many more attacks. He can charge at you, breaking all Blocks in his way or even dodge attacks! \\n\\nHe can fly into the air and from there can either shoot at you with his &3Cursed Bow&r or drop down with his &3Soul Render&r. The &3Cursed Bow&r will shoot 4 Arrows at you. With his &3Soul Render&r he will bring a shower of &3Phantom Halberds&r down on you."
+				"{image:atm:textures/questpics/cataclysm/cataclysm_maledictus.png width:125 height:100 align:center}"
+			]
+		}
+		quest.1C5EA7D62BAF2108.quest_desc: {
+			new: ["In order to fight &5&lThe Leviathan&r you'll need a sacrifice. The &5Abyssal Sacrifice&r to be specific. \\n\\nThe most basic Items needed is the Blocks of Ingots and Amethyst which are just &2&lVanilla&r Items. \\n\\nThen, you'll need a Nautilus Shell and a Heart of the Sea. These are &2&lVanilla&r Items which are rare to get... unless you kill &5Deeplings&r which can drop Nautilus Shells! Heart of the Sea still need to be found Exploring and Looting. \\n\\nYou'll also need an Athame which is a weapon used by &5Deepling Warlocks &fand &5Priests&r and dropped by them on death. \\nThe last part gives us a choice, either Crystallized Coral or Coral Chunk. Both are drops from &5Coral Golem&r and &5Coralssus&r."]
+			old: ["In order to fight &5&lThe Leviathan&r you'll need a sacrifice. The &5Abyssal Sacrifice&r to be specific. \\n\\nThe most basic Items needed is the Blocks of Ingots and Amethyst which are just &2&lVanilla&r Items. \\n\\nThen, you'll need a Nautilus Shell and a Heart of the Sea. These are &2&lVanilla&r Items which are rare to get... unless you kill &5Deeplings&r which can drop them! \\n\\nYou'll also need an Athame which is a weapon used by &5Deepling Warlocks &fand &5Priests&r and dropped by them on death. \\nThe last part gives us a choice, either Crystallized Coral or Coral Chunk. Both are drops from &5Coral Golem&r and &5Coralssus&r."]
+		}
+		quest.1B4ED65C614B102F.quest_desc: {
+			new: ["The &bIgnited Revenant&r stands in our way to kill the &b&lIgnis&r. \\n\\nThe &bRevenant&r looks and acts like a Blaze, but instead of being Rods, he has Shields! \\n\\nThese Shields make him invulnerable to all attacks, you'll need to wait for him to lift them, to attack him! \\n\\nHe has 640 &4Hearts&r and has 2 attacks: one where he lifts in the air and throws Blaze Rods all around him, and the other where he spins his Shields around as if he was doing Spinjitzu. \\n\\nOn death he will drop the &bBurning Ashes&r."]
+			old: ["The &bIgnited Revenant&r stands in our way to kill the &b&lIgnis&r. \\n\\nThe &bRevenant&r looks and acts like a Blaze, but instead of being Rods, he has Shields! \\n\\nThese Shields make him invunerable to all attacks, you'll need to wait for him to lift them, to attack him! \\n\\nHe has 640 &4Hearts&r and has 2 attacks: one where he lifts in the air and throws Blaze Rods all around him, and the other where he spins his Shields around as if he was doing Spinjitzu. \\n\\nOn death he will drop the &bBurning Ashes&r."]
+		}
+		quest.7D57A14810BC0CBE.quest_desc: {
+			new: [
+				"Once you use the &bBurning Ashes&r on the &bAlter of Flame&r you'll get the &b&lIgnis&r. \\nHe has 7,200 &4Hearts&r and has a massive &bSword &fand &bShield&r. \\n\\nThe &bShield&r will block damage you give and the &bSword&r can be used to slice and stab you. Once stabbed, you can't move, you can only attack. \\n\\nHe can also pounce on you, when he does, he will slam his &bShield&r down, making a Shockwave which will toss Blocks and you into the Air. He can do the same with his &bSword&r just without the need to pounce. \\n\\nAnother attack he has is &bFireballs&r. He will throw 3 &bFireballs&r into the Air, then they will be sent flying toward you! Hit them back at him as if they were a Ghast Fireball. \\n\\nOnce you beat his &4Health&r to around 4,800 &4Hearts&r he will change colors to a &bLight Blue color&r. Now he will Attack quicker, deal more Damage, and get Lifesteal. \\n\\nHis &bFireballs&r will also not be able to be reflected and he can now make different types of Shockwaves!"
+				"{image:atm:textures/questpics/cataclysm/cataclysm_ignis.png width:100 height:100 align:center}"
+			]
+			old: [
+				"Once you use the &bBurning Ashes&r on the &bAlter of Flame&r you'll get the &b&lIgnis&r. \\nHe has 7,200 &4Hearts&r and has a massive &bSword &fand &bShield&r. \\n\\nThe &bShield&r will block damage you give and the &bSword&r can be used to slice and stab you. Once stabbed, you can't move, you can only attack. \\n\\nHe can also pounce on you, when he does, he will slam his &bShield&r down, making a Shockwave which will toss Blocks and you into the Air. He can do the same with his &bSword&r just without the need to pounce. \\n\\nAnother attack he has is &bFireballs&r. He will throw 3 &bFireballs&r into the Air, then they will be sent flying toward you! Hit them back at him as if they were a Ghast Fireball. \\n\\nOnce you beat his &4Health&r to around 7,500 &4Hearts&r he will change colors to a &bLight Blue color&r. Now he will Attack quicker, deal more Damage, and get Lifesteal. \\n\\nHis &bFireballs&r will also not be able to be reflected and he can now make different types of Shockwaves!"
+				"{image:atm:textures/questpics/cataclysm/cataclysm_ignis.png width:100 height:100 align:center}"
+			]
+		}
+		quest.04B40BB107F14330.quest_desc: {
+			new: ["The &4Meat Shredder&r is a Melee weapon you can make from &4Witherite&r. \\n\\nIt has two attacks, either using Left Click or Right Click. \\n\\nWhen you Left Click it'll use the &4Meat Shredder&r like an Axe, hitting them once from a decent range. \\n\\nWhen you hit Right Click it will repeatedly shred them with its Saw, doing much quicker Damage from closer."]
+			old: ["The &4Meat Shredder&r is a Melee weapon you can make from &4Witherite&r. \\n\\nIt has two attacks, either using Left Click or Right Click. \\n\\nWhen you Left Click it'll use the &4Meat Shredder&r like an Axe, hitting them once from a decent range. \\n\\nWhen you hit Right Click it will repeatedly shred them with it's Saw, doing much quicker Damage from closer."]
+		}
+		quest.7270FA5C48AF7280.quest_desc: {
+			new: ["&3Cursium Armor&r is an upgrade to Netherite Armor. Combine Netherite Gear, with a &3Cursium Ingot&r, and a &3Cursium Upgrade Template&r. You can Craft those don't worry! \\n\\nThe &3Cursium Helmet&r can be used with the Key: C to see Mobs through Blocks! Like the Spectral Eye. \\n\\nThe &3Cursium Chestplate&r works as a built in Totem of Undying. After you die you will be saved. It has a 6 minute Cooldown though... \\n\\nThe &3Cursium Leggings&r are working with probability... not sure how that works in &2&lMinecraft&r though! \\n\\nThe &3Cursium Boots&r allow you to get sent backwards in a leap with the Key: V. They also reduce Fall Damage but a lot (but not completely!)"]
+			old: ["&3Cursium Armor&r is an upgrade to Netherite Armor. Combine Netherite Gear, with a &3Cursium Ingot&r, and a &3Cursium Upgrade Template&r. You can Craft those don't worry! \\n\\nThe &3Cursium Helmet&r can be used with the Key: C to see Mobs through Blocks! Like the Spectral Eye. \\n\\nThe &3Cursium Chestplate&r works as a built in Totem of Undying. After you die you will be saved. It has a 6 minute Cooldown though... \\n\\nThe &3Cursium Leggings&r are working with propability... not sure how that works in &2&lMinecraft&r though! \\n\\nThe &3Cursium Boots&r allow you to get sent backwards in a leap with the Key: V. They also reduce Fall Damage but a lot (but not completely!)"]
+		}
+		quest.0B7F2B63D867D221.quest_desc: {
+			new: ["To find these we'll need a little archeology! \\n\\nIn the giant shaft you'll take to get to the &e&lAncient Remnant&r, there are 3 rooms on the sides of it. \\n\\n2 of these rooms have Suspicious Sand which you can use a Brush on to get Loot! Including the &eNecklace of Desert&r. \\nThen, Right Click the &e&lAncient Remnant&r with the &eNecklace of Desert&r to resurrect it!"]
+			old: ["To find these we'll need a little archeology! \\n\\nIn the giant shaft you'll take to get to the &e&lAncient Remnant&r, there are 3 rooms on the sides of it. \\n\\n2 of these rooms have Suspicious Sand which you can use a Brush on to get Loot! Including the &eNecklace of Desert&r. \\nThen, Right Click the &e&lAncient Remnant&r with the &eNecklace of Desert&r to resurect it!"]
+		}
+		quest.4D644A9829C240CB.quest_desc: {
+			new: ["You like the &b&lIgnis'&r shield? Well you can make 1 of your own with &bIgnitium&r. \\n\\nThe &bBulwark of the Flame&r can be used like a normal Shield but also has a special effect. \\n\\nWhen Holding Right Click and Shift, letting go will let you charge at whatever is in front of you, like how goats do. \\n\\nWhatever gets hit will take Damage and if pinched against a wall will also get stunned. \\n\\nDefinitely nice to have around!"]
+			old: ["You like the &b&lIgnis'&r shield? Well you can make 1 of your own with &bIgnitium&r. \\n\\nThe &bBulwark of the Flame&r can be used like a normal Shield but also has a special effect. \\n\\nWhen Holding Right Click and Shift, letting go will let you charge at whatever is infront of you, like how goats do. \\n\\nWhatever gets hit will take Damage and if pinched against a wall will also get stunned. \\n\\nDefinitely nice to have around!"]
+		}
+		quest.0B7F2B63D867D221.quest_subtitle: {
+			new: "Resurrecting an Ancient Remnant"
+			old: "Resurecting an Ancient Remnant"
+		}
+		quest.33B1D3FD4C0B5514.quest_desc: {
+			new: [
+				"The &e&lAncient Remnant&r is master of his domain, of &eSand&r. \\n\\nHe has 2,700 &4Hearts&r and is aided with a &eWadjet&r and a &eKobolediator&r. \\n\\nHe has a few moves and attacks! He can swing his bony tail at you, bite you, or he might stomp on the ground, producing Shockwaves. \\n\\nHe can also summon &eSandstorms&r with a mighty ROAR and even drop &eSand Traps&r on your head. \\n\\nAnother attack he may use to get closer to you is his charge. His charge will hurt you and your FPS as it destroys every Block in his path. \\n\\nHe does have a weakness, the very thing that resurrected him! If you hit his &eNecklace&r he will be knocked down for a little bit, giving you the perfect chance to strike him down and return him to the grave!"
+				"{image:atm:textures/questpics/cataclysm/cataclysm_remnant.png width:100 height:100 align:center}"
+			]
+			old: [
+				"The &e&lAncient Remnant&r is master of his domain, of &eSand&r. \\n\\nHe has 2,700 &4Hearts&r and is aided with a &eWadjet&r and a &eKobolediator&r. \\n\\nHe has a few moves and attacks! He can swing his bony tail at you, bite you, or he might stomp on the ground, producing Shockwaves. \\n\\nHe can also summon &eSandstorms&r with a mighty ROAR and even drop &eSand Traps&r on your head. \\n\\nAnother attack he may use to get closer to you is his charge. His charge will hurt you and your FPS as it destroys every Block in his path. \\n\\nHe does have a weakness, the very thing that ressurected him! If you hit his &eNecklace&r he will be knocked down for a little bit, giving you the perfect chance to strike him down and return him to the grave!"
+				"{image:atm:textures/questpics/cataclysm/cataclysm_remnant.png width:100 height:100 align:center}"
+			]
+		}
+		quest.713006AB89E43C6D.quest_desc: {
+			new: [
+				"The tippy top of the massive &9Acropolis&r is where the &9&lScylla&r will spawn. Like the &d&lEnder Guardian&r you just need to be near to Spawn here. \\n\\nShe is one of the smallest Bosses in &4&lCataclsym&r only being around 3 Blocks Tall. As well as right now, she has 8658 &4Hearts&r and 12 Armor Points. Her buff was overdue, but was done.\\n\\nDon't let her Size let you underestimate her, she has some of the most Attacks of all Bosses here. \\n\\nShe can use her &9Anchor&r, &9Ceraunus&r, to pull you closer to her from far away, or simply swing it at you to deal a ton of Damage! \\n\\nShe can toss &9Lightning Spears&r at you from her Back or from Clouds. Even leaping into the Air and Jumping back down to bring &9Lightning Strikes&r all around where she Hit. \\n\\nThat's not even it! She also has control over &9Water&r allowing her to send &9Waves&r at you or even summon &9Water Snakes&r to Bite you! \\n\\nWhen slayed, she will Drop the usual Boss Gear, as well as &9Lacrima&r and &9Essence of the Storm&r. Plus, she also has a chance to drop a &9Blue Orb&r on death."
+				"{image:atm:textures/questpics/cataclysm/cataclysm_scylla.png width:100 height:100 align:center}"
+			]
+			old: [
+				"The tippy top of the massive &9Acropolis&r is where the &9&lScylla&r will spawn. Like the &d&lEnder Guardian&r you just need to be near to Spawn here. \\n\\nShe is one of the smallest Bosses in &4&lCataclsym&r only being around 3 Blocks Tall. As well as right now, she has 390 &4Hearts&r and 12 Armor Points. Don't worry, she'll be Buffed very soon! \\n\\nDon't let her Size or lack of &6&lATM10&r Buffs let you underestimate her, she has some of the most Attacks of all Bosses here. \\n\\nShe can use her &9Anchor&r, &9Ceranus&r, to pull you closer to her from far away, or simply swing it at you to deal a ton of Damage! \\n\\nShe can toss &9Lightning Spears&r at you from her Back or from Clouds. Even leaping into the Air and Jumping back down to bring &9Lightning Strikes&r all around where she Hit. \\n\\nThat's not even it! She also has control over &9Water&r allowing her to send &9Waves&r at you or even summon &9Water Snakes&r to Bite you! \\n\\nWhen slayed, she will Drop the usual Boss Gear, as well as &9Lacrima&r and &9Essence of the Storm&r."
+				"{image:atm:textures/questpics/cataclysm/cataclysm_scylla.png width:100 height:100 align:center}"
+			]
+		}
+	}
+	"chapters/apotheosis_gear.snbt": {
+		quest.1D1FAA2F86695781.quest_desc: {
+			new: ["For &l&2Frontier&r the Rarity of &eAffixes&r didn't matter, but now for &l&eAscent&r you'll need everything being &aUncommon&r or better. \\n\\nYou'll also need to kill an &4Invader&r aka an &6&lApothic&r Boss, to upgrade your &lWorld Tier&r. The Rarity of &4Boss&r doesn't matter! \\n\\n&eAffixes&r will only stay up to &5Epic&r but now &9Rare&r is more common than the rest. We can also get &6Mythic&r &aGems&r... just only with Lady Luck's Favor! \\n\\nSpeaking of Luck, our Luck will increase to 30%, Experience will jump to 55%, and &aMax Eterna&r will rise to &a60&r. \\n\\n&4Monsters&r in return will now have 8 Armor Points and 5 Armor Pierce."]
+			old: ["For &l&2Frontier&r the Rarity of &eAffixes&r didn't matter, but now for &l&eAscent&r you'll need everything being &aUncommon&r or better. \\n\\nYou'll also need to kill an &4Invader&r aka an &6&lApothic&r Boss, to upgrade your &lWorld Tier&r. The Rarity of &4Boss&r doesn't matter! \\n\\n&eAffixes&r will only stay up to &5Epic&r but now &9Rare&r is more common than the rest. We can also get &6Mythic&r &aGems&r... just only with Lady Luck's Favor! \\n\\nSpeaking of Luck, our Luck will increase to 30% and Experience will jump to 55%. \\n\\n&4Monsters&r in return will now have 8 Armor Points and 5 Armor Pierce."]
+		}
+		quest.099C2A9B9CA138F8.quest_desc: {
+			new: ["&6Mythics&r are some of the greatest we can get! \\n\\n&6Mythics&r are found only in &lWorld Tier: &6Summit&r and in &lWorld Tier: &4Pinnacle&r, where they are most common. \\n\\n&6Godforged Pearls&r are made from using &6Mythic&r &eItems&r in a &c&lSalvaging Table&r."]
+			old: ["&6Mythic&r are some of the greatest we can get! \\n\\n&6Mythics&r are found only in &lWorld Tier: &6Summit&r and in &lWorld Tier: &4Pinnacle&r, where they are most common. \\n\\n&6Godforged Pearls&r are made from using &6Mythic&r &eItems&r in a &c&lSalvaging Table&r."]
+		}
+		quest.097FDC136BC843A7.quest_desc: {
+			new: ["&lWorld Tier: &6Summit&r will need you to upgrade your &eArmor&r and &eTool/Weapon&r from &aUncommon&r to &9Rare&r (or better)! You'll also need to kill &0&lThe Wither&r. \\n\\n&0&lThe Wither&r doesn't need to be an &4Invader&r and honestly, it'll be easier if he isn't. \\n\\nIn &6&lSummit&r &5Epic&r &eItems &fand &2Gems&r will be the most common, and for &eItems&r you can now get &6Mythic&r and with &aGems&r you can find &zPerfect&r. Again, both being extremely rare! \\n\\nNow you'll get 75% Experience Gained, 50% Luck, and &a75 Max Eterna&r. \\n\\n&4Monsters&r will also be buffed to get 12 Armor Points, 10 Armor Toughness, 15 Armor Pierce, and 10 Protection Pierce. \\n\\nIs it just me or are their upgrades better than ours?"]
+			old: ["&lWorld Tier: &6Summit&r will need you to upgrade your &eArmor&r and &eTool/Weapon&r from &aUncommon&r to &9Rare&r (or better)! You'll also need to kill &0&lThe Wither&r. \\n\\n&0&lThe Wither&r doesn't need to be an &4Invader&r and honestly, it'll be easier if he isn't. \\n\\nIn &6&lSummit&r &5Epic&r &eItems &fand &2Gems&r will be the most common, and for &eItems&r you can now get &6Mythic&r and with &aGems&r you can find &zPerfect&r. Again, both being extremely rare! \\n\\nNow we'll get 75% Experience Gained and 50% Luck. \\n\\n&4Monsters&r will also be buffed to get 12 Armor Points, 10 Armor Toughness, 15 Armor Pierce, and 10 Protection Pierce. \\n\\nIs it just me or are their upgrades better than ours?"]
+		}
+		quest.2A032EC573B5316C.quest_desc: {
+			new: ["To get the &lWorld Tier: &2Frontier&r, you'll obviously need &9&lHaven&r done, but also need a few &eAffixed Items&r! \\n\\nHow many? You need a full set of &eAffixed Armor&r plus an &eAffixed Tool &for &eWeapon&r. \\n\\nNow &aUncommon&r &4Invaders &fand &aGems&r are most abundant, with the rest following in order: &8Common&r, &9Rare&r, and also &5Epic&r. \\n\\nThe Player with &lWorld Tier: &2Frontier&r will get a 35% Experience Boost, 20% Luck, and &a45 Max Eterna&r in total! \\n\\nHey, not everything will be easy though, now &4Monsters&r will gain 4 Armor Points extra."]
+			old: ["To get the &lWorld Tier: &2Frontier&r, you'll obviously need &9&lHaven&r done, but also need a few &eAffixed Items&r! \\n\\nHow many? You need a full set of &eAffixed Armor&r plus an &eAffixed Tool &for &eWeapon&r. \\n\\nNow &aUncommon&r &4Invaders &fand &aGems&r are most abundant, with the rest following in order: &8Common&r, &9Rare&r, and also &5Epic&r. \\n\\nThe Player with &lWorld Tier: &2Frontier&r will get a 35% Experience Boost plus 20% Luck! \\n\\nHey, not everything will be easy though, now &4Monsters&r will gain 4 Armor Points extra."]
+		}
+		quest.7EF873DCEB3B9D48.quest_desc: {
+			new: ["The last &lWorld Tier&r, &lWorld Tier: &4Pinnacle&r. To get it, you'll need to Kill the &d&lEnder Dragon&r atleast once, and equip all &5Epic&r or &6Mythic&r &eArmor &fand &eTool/Weapon&r. \\n\\nNow &5Epic&r and &6Mythic&r are most common for &aGems &fand &eTools&r, plus we are more likely to get &zPerfect&r gems! This comes at the loss of &8Common&r and &aUncommon&r but hey, who'll miss them! \\n\\nOn the same pattern of upgrades you'll get 125% Experience Gained and 100% Luck increase, and your &aMax Eterna&r reaches its highest point, &a100&r. \\n\\n&4Monsters&r will receive their final upgrade, getting: 16 Armor Points, 20 Armor Toughness, 25 Armor Pierce, and 20 Protection Pierce."]
+			old: ["The last &lWorld Tier&r, &lWorld Tier: &4Pinnacle&r. To get it, you'll need to Kill the &d&lEnder Dragon&r atleast once, and equip all &5Epic&r or &6Mythic&r &eArmor &fand &eTool/Weapon&r. \\n\\nNow &5Epic&r and &6Mythic&r are most common for &aGems &fand &eTools&r, plus we are more likely to get &zPerfect&r gems! This comes at the loss of &8Common&r and &aUncommon&r but hey, who'll miss them! \\n\\nOn the same pattern of upgrades we'll get 125% Experience Gained and 100% Luck increase. \\n\\n&4Monsters&r will receive their final upgrade, getting: 16 Armor Points, 20 Armor Toughness, 25 Armor Pierce, and 20 Protection Pierce."]
+		}
+		quest.377A41499D8218C9.quest_desc: {
+			new: ["The 1st &lWorld Tier&r is &l&9Haven&r! It being the first makes it the easiest to explore with and easiest to obtain. \\n\\nTo get it you just need to hold an &eAffixed Item&r in your Hand! It will automatically be set when unlocked. \\n\\nThe &lWorld Tier: &9Haven&r has highest chances for &8Common&r &aGear&r &fand &aGems&r. It can also have &aUncommon&r and very rarely, &9Rare&r.\\n\\nYour &aMax Eterna&r is also set to &a30&r on this &lWorld Tier&r.\\n\\nThis is also the only &lWorld Tier&r where &4Invaders&r cannot spawn naturally."]
+			old: [
+				"The 1st &lWorld Tier&r is &l&9Haven&r! It being the first makes it the easiest to explore with and easiest to obtain. \\n\\nTo get it you just need to hold an &eAffixed Item&r in your Hand! It will automatically be set when unlocked. \\n\\nThe &lWorld Tier: &9Haven&r has highest chances for &8Common&r &aGear&r &fand &aGems&r. It can also have &aUncommon&r and very rarely, &9Rare&r."
+				""
+				"This is also the only &lWorld Tier&r where &4Invaders&r cannot spawn naturally."
+			]
+		}
+	}
+	"chapters/iron_spells_and_spellbooks.snbt": {
+		quest.71F0E9C36AA02B46.quest_desc: {
+			new: ["Well this arena seems pretty empty... oh wait what is this! \\n\\nThe &cCinderous Soul Rune&r. Looks like a Keyhole almost, just the Decrepit Keys don't work on them. \\n\\nTrust me, they don't. \\n\\nInstead we'll need the &cCinderous Soulcaller&r! Which is made from &cCinder Essence&r, &5Netherite Scraps&r, and an &9Echo Shard&r. \\n\\n&5Netherite Scraps&r are from &5Ancient Debris&r, &9Echo Shards&r are from &9Ancient Cities&r, and &cCinder Essence&r is dropped by &5Ancient Knights&r!"]
+			old: ["Well this arena seems pretty empty... oh wait what is this! \\n\\nThe &cCinderous Soul Rune&r. Looks like a Keyhole almost, just the Decrepit Keys don't work on them. \\n\\nTrust me, they don't. \\n\\nInstead we'll need the &cCinderous Soulcaller&r! Which is made from &cCinder Essence&r, &5Netherite Scraps&r, and an &9Echo Shard&r. \\n\\n&5Netherite Scraps&r are from &5Ancient Debris&r, &9Echo Shards&r are from &9Ancient City&r, and &cCinder Essence&r is Drops from &5Ancient Knights&r!"]
+		}
+		quest.489833A2A6C39151.title: {
+			new: "&bCryomancer Outfit"
+			old: "&bCryomancecr Outfit"
+		}
+		quest.5DE863C3FB6492BE.quest_desc: {
+			new: [
+				"JOIN US!"
+				"{image:atm:textures/questpics/iron_spells/spells_outfit_cultist.png width:60 height:100 align:center}"
+			]
+			old: ["{image:atm:textures/questpics/iron_spells/spells_outfit_cultist.png width:60 height:100 align:center}"]
+		}
+		quest.0436DF3308681913.quest_desc: {
+			new: [
+				"Sitting on the Throne lies the remains of a past &4&lKing&r. But once you come close, and touch them, you will see them reanimate; the &4&lKing&r is dead no longer! But only murder will keep him alive... and well you're the closest living thing. \\n\\n&4&lThe Dead King&r is the first Boss of &lIron's Spells 'N Spellbooks&r. He has 500 &cHearts&r and has an actual Boss Bar (and music). He can use a variety of &3Spells&r from any class, &2Poison Arrow&r from &2Nature&r to &6Blight&r from &6Holy&r to even &aFangs&r from &aEvokation&r! He can also teleport, summon the dead, and hit you with the &4Blood Staff&r. \\n\\nIf you can kill him he will drop &3Scrolls&r of all sorts, Bone Keys, and possibly drop the &4Blood Staff&r and Necronomicon.\\n\\nHe can be revived...again... using his &9Phylactery&r, shards of which can be obtained from Trial Spawners in the &4Catacombs&r."
+				"{image:atm:textures/questpics/iron_spells/spells_king.png width:100 height:200 align:center}"
+			]
+			old: [
+				"Sitting on the Throne lies the remains of a past &4&lKing&r. But once you come close, and touch them, you will see them reanimate; the &4&lKing&r is dead no longer! But only murder will keep him alive... and well you're the closest living thing. \\n\\n&4&lThe Dead King&r is the hardest Boss, he has 400 &cHearts&r and is the only to have an actual Boss Bar (and music). He can use a variety of &3Spells&r from any class, &2Poison Arrow&r from &2Nature&r to &6Blight&r from &6Holy&r to even &aFangs&r from &aEvokation&r! He can also teleport, summon the dead, and hit you with the &4Blood Staff&r. \\n\\nIf you can kill him he will drop &3Scrolls&r of all sorts, &7Blank Runes&r, and possibly drop the &4Blood Staff&r and Necronomicon."
+				"{image:atm:textures/questpics/iron_spells/spells_king.png width:100 height:200 align:center}"
+			]
+		}
+	}
+	"chapters/achapter_2r_6the_atm_star.snbt": {
+		quest.4A6B585C2394A89A.quest_desc: {
+			new: ["The two Items we need via &5&lRunic Enchanter&r is &dInfused Dragon's Breath&r and &5Mending Books&r. \\n\\n&dInfused Dragon's Breath&r is pretty simple, just &aFluid XP&r, &dSource&r, and &dDragon's Breath&r! \\n\\n&dDragon's Breath&r can be farmed pretty easily with &b&lHNN&r or even better, an Extractor from &l&9X&cy&aC&8r&aa&cf&9t&r. \\n\\n&5Mending Books&r can be automated with &aFluid XP&r, &dSource&r, &9Lapis Lazuli&r, &4Supremium Enchanting Base&r, and the hardest part the &aExperience Rod&r. \\n\\n&9Lapis&r can be from &2&lMA&r, &6&lBees&r, or even just Quarries. \\n\\n&aExperience Rod&r will need two alloys from &a&lEnderIO&r: Soularium and Energetic Alloy. Both can be made from Alloy Smelter. As well as Suspicious Seeds. These are obtained by setting Bedrock on Fire. You can Automate this with Item Clickers from &3&lJDT&r with Flint and Steel and something to Pick them up. \\n\\nThe &4Supremium Enchanting Base&r is a new Item made for the &5&lRunic Enchanter&r, you'll need to use tons of &aEXP Essence&r and Tiered Essences to get from a Book and Quill (which can be automated via &b&lHNN&r) to the &4Supremium Enchanting Base&r! \\n\\nThere are other ways of farming &5Mending Books&r instead of using the &5&lRunic Enchanter&r. You can use &6&lCreate's&r &6Printer&r to combine &aExperience&r and a Book with another &5Mending Book&r to Print more. There's also &a&lMystical Agriculture's&r Enchanter which can transform 3 &0Wither Skeleton Skulls&r and 256 &aExperience Essence&r into a &5Mending Book&r."]
+			old: ["The two Items we need via &5&lRunic Enchanter&r is &dInfused Dragon's Breath&r and &5Mending Books&r. \\n\\n&dInfused Dragon's Breath&r is pretty simple, just &aFluid XP&r, &dSource&r, and &dDragon's Breath&r! \\n\\n&dDragon's Breath&r can be farmed pretty easily with &b&lHNN&r or even better, an Extractor from &l&9X&cy&aC&8r&aa&cf&9t&r. \\n\\n&5Mending Books&r can be automated with &aFluid XP&r, &dSource&r, &9Lapis Lazuli&r, &4Supremium Enchanting Base&r, and the hardest part the &aExperience Rod&r. \\n\\n&9Lapis&r can be from &2&lMA&r, &6&lBees&r, or even just Quarries. \\n\\n&aExperience Rod&r will need two alloys from &a&lEnderIO&r: Soularium and Energetic Alloy. Both can be made from Alloy Smelter. \\n\\nThe &4Supremium Enchanting Base&r is a new Item made for the &5&lRunic Enchanter&r, you'll need to use tons of &aEXP Essence&r and Tiered Essences to get from a Book and Quill (which can be automated via &b&lHNN&r) to the &4Supremium Enchanting Base&r!"]
+		}
+	}
+	"chapters/hostile_neural_networks.snbt": {
+		quest.104EBBC08B4733F5.quest_desc: {
+			new: ["The &dSimulation Chamber&r is the main machine within HNN.\\n\\nWhen given power, it will run simulations based on the &bData Model&r that is placed inside. The power required also depends on the &bData Model&r placed inside, and can be seen within the &bModel&r's tooltip. \\n\\nThe machine also requires at least one &9Prediction Matrix&r to run a simulation.\\n\\nSimulations have two modes.\\n\\n&a&lTraining:&r\\nThe &bData Model&r gains data, without producing any &eGeneralized Predictions&r or &dMob Predictions&r. Costs more &cForge Energy&r compared to &2&lInference&r.\\n\\n&2&lInference:&r\\nThe result of the simulation will be output onto the Matrix, without the &bData Model&r gaining any Data.\\n\\nSimulations will always produce some kind of &eGeneralized Prediction&r, which can be used in various crafting recipes. They also vary depending on the origin of the mob in the Data Model.\\n\\nIf the simulation succeeds, you will receive a &dMob Prediction&r based off of the model. The higher the tier of the Data Model used, the higher the success rate is for a simulation.\\n\\nFaster compared to &a&lTraining&r."]
+			old: ["The &dSimulation Chamber&r is the main machine within HNN.\\n\\nWhen given power, it will run simulations based on the &bData Model&r that is placed inside. The power required also depends on the Data Model placed inside, and can be seen within the Model's tooltip. \\n\\nThe machine also requires at least one &9Prediction Matrix&r to run a simulation.\\n\\nThe result of the simulation will be output onto the Matrix. Simulations will always produce some kind of &eGeneralized Prediction&r, which can be used in various crafting recipes. They also vary depending on the origin of the mob in the Data Model.\\n\\nIf the simulation succeeds, you will receive a &dMob Prediction&r based off of the model. The higher the tier of the Data Model used, the higher the success rate is for a simulation."]
+		}
+	}
+	"chapters/create.snbt": {
+		quest.1BA11428DF7541AD.quest_desc: {
+			new: ["Because the &eSequenced Gearshift&r uses much fancier &eItems&r it is clearly a much fancier &6Machine&r! \\n\\nJudging by how confusing its GUI is, I'd say so... Hopefully I can help make it less confusing! No promises though. \\n\\nLike the normal &dGearshift&r it will need a &4Redstone Signal&r to do whatever is designed. We'll need to configure its GUI to make a \"script\". \\n\\nFirst, is the Instructions, these are the actual tasks it will perform. Here it can turn its &8Shaft&r, affect a Pulley, wait, or just stop. It will need to stop at the end, it is inevitable. \\n\\nNext, is the Angle. The Angle that either the &8Shaft&r or Pulley will turn. From 360 to 1 degree! \\n\\nLast is the Speed and Direction. It changes how quickly the Shaft or Pulley move and either &e&oClockwise&r or &9&oCounter-Clockwise&r."]
+			old: ["Because the &eSequenced Gearshift&r uses much fancier &eItems&r it is clearly a much fancier &6Machine&r! \\n\\nJudging by how confusing its GUI is, I'd say so... Hopefully I can help make it less confusing! No promises though. \\n\\nLike the normal &dGearshift&r it will need a &4Redstone Signal&r to do whatever is designed. We'll need to configure its GUI to make a \"script\". \\n\\nFirst, is the Instructions, these are the actual tasks it will preform. Here it can turn its &8Shaft&r, effect a Pulley, wait, or just stop. It will need to stop at the end, it is inevitable. \\n\\nNext, is the Angle. The Angle that either the &8Shaft&r or Pulley will turn. From 360 to 1 degree! \\n\\nLast is the Speed and Direction. It changes how quickly the Shaft or Pulley move and either &e&oClockwise&r or &9&oCounter-Clockwise&r."]
+		}
+		quest.0F16498769DFB3B0.quest_desc: {
+			new: ["What will we need all that &8Andesite&r for? We'll need &8Andesite Alloys&r! \\n\\n&8Andesite Alloys&r are made by combining 2 &8Andesite&r with either 2 &7Iron Nuggets&r or 2 &7Zinc Nuggets&r. \\n\\n&8Andesite Alloys&r don't do much on their own, rather they are the Crafting Ingredient for almost all Machines and Items. So yeah, we'll need a few."]
+			old: ["What will we need all that &8Andesite&r for? We'll need &8Andesite Alloys&r! \\n\\n&8Andesite Alloys&r are made by combining 2 &8Andesite&r with either 2 &7Iron Nuggets&r or 2 &7Zinc Nuggets&r. \\n\\n&8Andesite Alloys&r don't do much on their own, rather they are the Crafting Ingrediant for almost all Machines and Items. So yeah, we'll need a few."]
+		}
+		quest.127F9EAC7C305BF5.quest_desc: {
+			new: ["Trust me when I say, you'll need a &6Wrench&r! \\n\\nThe &6Wrench&r is the perfect Swiss Army Knife-like Tool for &6&lCreate&r. You can rotate Blocks, break them, set their configs, what can't you do with it! \\n\\nTo break Blocks just Shift Right Click any &6&lCreate&r Block and it'll break them. \\n\\nTo Rotate a Block just normal Right Click them with the &6Wrench&r. Unfortunately this doesn't give us free &dRotational Power&r, but it is still useful for slip ups! \\n\\nIt will also be useful for setting up &aContraptions&r, but that is for later."]
+			old: ["Trust me when I say, you'll need a &6Wrench&r! \\n\\nThe &6Wrench&r is the perfect Swiss Army Knife like Tool for &6&lCreate&r. You can rotate Blocks, break them, set their configs, what can't you do with it! \\n\\nTo break Blocks just Shift Right Click any &6&lCreate&r Block and it'll break them. \\n\\nTo Rotate a Block just normal Right Click them with the &6Wrench&r. Unfortunately this doesn't give us free &dRotational Power&r, but it is still useful for slip ups! \\n\\nIt will also be useful for setting up &aContraptions&r, but that is for later."]
+		}
+		quest.5DC892BA79EB52EC.quest_desc: {
+			new: ["The &6Mixer&r can do quite a few different Recipes but all will need a &8Basin&r below it! \\n\\nWe can &6Mix&r, this combines &bLiquids&f and &eItems&f into new &eItems&r. Like Baking! \\n\\n&6Brewing&r can combine the right &bLiquids &fand &eItems&r to make Liquid Potions. These can then be scooped out into Empty Bottles to get Potions. You'll need Heat from a &cBlaze Burner&r to &6Brew&r though. \\n\\nLast is &6Automated Shapeless Crafting&r. To the normal Player this might be a confusing statement but trust me it ain't that bad. &6Shapeless Crafting&r is a Recipe that can be made with the ingredients in any pattern. \\n\\nLike Dying Wool, the Dye and Wool can be anywhere in the Crafting Table. Or even Silent Gear parts and patterns!"]
+			old: ["The &6Mixer&r can do quite a few different Recipes but all will need a &8Basin&r below it! \\n\\nWe can &6Mix&r, this combines &bLiquids&f and &eItems&f into new &eItems&r. Like Baking! \\n\\n&6Brewing&r can combine the right &bLiquids &fand &eItems&r to make Liquid Potions. These can then be scooped out into Empty Bottles to get Potions. You'll need Heat from a &cBlaze Burner&r to &6Brew&r though. \\n\\nLast is &6Automated Shapeless Crafting&r. To the normal Player this might be a confusing statement but trust me it ain't that bad. &6Shapeless Crafting&r is a Recipe that can be made with the ingrediants in any pattern. \\n\\nLike Dying Wool, the Dye and Wool can be anywhere in the Crafting Table. Or even Silent Gear parts and patterns!"]
+		}
+		quest.29917E6196649F5D.quest_desc: {
+			new: ["Speed is distance over time, AKA how long it takes to get from point A to point B... well... we are working with &dRevolutions&r, it is more how long it takes to get from point A to point A in this big Circle. \\n\\nAnyways it is how quick our &6Machines&r move, including &dCogs&r and &8Shafts&r! \\n\\nThis is important because Speed will effect how other &6Machines&r work. Some will need a certain Speed and others will work more efficiently at higher Speeds. \\n\\nWe can place a Speedometer (yes, like in a car) into our Kinetic System to see how fast everything is moving."]
+			old: ["Speed is distance over time, AKA how long it takes to get from point A to point B... well... we are working with &dRevolutions&r, it is more how long it takes to get from point A to point A in this big of a Circle. \\n\\nAnyways it is how quick our &6Machines&r move, including &dCogs&r and &8Shafts&r! \\n\\nThis is important because Speed will effect how other &6Machines&r work. Some will need a certain Speed and others will work more efficiently at higher Speeds. \\n\\nWe can place a Speedometer (yes, like in a car) into our Kinetic System to see how fast everything is moving."]
+		}
+		quest.3314FBC4FEAE1D08.quest_desc: {
+			new: ["&6Deployer&r is a very fun &6Machine&r for poking! \\n\\nBy poking, I mostly mean &eItem Interactions&r that we can preform. Place an &eItem&r into the &6Deployer Hand&r, and then give it &dRotational Power&r. It will then place the &eItem&r into the Block on a &eDepot&f or &eBelt&r below. \\n\\nThis will mimic many actions that we can do, like adding &6Wax&r to &cCopper&r. \\n\\nYou'll most likely use it for &8Andesite&r/&cCopper&r/&eBrass&r Casings and &4Polished Rose Quartz&r."]
+			old: ["&6Deployer&r is a very fun &6Machine&r for poking! \\n\\nBy poking, I mostly mean &eItem Interactions&r that we can preform. Place an &eItem&r into the &6Deployer Hand&r, and then give it &dRotational Power&r. It will then place the &eItem&r into the Block on a &eDepot&f or &eBelt&r below. \\n\\nThis will mimick many actions that we can do, like adding &6Wax&r to &cCopper&r. \\n\\nYou'll most likely use it for &8Andesite&r/&cCopper&r/&eBrass&r Casings and &4Polished Rose Quartz&r."]
+		}
+		quest.16B0C1F7B951C19D.quest_desc: {
+			new: ["Now we have our &ePackager&r we can now have &ePackages&r! \\n\\nThere is 4 variants but that doesn't change anything with them besides apperance. It is entirely random which one you get. \\n\\n&ePackages&r are &eItems&r and when Placed on the Ground will become Entities. You can Right Click them after they were Placed to Pick them up, or Break them to get the &eItems&r out. You can also move them like any other Entity! \\n\\n&ePackages&r can also be used to interact with other &6Machines&r. Like being placed on &8Chain Conveyors&f or &eBelts&r!"]
+			old: ["Now we have our &ePackager&r we can now have &ePackages&r! \\n\\nThere is 4 varients but that doesn't change anything with them besides apperance. It is entirely random which one you get. \\n\\n&ePackages&r are &eItems&r and when Placed on the Ground will become Entities. You can Right Click them after they were Placed to Pick them up, or Break them to get the &eItems&r out. You can also move them like any other Entity! \\n\\n&ePackages&r can also be used to interact with other &6Machines&r. Like being placed on &8Chain Conveyors&f or &eBelts&r!"]
+		}
+		quest.495B0CC178B4CFA9.quest_desc: {
+			new: ["The &eBrass Funnel&r is placed and used similar to the &eAndesite Tunnel&r. \\n\\nBut each side comes with new configs! \\n\\nThe Input Side will now come with a Filter option. Just place the &eItem&r in, and it will only take in that &eItem&r. \\n\\nThe Output Side will now come with a limit. You can Scroll to set a number from 1 to 64. You can also choose whether it will Output exactly that amount, or up to that amount. \\n\\nIf it is exactly that amount, it will wait until that amount is within the Inventory to Output it. If it is up to, it will keep Outputting &eItems&r until that number is reached."]
+			old: ["The &eBrass Funnel&r is placed and used similar to the &eAndesite Tunnel&r. \\n\\nBut each side comes with new configs! \\n\\nThe Input Side will now come with a Filter option. Just place the &eItem&r in, and it will only take in that &eItem&r. \\n\\nThe Output Side will now come with a limit. You can Scroll to set a number from 1 to 64. You can also choose whether it will Output exactly that amount, or up to that amount. \\n\\nIf it is exactly that amout, it will wait until that amount is within the Inventory to Output it. If it is up to, it will keep Outputting &eItems&r until that number is reached."]
+		}
+	}
+	"chapters/draconic_evolution.snbt": {
+		quest.129E09C03E40BA57.quest_desc: {
+			new: ["The Reactor takes Awakened Draconium as Fuel, don't worry its efficient! Fuel Conversion determines when the Awakened Draconium will change to Chaos. It can take only 8 Blocks at a time and can only be Fueled or Refueled when the Reactor is shut off. SAS mode helps to make that easier! Also Fuel goes into the bottom right Slots."]
+			old: ["The Reactor takes Awakened Draconium as Fuel, don't worry its efficient! Fuel Conversion determines when the Awakened Draconium will change to Chaos. It can take only 8 BLocks at a time and can only be Fueled or Refueled when the Reactor is shut off. SAS mode helps to make that easier! Also Fuel goes into the bottom right Slots."]
+		}
+		quest.12BDE512C734D19A.quest_desc: {
+			new: ["Draconium Cores are a vital Ingredient in many recipes in Draconic Evolution. Especially for Basic Tier items."]
+			old: ["Draconium Cores are a vital Ingrediant in many recipes in Draconic Evolution. Especially for Basic Tier items."]
+		}
+		quest.2AAE61752728EA8D.quest_desc: {
+			new: ["When 'falling' your Mining is slowed down. That includes when creative flying or even bouncing in water. Thankfully you can use Air Affinity Enchantment to negate that! Not a vanilla Enchantment but still helpful! Oh wait I was supposed to talk about the Module... same thing!"]
+			old: ["When 'falling' your Mining is slowed down. That includes when creative flying or even bouncing in water. Thankfully you can use Air Affinty Enchantment to negate that! Not a vanilla Enchantment but still helpful! Oh wait I was supposed to talk about the Module... same thing!"]
+		}
+		quest.421954D7D46FAAD6.quest_desc: {
+			new: ["Energy Core Stabilizers... stabilize? The Core. For the first 4 Tiers of Cores you need only 4 Stabilizers around it. You can access the GUI of the Core through the Stabilizers as well. If they are placed too close to the Core or in the wrong spots it will tell you it's incorrect."]
+			old: ["Energy Core Stabilizers... stabilize? The Core. For the first 4 Tiers of Cores you need only 4 Stabilizers around it. You can access the GUi of the Core through the Stabilizers as well. If they are placed too close to the Core or in the wrong spots it will tell you it's incorrect."]
+		}
+		quest.4B9FF9E972B0E530.quest_desc: {
+			new: ["The better the Energy Link or Tunnel obviously the more OP it can transfer, but also you might have noticed something missing with the Energy Link. It doesn't work between Dimensions! Thankfully the better ones can, just make sure the other side is chunkloaded."]
+			old: ["The better the Energy Link or Tunnel obviously the more OP it can transfer, but also you might have noticed sonething missing with the Energy Link. It doesn't work between Dimensions! Thankfully the better ones can, just make sure the other side is chunkloaded."]
+		}
+	}
+	"chapters/mekanism_reactors.snbt": {
+		quest.71766BD7321FCB13.quest_desc: {
+			new: ["Great, another &c&lChemical Infuser&r! \\n\\nCombine the &aUranium Oxide&r and &7Hydrofluoric Acid&r to create &aUranium Hexafluoride&r. \\n\\nNow we can process the &aUranium Hexafluoride&r through an &5&lIsotopic Centrifuge&r to finally get our beautiful &2Fissile Fuel&r."]
+			old: ["Great, another &c&lChemical Infuser&r! \\n\\nCombine the &aUranium Oxide&r and &7Hydrofluorite Acid&r to create &aUranium Hexafluoride&r. \\n\\nNow we can process the &aUranium Hexafluoride&r through an &5&lIsotopic Centrifuge&r to finally get our beautiful &2Fissile Fuel&r."]
+		}
+		quest.7E3C84D7FCEC9D52.quest_desc: {
+			new: [
+				"The smallest (working) &2&lFission Reactor&r we can make is 3x3x4. \\n\\nThe base and frame will need to be made of &2Fission Reactor Casing&r while the inside will need to be either Empty, or have &2Fuel Rod Assembly&r or &2Control Rod Assembly&r! \\n\\nThe inside of the walls (not the edges) can have our &2Fission Reactor Ports&r or &2FRLA&r and the rest can be filled with &2Reactor Glass&r. \\n\\nOnce our &2&lFission Reactor&r is built, we can Right Click anywhere (besides the &2FRLA&r) on the &2Reactor&r to open its GUI. "
+				"{@pagebreak}"
+				"This can look pretty scary to new Players so we'll go through it slowly to understand it better! \\n\\nAt the top, we can see 4 different Bars. These are where we can see how much &2Fissile Fuel&f, &bCoolant&f, &6Heated Coolant&f, and &8Nuclear Waste&r. \\n\\nBetween the Bars we'll find the main menu of the &2&lReactor&r. It will tell us whether it is on or off, how &2Fissile Fuel&r is being used up every Tick, how much Temperature it rises every Tick, and how much Damage the &2&lReactor&r has suffered! \\n\\nBelow all of these we'll see 2 Buttons! One to turn on the &2&lReactor&r saying Activate and the other to turn it off saying SCRAM. Next to the SCRAM Button is a little image to help Players know if it is on or off. Green when on, Red when off. \\n\\nBelow those Buttons we'll see how Hot our &2&lReactor&r is and below it will show a visual of the Temperature change. "
+				"{@pagebreak}"
+				"Outside of this menu, we can Click the Top Tab to pull up the Statistics. \\n\\nThe top Chart shows off how much Heat can be held until Damage occurs, how much room &2Fuel&r has within the &2&lReactor&r, and how Efficient it is at using Heat to use up &2Fuel&r. \\n\\nThe rest is all based on how much &2Fuel&r can be used each Tick. We can set a max in the Type Box. It is also set at mB per Tick! \\n\\nThe other Tab we can find on the side of the main menu is for our Temperature! \\n\\nIt will show its Dissipiation rate as well as the Temperature Unit shown. We can change the Temperature Unit by Clicking on the Tab. You'll most likely use F (Fahrenheit) or C (Celsius) but we can also use K (Kelvin), R (Rankine), or STP (Standard Temperature and Pressure)!"
+				"{@pagebreak}"
+				"MELTDOWNS! \\n\\nThe &2&lFission Reactor&r will explode if it goes to 250% Damage. When it explodes it will break Blocks, start Fires, and worst of all... spread &aRadiation&r! \\n\\nLet's avoid that! \\n\\nThe Damage will increase when the Temperature goes over 1,200K. We'll need to use &bCoolants&r to keep that Temperature down. \\n\\nMake sure it has a constant supply of &bCoolant&r and make sure the &bCoolant Output&r doesn't bottle-neck. If this happens, more &bCoolant&r can't be used and the Temperature will increase. \\n\\nLEAKS! \\n\\n&aRadiation&r leaks can also occur if the &8Nuclear Waste&r Bar is full. This will spread &aRadiation&r around the &2&lReactor&r. Avoid this with constantly removing &8Nuclear Waste&r and even using &2FRLA&r to know when &8Waste&r is full!"
+				"{@pagebreak}"
+				"This Multiblock can be made at any size available, not just what is shown through the Images. The Images merely show the smallest size we can make."
+				"{image:atm:textures/questpics/mek/mek_fission1.png width:100 height:75 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fission2.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fission3.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fission4.png width:100 height:110 align:center}"
+			]
+			old: [
+				"The smallest (working) &2&lFission Reactor&r we can make is 3x4x3. \\n\\nThe base and frame will need to be made of &2Fission Reactor Casing&r while the inside will need to be either Empty, or have &2Fuel Rod Assembly&r or &2Control Rod Assembly&r! \\n\\nThe inside of the walls (not the edges) can have our &2Fission Reactor Ports&r or &2FRLA&r and the rest can be filled with &2Reactor Glass&r. \\n\\nOnce our &2&lFission Reactor&r is built, we can Right Click anywhere (besides the &2FRLA&r) on the &2Reactor&r to open its GUI. "
+				"{@pagebreak}"
+				"This can look pretty scary to new Players so we'll go through it slowly to understand it better! \\n\\nAt the top, we can see 4 different Bars. These are where we can see how much &2Fissile Fuel&f, &bCoolant&f, &6Heated Coolant&f, and &8Nuclear Waste&r. \\n\\nBetween the Bars we'll find the main menu of the &2&lReactor&r. It will tell us whether it is on or off, how &2Fissile Fuel&r is being used up every Tick, how much Temperature it rises every Tick, and how much Damage the &2&lReactor&r has suffered! \\n\\nBelow all of these we'll see 2 Buttons! One to turn on the &2&lReactor&r saying Activate and the other to turn it off saying SCRAM. Next to the SCRAM Button is a little image to help Players know if it is on or off. Green when on, Red when off. \\n\\nBelow those Buttons we'll see how Hot our &2&lReactor&r is and below it will show a visual of the Temperature change. "
+				"{@pagebreak}"
+				"Outside of this menu, we can Click the Top Tab to pull up the Statistics. \\n\\nThe top Chart shows off how much Heat can be held until Damage occurs, how much room &2Fuel&r has within the &2&lReactor&r, and how Efficient it is at using Heat to use up &2Fuel&r. \\n\\nThe rest is all based on how much &2Fuel&r can be used each Tick. We can set a max in the Type Box. It is also set at mB per Tick! \\n\\nThe other Tab we can find on the side of the main menu is for our Temperature! \\n\\nIt will show its Dissipiation rate as well as the Temperature Unit shown. We can change the Temperature Unit by Clicking on the Tab. You'll most likely use F (Fahrenheit) or C (Celsius) but we can also use K (Kelvin), R (Rankine), or STP (Standard Temperature and Pressure)!"
+				"{@pagebreak}"
+				"MELTDOWNS! \\n\\nThe &2&lFission Reactor&r will explode if it goes to 250% Damage. When it explodes it will break Blocks, start Fires, and worst of all... spread &aRadiation&r! \\n\\nLet's avoid that! \\n\\nThe Damage will increase when the Temperature goes over 1,200K. We'll need to use &bCoolants&r to keep that Temperature down. \\n\\nMake sure it has a constant supply of &bCoolant&r and make sure the &bCoolant Output&r doesn't bottle-neck. If this happens, more &bCoolant&r can't be used and the Temperature will increase. \\n\\nLEAKS! \\n\\n&aRadiation&r leaks can also occur if the &8Nuclear Waste&r Bar is full. This will spread &aRadiation&r around the &2&lReactor&r. Avoid this with constantly removing &8Nuclear Waste&r and even using &2FRLA&r to know when &8Waste&r is full!"
+				"{@pagebreak}"
+				"This Multiblock can be made at any size available, not just what is shown through the Images. The Images merely show the smallest size we can make."
+				"{image:atm:textures/questpics/mek/mek_fission1.png width:100 height:75 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fission2.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fission3.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fission4.png width:100 height:110 align:center}"
+			]
+		}
+		quest.3561A33758A1E8C3.quest_desc: {
+			new: [
+				"First, we build. Second, we start up. Third, we use. \\n\\nAll sides of the &c&lFusion Reactor&r use a 5 Block long Diamond shape. The frame will be made of &cFusion Reactor Casing&r and the inside can be made of Reactor Glass&r. \\n\\nThe &cFusion Reactor Ports&r can replace any Reactor Glass Block in the Structure (besides where other Blocks are needed) \\n\\nThe &cLaser Focus Matrix&r will also be placed where Reactor Glass is. Hopefully not to close to other Blocks though! \\n\\nThe &cFusion Reactor Controller&r, the most important Block, will be placed in the square center of the top layer. \\n\\nDon't worry the inside will be hollow... I don't recommend checking if it is when it's on, that'll kill you. "
+				"{@pagebreak}"
+				"BOOM! It is built! Now how do we get this puppy working? \\n\\nFirst, grab your &eHohlraum&r, which should be filled! And place it within the GUI of the &c&lFusion Reactor&r. \\n\\nWe can open its GUI by Right Clicking the &cController&r of a fully built one. \\n\\nNow along with the filled &eHohlraum&r we'll need to throw some Fuel in! \\n\\nThen, we can blast the &4Laser Amplifier&r with atleast 1GFE, into the &cLaser Focus Matrix&r. \\n\\nNow it is ready for use! "
+				"{@pagebreak}"
+				"Most of the use is through the &cController&r. First, we get the main menu. This is just for the &eHohlraum&r slot, and telling you if it is built correctly! \\n\\nNext, is the Heat menu. This is for how Hot the &6Temperature&r of the &c&lFusion Reactor&r is. This determines the amount of &aEnergy&r or Steam is created! And is determined by the &4Laser Amplifier&r being shot into it, and if it is cooled. \\n\\nWe can change the Units of &6Temperature&r or even &aEnergy&r with the bottom Buttons! \\n\\nNext menu, is for Fuel! It will show how much &cDeuterium&r, &aTritium&r, and &5D-T Fuel&r is within the &c&lFusion Reactor&r. We can also change the Inject Rate, how much Fuel is used up each Tick. \\n\\nStats menu shows us a lot of fancy numbers! They're only important to nerds so we won't focus on them!"
+				"{@pagebreak}"
+				"{image:atm:textures/questpics/mek/mek_fusion1.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion2.png width:110 height:90 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion3.png width:110 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion4.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion5.png width:100 height:100 align:center}"
+			]
+			old: [
+				"First, we build. Second, we start up. Third, we use. \\n\\nAll sides of the &c&lFusion Reactor&r use a 5 Block long Diamond shape. The frame will be made of &cFusion Reactor Casing&r and the inside can be made of Reactor Glass&r. \\n\\nThe &cFusion Reactor Ports&r can replace any Reactor Glass Block in the Structure (besides where other Blocks are needed) \\n\\nThe &cLaser Focus Matrix&r will also be placed where Reactor Glass is. Hopefully not to close to other Blocks though! \\n\\nThe &cFusion Reactor Controller&r, the most important Block, will be placed in the square center of the top layer. \\n\\nDon't worry the inside will be hollow... I don't recommend checking if it is when it's on, that'll kill you. "
+				"{@pagebreak}"
+				"BOOM! It is built! Now how do we get this puppy working? \\n\\nFirst, grab your &eHohlraum&r, which should be filled! And place it within the GUI of the &c&lFusion Reactor&r. \\n\\nWe can open its GUI by Right Clicking the &cController&r of a fully built one. \\n\\nNow along with the filled &eHohlraum&r we'll need to throw some Fuel in! \\n\\nThen, we can blast the &4Laser Amplifier&r with atleast 1GFE, into the &cLaser Focus Matrix&r. \\n\\nNow it is ready for use! "
+				"{@pagebreak}"
+				"Most of the use is through the &cController&r. First, we get the main menu. This is just for the &eHohlraum&r slot, and telling you if it is built correctly! \\n\\nNext, is the Heat menu. This is for how Hot the &6Temperature&r of the &c&lFusion Reactor&r is. This determines the amount of &aEnergy&r or Steam is created! And is determined by the &4Laser Amplifier&r being shot into it, and if it is cooled. \\n\\nWe can change the Units of &6Temperature&r or even &aEnergy&r with the bottom Buttons! \\n\\nNext menu, is for Fuel! It will show how much &cDeuterium&r, &aTritium&r, and &5D-T Fuel&r is within the &c&lFusion Reactor&r. We can also change the Inject Rate, how much Fuel is used up each Tick. \\n\\nStats menu shows us a lot of fancy numbers! They're only important to nerds so we won't focus on them!"
+				"{@pagebreak}"
+				"(new page placeholder text)"
+				"{image:atm:textures/questpics/mek/mek_fusion1.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion2.png width:110 height:90 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion3.png width:110 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion4.png width:100 height:100 align:center}"
+				"{image:atm:textures/questpics/mek/mek_fusion5.png width:100 height:100 align:center}"
+			]
+		}
+	}
+}

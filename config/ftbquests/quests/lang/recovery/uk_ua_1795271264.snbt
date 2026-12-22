@@ -1,0 +1,21 @@
+{
+	"chapters/building_tips.snbt": {
+		quest.22D2CFDDB06C720C.quest_desc: {
+			new: ["Tools are very important in &2&lMinecraft&r but so is inventory space. So why not clear some space up by making a Paxel! \\nPaxels are a combination of Pickaxes (P), Axes (axe), and Shovels (els). \\n\\nThey can strip wood, make paths, and mine any blocks a pickaxe/axe/shovel of its tier can!"]
+			old: ["Tools are very important in &2&lMinecraft&r but so is inventory space. So why not clear some space up by making a Paxel! \\nPaxels are a combination of Pickaxes (P), Axes (axe), and Shovels (els). \\n\\nThey can strip wood, make paths, and mine any blocks that same pickaxe/axe/shovel tier can!"]
+		}
+	}
+	"chapters/pneumaticcraft.snbt": {
+		quest.7040CA41C0A3C2F2.quest_desc: {
+			new: [
+				"&3PCB Blueprints&r ON SALE NOW for 8 Emeralds. (Only for a limited time)."
+				"{@pagebreak}"
+			]
+			old: [
+				"&3PCB Blueprints&r ON SALE NOW for 8 Emeralds. (Only for a limited time)."
+				"{@pagebreak}"
+				"(new page placeholder text)"
+			]
+		}
+	}
+}

@@ -1,0 +1,4 @@
+#Crops of farmersdelight to process, with their ages
+"Crops List" = ["Block{farmersdelight:cabbages}[age=7]", "Block{farmersdelight:onions}[age=7]", "Block{farmersdelight:rice_panicles}[age=3]"]
+#Blocks of farmersdelight that are gathered from rather than harvested
+"Gather List" = ["Block{farmersdelight:tomatoes}[age=3]", "Block{farmersdelight:tomatoes_on_rope}[age=3]", "Block{farmersdelight:brown_mushroom_colony}", "Block{farmersdelight:red_mushroom_colony}"]

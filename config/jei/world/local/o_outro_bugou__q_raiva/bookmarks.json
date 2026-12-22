@@ -1,0 +1,10 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"minecraft:dirt"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:bone_meal"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:iron_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:spruce_stairs"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:spider_eye"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:bell"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"easy_mob_farm:mob_capture_card","components":{"minecraft:custom_data":{"MobCaptureData":{"Type":"minecraft:zombie","Rarity":"COMMON","Data":{"ArmorDropChances":[0.085,0.085,0.085,0.085],"IsBaby":0,"puzzleslib:spawn_type":"NATURAL","ArmorItems":[{},{},{},{}],"HandDropChances":[0.085,0.085],"attributes":[{"modifiers":[{"operation":"add_multiplied_base","amount":-0.025599882109514048,"id":"minecraft:random_spawn_bonus"}],"id":"minecraft:generic.follow_range","base":35.0},{"modifiers":[{"operation":"add_value","amount":0.043550232309481615,"id":"minecraft:random_spawn_bonus"}],"id":"minecraft:generic.knockback_resistance","base":0.0},{"id":"minecraft:zombie.spawn_reinforcements","base":0.08135900077048079},{"id":"minecraft:generic.movement_speed","base":0.23000000417232513}],"VariantID":"moremobvariants:default","Tags":["more_bows_and_arrows.checked"],"HandItems":[{},{}]},"Foil":0,"Name":"Zumbi"}}}},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

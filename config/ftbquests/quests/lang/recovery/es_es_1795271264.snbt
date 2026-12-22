@@ -1,0 +1,14 @@
+{
+	"chapters/apothic_enchanting.snbt": {
+		quest.51E554305FFEBA1D.quest_desc: {
+			new: ["Las &4Estanterias Resplandecientes&r otorgan un poco de &cQuanta&r y &aEterna&r, pero estas no son la opcion barata que estamos buscando, para nuestras &d&lInfusiones&r!"]
+			old: ["¡Combinando una &4Estantería Infernal Infusionada&r con algo de &ePiedra Luminosa&r podemos hacer &4Estanterías Infernales Brillantes&r!\n\\nEstas tienen la misma &aEterna&r y &cQuanta&r, pero dan &53% Arcana&r.\n\\n¡Esto será útil en &d&lInfusiones&r posteriores, como si deseamos usar 12 de ellas para &d&lInfusionar&r una &9Estantería Profunda Inactiva&f en una &9Estantería Profunda&r!"]
+		}
+	}
+	"chapters/generators.snbt": {
+		quest.0AD2B11565B484E7.title: {
+			new: "&cC&6h&ea&2p&3a&9d&5o &cA&6r&ec&2o&3í&9r&5i&cs"
+			old: "&Chapado &cA&6r&ei&2n&3b&9o&5w&r"
+		}
+	}
+}

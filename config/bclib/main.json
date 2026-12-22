@@ -1,0 +1,12 @@
+{
+  "create_version": "21.0.13",
+  "patches": {
+    "apply_patches": true,
+    "applyPatches [default: true]": true,
+    "repairBiomesOnLoad [default: false]": false
+  },
+  "modify_version": "21.0.13",
+  "infos": {
+    "verbose [default: true]": true
+  }
+}
