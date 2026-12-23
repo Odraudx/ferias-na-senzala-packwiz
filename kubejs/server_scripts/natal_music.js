@@ -11,7 +11,7 @@ var NATAL_MUSIC_RADIUS = 96;
 var NATAL_MUSIC_COMMAND_VOLUME = 6.0;
 // Duracao de referencia do album: 51:23. Substitua pelo valor exato retornado por ffprobe
 // para o arquivo OGG que sera instalado. A verificacao do reinicio ocorre a cada 1 segundo.
-var NATAL_TRACK_DURATION_SECONDS = 3083;
+var NATAL_TRACK_DURATION_SECONDS = 3107;
 var NATAL_TRACK_DURATION_TICKS = Math.ceil(NATAL_TRACK_DURATION_SECONDS * 20);
 
 // Estado temporario mantido enquanto o script estiver carregado.

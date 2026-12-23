@@ -24457,7 +24457,7 @@ hash = "ebf58e09d8ba7047875a73eacfd607d853ccb39bd443c8b34235087fad6d4346"
 
 [[files]]
 file = "kubejs/assets/natal/sounds.json"
-hash = "7c1b7b627c56b5863d504a51875ff8f1c0765f254c2148c5d528af515deef690"
+hash = "7da4649f3685dfa8bbcecd0fd89d6766f252fc7c4e8cd5994426b85cd1aeca67"
 
 [[files]]
 file = "kubejs/assets/natal/sounds/christmas_classics.ogg"
@@ -24497,11 +24497,15 @@ hash = "631495ef4e6937e75a506a77992ed020d31ef94d6643425aa50da7c321ddb983"
 
 [[files]]
 file = "kubejs/server_scripts/natal_music.js"
-hash = "e7241f910a52ea05e799cb6120b9a0aa1e3aff3447d80e26ce16155238175182"
+hash = "eb52049385dc8eb3c3f1d8e5ed67273a59f28e605d83aac10c0c66ea88be88b3"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
+
+[[files]]
+file = "kubejs/startup_scripts/natal_sound_events.js"
+hash = "23f785ce6478e9eaf65e580ff396eb98926a5100f43ee5098ba9b6153f80e722"
 
 [[files]]
 file = "libraries-integratedscripting/collections-25.2.4.jar"
