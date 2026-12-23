@@ -1,9 +1,11 @@
 // Natal Spawn - Minecraft 1.21.1 / NeoForge / KubeJS 2101.7.2
-// Rev. 8 - Acoustic Lib 0.4.0 | Fix: explicit Java overload selection
+// Rev. 10 - Acoustic Lib 0.4.0 | First-movement start + replay-on-volume-change
 // Global soundtrack clock begins on the first server tick, even with zero players.
 // Only players inside the Overworld plaza rectangle receive audio.
 // Source: -264, 65, 776 | Zone X [-275, -248], Z [756, 800].
 // Default volume: 2% (0.02). Leaving the zone fades out over 3.5 seconds.
+// First PLAY is sent only after the player moves inside the plaza; volume changes resend PLAY.
+// Server-side state confirms packet dispatch only, not that the client rendered audible sound.
 
 var NATAL_MUSIC_API_READY = false;
 var AcousticApi = null;
@@ -19,7 +21,7 @@ try {
   Collections = Java.loadClass('java.util.Collections');
   SoundSource = Java.loadClass('net.minecraft.sounds.SoundSource');
   JavaLong = Java.loadClass('java.lang.Long');
-  NATAL_MUSIC_SOUND = ResourceLocation.fromNamespaceAndPath('natal', 'sounds/christmas_classics.ogg');
+  NATAL_MUSIC_SOUND = ResourceLocation.fromNamespaceAndPath('natal', 'christmas_classics');
   NATAL_MUSIC_API_READY = true;
   console.info('[NatalMusic] Acoustic Lib API carregada. Som natal: ' + NATAL_MUSIC_SOUND);
 } catch (error) {
@@ -46,7 +48,9 @@ var NATAL_MUSIC_TRACK_SECONDS = 3106.899592;
 var NATAL_MUSIC_TRACK_TICKS = 62138;
 var NATAL_MUSIC_DEFAULT_PERCENT = 2;
 var NATAL_MUSIC_CONFIG_VERSION = 3;
-var NATAL_MUSIC_CHECK_TICKS = 5;
+var NATAL_MUSIC_CHECK_TICKS = 1;
+// A minimum movement delta avoids treating coordinate jitter as the first movement.
+var NATAL_MUSIC_MOVEMENT_THRESHOLD_SQUARED = 0.0025;
 var NATAL_MUSIC_FADE_IN_SECONDS = 1.25;
 var NATAL_MUSIC_FADE_OUT_SECONDS = 3.5;
 var NATAL_MUSIC_VOLUME_TRANSITION_SECONDS = 0.8;
@@ -56,6 +60,8 @@ var NATAL_MUSIC_RUNTIME = {
   tickCounter: 0,
   generation: 0,
   activePlayers: {},
+  movementBaseline: {},
+  lastPositions: {},
   apiWarningPrinted: false,
   clockErrorReported: false
 };
@@ -248,28 +254,50 @@ function natalMusicStopState(player, state, fadeSeconds) {
   }
 }
 
-function natalMusicUpdateStateVolume(player, state, volumePercent) {
-  if (!NATAL_MUSIC_API_READY || !state || !state.ids) return;
-
-  try {
-    var nextGain = Math.max(0, Math.min(100, Number(volumePercent))) / 100.0;
-    state.ids.forEach(function (instanceId) {
-      natalMusicApiUpdate(instanceId, player)
-        .volume(nextGain, NATAL_MUSIC_VOLUME_TRANSITION_SECONDS)
-        .execute();
-    });
-    state.volume = Number(volumePercent);
-  } catch (error) {
-    console.error('[NatalMusic] Falha ao atualizar volume de ' + natalMusicPlayerName(player) + ': ' + error);
-  }
-}
-
 function natalMusicFindOnlinePlayer(server, expectedId) {
   var found = null;
   server.players.forEach(function (player) {
     if (natalMusicPlayerId(player) === expectedId) found = player;
   });
   return found;
+}
+
+function natalMusicPlayerPosition(player) {
+  return {
+    x: Number(player.x),
+    y: Number(player.y),
+    z: Number(player.z)
+  };
+}
+
+function natalMusicMovedSince(previous, current) {
+  if (!previous) return false;
+  var dx = current.x - previous.x;
+  var dy = current.y - previous.y;
+  var dz = current.z - previous.z;
+  return (dx * dx + dy * dy + dz * dz) >= NATAL_MUSIC_MOVEMENT_THRESHOLD_SQUARED;
+}
+
+// A fresh PLAY packet is intentional here. Acoustic 0.4.0 UPDATE only changes an
+// already-created client instance; it cannot recover a PLAY packet discarded
+// before the client level existed. Stop old IDs first to avoid exclusive-sound
+// arbitration rejecting the replacement at the same priority.
+function natalMusicRestartForPlayer(server, player, volumePercent, reason) {
+  var id = natalMusicPlayerId(player);
+  var previous = NATAL_MUSIC_RUNTIME.activePlayers[id];
+
+  if (previous) {
+    natalMusicStopState(player, previous, 0.0);
+    delete NATAL_MUSIC_RUNTIME.activePlayers[id];
+  }
+
+  var restarted = natalMusicStartForPlayer(server, player, volumePercent);
+  if (!restarted) return false;
+
+  NATAL_MUSIC_RUNTIME.activePlayers[id] = restarted;
+  console.info('[NatalMusic] Reenvio de reproducao para ' + natalMusicPlayerName(player) +
+    ' | motivo=' + reason + ' | fase global preservada');
+  return true;
 }
 
 function natalMusicStopAll(server, fadeSeconds) {
@@ -280,6 +308,7 @@ function natalMusicStopAll(server, fadeSeconds) {
     }
   });
   NATAL_MUSIC_RUNTIME.activePlayers = {};
+  NATAL_MUSIC_RUNTIME.movementBaseline = {};
 }
 
 function natalMusicGetPositionInfo(player) {
@@ -325,25 +354,60 @@ ServerEvents.tick(function (event) {
 
     var inside = natalMusicIsInsideZone(player);
     var state = NATAL_MUSIC_RUNTIME.activePlayers[id];
+    var currentPosition = natalMusicPlayerPosition(player);
+    var previousServerPosition = NATAL_MUSIC_RUNTIME.lastPositions[id];
+    var movedSinceLastTick = natalMusicMovedSince(previousServerPosition, currentPosition);
+    NATAL_MUSIC_RUNTIME.lastPositions[id] = currentPosition;
 
     if (enabled && inside) {
       if (!state) {
-        var started = natalMusicStartForPlayer(server, player, volume);
-        if (started) NATAL_MUSIC_RUNTIME.activePlayers[id] = started;
-      } else if (state.volume !== volume) {
-        // Change gain in-place. Never restart or seek the current song on volume changes.
-        natalMusicUpdateStateVolume(player, state, volume);
+        var previousInsidePosition = NATAL_MUSIC_RUNTIME.movementBaseline[id];
+        var moved = previousInsidePosition
+          ? natalMusicMovedSince(previousInsidePosition, currentPosition)
+          : movedSinceLastTick;
+
+        // Sample every server tick. If the player crossed into the plaza while moving,
+        // that movement also qualifies; if they logged in already inside, the first
+        // movement after the initial position snapshot qualifies.
+        NATAL_MUSIC_RUNTIME.movementBaseline[id] = currentPosition;
+        if (!previousInsidePosition) {
+          console.info('[NatalMusic] Jogador detectado na praca; aguardando primeiro movimento: ' + natalMusicPlayerName(player));
+        }
+
+        if (moved) {
+          console.info('[NatalMusic] Primeiro movimento detectado na praca: ' + natalMusicPlayerName(player));
+          var started = natalMusicStartForPlayer(server, player, volume);
+          if (started) {
+            NATAL_MUSIC_RUNTIME.activePlayers[id] = started;
+            delete NATAL_MUSIC_RUNTIME.movementBaseline[id];
+          }
+        }
+      } else {
+        if (state.volume !== volume) {
+          // Volume changes deliberately resend PLAY at the current global phase.
+          // This also recovers a client instance that never accepted the first packet.
+          natalMusicRestartForPlayer(server, player, volume, 'alteracao de volume');
+        }
       }
-    } else if (state) {
-      natalMusicStopState(player, state, NATAL_MUSIC_FADE_OUT_SECONDS);
-      delete NATAL_MUSIC_RUNTIME.activePlayers[id];
-      console.info('[NatalMusic] Ouvinte saiu da praca: ' + natalMusicPlayerName(player) +
-        ' | fade-out=' + NATAL_MUSIC_FADE_OUT_SECONDS + 's');
+    } else {
+      delete NATAL_MUSIC_RUNTIME.movementBaseline[id];
+      if (state) {
+        natalMusicStopState(player, state, NATAL_MUSIC_FADE_OUT_SECONDS);
+        delete NATAL_MUSIC_RUNTIME.activePlayers[id];
+        console.info('[NatalMusic] Ouvinte saiu da praca: ' + natalMusicPlayerName(player) +
+          ' | fade-out=' + NATAL_MUSIC_FADE_OUT_SECONDS + 's');
+      }
     }
   });
 
   Object.keys(NATAL_MUSIC_RUNTIME.activePlayers).forEach(function (id) {
     if (!online[id]) delete NATAL_MUSIC_RUNTIME.activePlayers[id];
+  });
+  Object.keys(NATAL_MUSIC_RUNTIME.movementBaseline).forEach(function (id) {
+    if (!online[id]) delete NATAL_MUSIC_RUNTIME.movementBaseline[id];
+  });
+  Object.keys(NATAL_MUSIC_RUNTIME.lastPositions).forEach(function (id) {
+    if (!online[id]) delete NATAL_MUSIC_RUNTIME.lastPositions[id];
   });
 });
 
@@ -369,15 +433,14 @@ ServerEvents.basicCommand('natalmusic', function (event) {
     }
 
     data.putInt('natal_music_volume', requestedVolume);
-    var updated = 0;
+    var restarted = 0;
     Object.keys(NATAL_MUSIC_RUNTIME.activePlayers).forEach(function (id) {
       var player = natalMusicFindOnlinePlayer(server, id);
-      if (player) {
-        natalMusicUpdateStateVolume(player, NATAL_MUSIC_RUNTIME.activePlayers[id], requestedVolume);
-        updated++;
+      if (player && natalMusicRestartForPlayer(server, player, requestedVolume, 'comando de volume')) {
+        restarted++;
       }
     });
-    event.respond('Volume global: ' + requestedVolume + '%. Alteracao suave aplicada sem reiniciar a faixa (' + updated + ' ouvinte(s)).');
+    event.respond('Volume global: ' + requestedVolume + '%. Reproducao reenviada no ponto atual da playlist (' + restarted + ' ouvinte(s)).');
     return;
   }
 
@@ -392,8 +455,8 @@ ServerEvents.basicCommand('natalmusic', function (event) {
       ', Z=' + NATAL_MUSIC_ZONE.minZ + '..' + NATAL_MUSIC_ZONE.maxZ +
       ' | Fonte=' + NATAL_MUSIC_SOURCE.x + ' ' + NATAL_MUSIC_SOURCE.y + ' ' + NATAL_MUSIC_SOURCE.z +
       ' | Alcance acustico=' + NATAL_MUSIC_SOURCE.range + ' blocos' +
-      ' | Ouvintes=' + Object.keys(NATAL_MUSIC_RUNTIME.activePlayers).length +
-      ' | Recurso OGG=natal:sounds/christmas_classics.ogg' +
+      ' | Pacotes PLAY enviados=' + Object.keys(NATAL_MUSIC_RUNTIME.activePlayers).length +
+      ' | Aguardando primeiro movimento=' + Object.keys(NATAL_MUSIC_RUNTIME.movementBaseline).length +
       ' | Acoustic API=' + (NATAL_MUSIC_API_READY ? 'OK' : 'AUSENTE')
     );
     return;
@@ -408,7 +471,8 @@ ServerEvents.basicCommand('natalmusic', function (event) {
         natalMusicPlayerName(player) + ': dim=' + info.dimension +
         ', pos=' + info.x.toFixed(1) + ' ' + info.y.toFixed(1) + ' ' + info.z.toFixed(1) +
         ', dentro_da_praca=' + info.inside +
-        ', pedido_enviado=' + Boolean(NATAL_MUSIC_RUNTIME.activePlayers[id])
+        ', pacote_play_enviado=' + Boolean(NATAL_MUSIC_RUNTIME.activePlayers[id]) +
+        ', aguardando_primeiro_movimento=' + Boolean(NATAL_MUSIC_RUNTIME.movementBaseline[id])
       );
     });
     event.respond(reports.length ? 'NatalMusic DEBUG | ' + reports.join(' || ') : 'Nenhum jogador online. O relogio global continua avancando desde o boot.');
@@ -429,9 +493,20 @@ ServerEvents.basicCommand('natalmusic', function (event) {
   }
 
   if (action === 'restart') {
-    natalMusicStopAll(server, 0.75);
+    natalMusicStopAll(server, 0.0);
     NATAL_MUSIC_RUNTIME.serverStartGameTime = natalMusicWorldTime(server);
-    event.respond('Relogio global reiniciado do inicio. O audio sera sincronizado para os ouvintes dentro da praca.');
+    var restartedListeners = 0;
+    if (data.getBoolean('natal_music_enabled')) {
+      server.players.forEach(function (player) {
+        if (!natalMusicIsInsideZone(player)) return;
+        var started = natalMusicStartForPlayer(server, player, data.getInt('natal_music_volume'));
+        if (started) {
+          NATAL_MUSIC_RUNTIME.activePlayers[natalMusicPlayerId(player)] = started;
+          restartedListeners++;
+        }
+      });
+    }
+    event.respond('Relogio global reiniciado do inicio. Reproducao reenviada para ' + restartedListeners + ' ouvinte(s) dentro da praca.');
     return;
   }
 
