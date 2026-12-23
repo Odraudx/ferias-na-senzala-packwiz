@@ -24448,6 +24448,22 @@ file = "kubejs/assets/kubejs/textures/item/example_item.png"
 hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 
 [[files]]
+file = "kubejs/assets/natal/lang/en_us.json"
+hash = "d645af572bf80b1cf50a8cfbed762db701e90952c98cac645af2362bc0f56dd7"
+
+[[files]]
+file = "kubejs/assets/natal/lang/pt_br.json"
+hash = "ebf58e09d8ba7047875a73eacfd607d853ccb39bd443c8b34235087fad6d4346"
+
+[[files]]
+file = "kubejs/assets/natal/sounds.json"
+hash = "f903fe107cfb0956e3884fc8b24cd3530a8bb66a65e1060709f36f4a798a379d"
+
+[[files]]
+file = "kubejs/assets/natal/sounds/Musicas-natalinas-channels-changed.ogg"
+hash = "ee68d04412fef4a94cec7905735d68a707d715027090147129fea246d16eaad3"
+
+[[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
@@ -24462,6 +24478,22 @@ hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 [[files]]
 file = "kubejs/config/web_server.json"
 hash = "481eb8befe8b53fccf8622447d1d9c5be8c440ffb5b273025ff29e335cab6aba"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/function/load.json"
+hash = "3287468cd472c907160c6e965f8eadbfef28f71a217604b26d10bcfa863330e1"
+
+[[files]]
+file = "kubejs/data/natal/function/load.mcfunction"
+hash = "d88758812969739531e4f92089031d62f0dfb2f7ff35163f4dc0860e8dac4cdb"
+
+[[files]]
+file = "kubejs/data/natal/function/snow/tick.mcfunction"
+hash = "631495ef4e6937e75a506a77992ed020d31ef94d6643425aa50da7c321ddb983"
+
+[[files]]
+file = "kubejs/server_scripts/natal_music.js"
+hash = "d8b65ca15c7ccce34b6334a9d65182c36c138e0a34aa8e22582d8b44437e9dea"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
