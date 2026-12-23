@@ -19,7 +19,7 @@ try {
   Collections = Java.loadClass('java.util.Collections');
   SoundSource = Java.loadClass('net.minecraft.sounds.SoundSource');
   JavaLong = Java.loadClass('java.lang.Long');
-  NATAL_MUSIC_SOUND = ResourceLocation.fromNamespaceAndPath('natal', 'christmas_classics');
+  NATAL_MUSIC_SOUND = ResourceLocation.fromNamespaceAndPath('natal', 'sounds/christmas_classics.ogg');
   NATAL_MUSIC_API_READY = true;
   console.info('[NatalMusic] Acoustic Lib API carregada. Som natal: ' + NATAL_MUSIC_SOUND);
 } catch (error) {
@@ -393,6 +393,7 @@ ServerEvents.basicCommand('natalmusic', function (event) {
       ' | Fonte=' + NATAL_MUSIC_SOURCE.x + ' ' + NATAL_MUSIC_SOURCE.y + ' ' + NATAL_MUSIC_SOURCE.z +
       ' | Alcance acustico=' + NATAL_MUSIC_SOURCE.range + ' blocos' +
       ' | Ouvintes=' + Object.keys(NATAL_MUSIC_RUNTIME.activePlayers).length +
+      ' | Recurso OGG=natal:sounds/christmas_classics.ogg' +
       ' | Acoustic API=' + (NATAL_MUSIC_API_READY ? 'OK' : 'AUSENTE')
     );
     return;
@@ -407,7 +408,7 @@ ServerEvents.basicCommand('natalmusic', function (event) {
         natalMusicPlayerName(player) + ': dim=' + info.dimension +
         ', pos=' + info.x.toFixed(1) + ' ' + info.y.toFixed(1) + ' ' + info.z.toFixed(1) +
         ', dentro_da_praca=' + info.inside +
-        ', recebendo_audio=' + Boolean(NATAL_MUSIC_RUNTIME.activePlayers[id])
+        ', pedido_enviado=' + Boolean(NATAL_MUSIC_RUNTIME.activePlayers[id])
       );
     });
     event.respond(reports.length ? 'NatalMusic DEBUG | ' + reports.join(' || ') : 'Nenhum jogador online. O relogio global continua avancando desde o boot.');

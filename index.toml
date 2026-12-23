@@ -24501,7 +24501,7 @@ hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
 file = "kubejs/server_scripts/natal_music.js"
-hash = "a129360d5380a5cc78f2a3287b118140d0518407ef4e6d8e90277682cf9f79e0"
+hash = "73fe899b5951c9e85e85a74c80967efae6bc21352669a18997a8e90d3ba96eb3"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
