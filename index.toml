@@ -27248,6 +27248,22 @@ hash = "f60046584d023aaa0af0e8a1f3f021acb13121f2130f7c66b85e704da4d72643"
 metafile = true
 
 [[files]]
+file = "resourcepacks/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip"
+hash = "c433f3d831e86faa956836bf327ca00151bd813d1a8ab36aa064d518a58790f7"
+
+[[files]]
+file = "resourcepacks/FA-All_Extensions-v1.10.3.zip"
+hash = "4e55d91383dfefac6913496fb7cdb3a218b7f44b6ebe35266d422a4af2d5eadf"
+
+[[files]]
+file = "resourcepacks/FreshAnimations_v1.11.2_1.20.zip"
+hash = "3a36e09638aa72f3b6e36fcfbcb4f9a3ba31a03b09e777466034bf75827c157e"
+
+[[files]]
+file = "resourcepacks/LowOnFire 1.21.3.zip"
+hash = "55ab1c3595da0d8174efe28c2ef9a35e49997a371c67bb7664e841d26954dc15"
+
+[[files]]
 file = "resourcepacks/neo-vitae-bloodborn.pw.toml"
 hash = "9b948bc861e74cb6c0504f4a6aca85b93d5b70ff6cdbc3625c8ef93dc7bf517d"
 metafile = true
