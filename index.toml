@@ -24614,6 +24614,10 @@ hash = "0c31f109b6c4dca94a153fbdd827bbd5f96149fd5c7863ba0ba41fcab801afe0"
 metafile = true
 
 [[files]]
+file = "mods/acoustic-0.4.0.jar"
+hash = "be09e6030062d685f674bfcf2e9fce111e839fb833ded2de009fdb9f81b8bf1c"
+
+[[files]]
 file = "mods/actually-additions.pw.toml"
 hash = "7cd6286ad0975cce954e15e6611f4d592672db45fa52603161e8c3a9e338a4d8"
 metafile = true
