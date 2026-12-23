@@ -14,9 +14,10 @@ const NATAL_MUSIC_COMMAND_VOLUME = 6.0;
 const NATAL_TRACK_DURATION_SECONDS = 3600;
 const NATAL_TRACK_DURATION_TICKS = NATAL_TRACK_DURATION_SECONDS * 20;
 
-// Preserva o controle dos jogadores ativos durante /reload.
-if (!global.natalMusicActivePlayers) global.natalMusicActivePlayers = {};
-if (typeof global.natalMusicTickCounter !== 'number') global.natalMusicTickCounter = 0;
+// Estado temporario deste script. No KubeJS 1.21.1, 'global' e
+// somente leitura em server_scripts; por isso usamos um objeto local.
+// A musica ativa e reconstruida automaticamente para cada jogador.
+const NATAL_MUSIC_RUNTIME = { activePlayers: {}, tickCounter: 0 };
 
 function natalMusicEventId(volume) {
   const safeVolume = Math.max(1, Math.min(100, Math.round(volume)));
@@ -45,7 +46,7 @@ function natalMusicPlay(server, playerName, volume) {
 }
 
 function natalMusicRestartActive(server, oldVolume, newVolume) {
-  const active = global.natalMusicActivePlayers;
+  const active = NATAL_MUSIC_RUNTIME.activePlayers;
   Object.keys(active).forEach(id => {
     const state = active[id];
     natalMusicStop(server, state.name, oldVolume);
@@ -86,9 +87,9 @@ ServerEvents.basicCommand('natalmusic', event => {
   }
 
   if (action === 'stop') {
-    const active = global.natalMusicActivePlayers;
+    const active = NATAL_MUSIC_RUNTIME.activePlayers;
     Object.keys(active).forEach(id => natalMusicStop(server, active[id].name, active[id].volume || volume));
-    global.natalMusicActivePlayers = {};
+    NATAL_MUSIC_RUNTIME.activePlayers = {};
     data.putBoolean('natal_music_enabled', false);
     event.respond('Música natalina desativada para todos os jogadores.');
     return;
@@ -111,15 +112,15 @@ ServerEvents.basicCommand('natalmusic', event => {
 
 // Verifica a posição dos jogadores uma vez por segundo.
 ServerEvents.tick(event => {
-  global.natalMusicTickCounter++;
-  if (global.natalMusicTickCounter % 20 !== 0) return;
+  NATAL_MUSIC_RUNTIME.tickCounter++;
+  if (NATAL_MUSIC_RUNTIME.tickCounter % 20 !== 0) return;
 
   const server = event.server;
   natalMusicEnsureData(server);
   const data = server.persistentData;
   const enabled = data.getBoolean('natal_music_enabled');
   const volume = data.getInt('natal_music_volume');
-  const active = global.natalMusicActivePlayers;
+  const active = NATAL_MUSIC_RUNTIME.activePlayers;
   const online = {};
 
   server.players.forEach(player => {
