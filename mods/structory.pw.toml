@@ -1,13 +1,13 @@
 name = "Structory"
-filename = "Structory_26.2_v1.3.7.jar"
+filename = "Structory_26.1_v1.3.16.jar"
 side = "both"
 
 [download]
+url = "https://cdn.modrinth.com/data/aKCwCJlY/versions/Nvh2sSPX/Structory_26.1_v1.3.16.jar"
 hash-format = "sha1"
-hash = "8a9a1a1b3f74398310420b6fbe2c26ef142bed42"
-mode = "metadata:curseforge"
+hash = "ee48f145a3a09fdb3f492576cbc21ed26abc74bb"
 
 [update]
-[update.curseforge]
-file-id = 8396883
-project-id = 636540
+[update.modrinth]
+mod-id = "aKCwCJlY"
+version = "Nvh2sSPX"
