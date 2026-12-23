@@ -24545,6 +24545,10 @@ file = "mods/EasyEmeraldTools-NeoForge-1.21.1-1.6.33.jar"
 hash = "a1e399c8e2fb6a4300cca74c1179afd56ba8cad5654e030846042bbd431f1e9d"
 
 [[files]]
+file = "mods/EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar"
+hash = "5edf83eba1c33ce1615e926e57c0b989b75e559b1298f7a4a9b790c80f2f653f"
+
+[[files]]
 file = "mods/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar"
 hash = "ded9ea8677f407cbf280b0ee33866ae70859a7c476ef0f60fd35a9be2ee9b91a"
 
