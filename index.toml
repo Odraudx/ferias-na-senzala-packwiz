@@ -24457,11 +24457,15 @@ hash = "ebf58e09d8ba7047875a73eacfd607d853ccb39bd443c8b34235087fad6d4346"
 
 [[files]]
 file = "kubejs/assets/natal/sounds.json"
-hash = "f903fe107cfb0956e3884fc8b24cd3530a8bb66a65e1060709f36f4a798a379d"
+hash = "7c1b7b627c56b5863d504a51875ff8f1c0765f254c2148c5d528af515deef690"
 
 [[files]]
 file = "kubejs/assets/natal/sounds/christmas_classics.ogg"
 hash = "ee68d04412fef4a94cec7905735d68a707d715027090147129fea246d16eaad3"
+
+[[files]]
+file = "kubejs/assets/natal/sounds/coloque_aqui_o_arquivo_ogg.txt"
+hash = "158c06f7643b1667df28beec2d4054d5a4eaca9ecb4e413c6204ac69a522614a"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -24493,7 +24497,7 @@ hash = "631495ef4e6937e75a506a77992ed020d31ef94d6643425aa50da7c321ddb983"
 
 [[files]]
 file = "kubejs/server_scripts/natal_music.js"
-hash = "1540cde03c79dc4e63cd410a6a659130e2731c616ed45e60a33973ecc6154e15"
+hash = "e7241f910a52ea05e799cb6120b9a0aa1e3aff3447d80e26ce16155238175182"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"

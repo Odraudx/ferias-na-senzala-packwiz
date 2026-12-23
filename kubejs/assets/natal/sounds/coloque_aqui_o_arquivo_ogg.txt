@@ -1,0 +1,8 @@
+ARQUIVO DE AUDIO NECESSARIO
+
+Coloque nesta pasta o album autorizado com o nome exato:
+christmas_classics.ogg
+
+O arquivo deve conter a compilacao na ordem desejada, em OGG Vorbis MONO.
+A versao mono e necessaria para o Minecraft aplicar atenuacao espacial por distancia.
+Consulte LEIA-ME_PT-BR.txt na raiz do pacote.
