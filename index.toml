@@ -27247,3 +27247,7 @@ metafile = true
 file = "resourcepacks/neo-vitae-bloodborn.pw.toml"
 hash = "9b948bc861e74cb6c0504f4a6aca85b93d5b70ff6cdbc3625c8ef93dc7bf517d"
 metafile = true
+
+[[files]]
+file = "teste/Novo(a) Documento de Texto.txt"
+hash = "ed02457b5c41d964dbd2f2a609d63fe1bb7528dbe55e1abf5b52c249cd735797"
