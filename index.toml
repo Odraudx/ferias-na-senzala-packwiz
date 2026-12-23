@@ -27028,6 +27028,11 @@ hash = "b1908d3251d722ec5c18f2483b8c56743d7cae91f644caa6d82e1b3b5b64f604"
 metafile = true
 
 [[files]]
+file = "mods/travelers-titles-neoforge.pw.toml"
+hash = "2754ee25f4551304c77aeb45c7ab42947699ed09f44a9382611738cb96081209"
+metafile = true
+
+[[files]]
 file = "mods/treetap.pw.toml"
 hash = "6abadf314d58f219ec477a8cf99cfa8fe15a2ccf562a5f2253bb618a33cc7167"
 metafile = true
