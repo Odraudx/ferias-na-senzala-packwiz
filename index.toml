@@ -25002,6 +25002,10 @@ hash = "a471ec05d756850dfea0763087dbd1852727e0c00ab06dcd2a3ae8e38e76f8e0"
 metafile = true
 
 [[files]]
+file = "mods/chat_heads-0.15.7-neoforge-1.21.jar"
+hash = "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391"
+
+[[files]]
 file = "mods/chipped.pw.toml"
 hash = "3024466ae43de66612dc5ec4cfe5b3a273f71cee29fc6940308798a817d561b6"
 metafile = true
@@ -27252,8 +27256,40 @@ file = "resourcepacks/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip"
 hash = "c433f3d831e86faa956836bf327ca00151bd813d1a8ab36aa064d518a58790f7"
 
 [[files]]
+file = "resourcepacks/EnderEyes_26.3_v3.1.zip"
+hash = "6679cd913ccb4f5d78d56026366dcfb1ae829c74f498080aae471b73cd0e344a"
+
+[[files]]
+file = "resourcepacks/FA+Player-v1.1.zip"
+hash = "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33"
+
+[[files]]
 file = "resourcepacks/FA-All_Extensions-v1.10.3.zip"
 hash = "4e55d91383dfefac6913496fb7cdb3a218b7f44b6ebe35266d422a4af2d5eadf"
+
+[[files]]
+file = "resourcepacks/FA-Creepers-v2.2.zip"
+hash = "077f535185b2f5ad6f128fa6c7ab61e284f8d2b3ac3967e0040139d64c3b81ee"
+
+[[files]]
+file = "resourcepacks/FA-Details-v2.4.2.zip"
+hash = "c09a1338ea508dfc67724737c9edf7747ceeb2ff54789f5a3883cf5c411172e9"
+
+[[files]]
+file = "resourcepacks/FA-Emissive-v1.7.zip"
+hash = "fb1c800b4e2ca71906b5a61f16ef7cae4cb81298148c78a3a9195e992a8cb5dd"
+
+[[files]]
+file = "resourcepacks/FA-Objects-v2.1.3.zip"
+hash = "72ff5252658b6474e686ae979238705f8daea7ce103b98fdd2cc7a83d5cd587c"
+
+[[files]]
+file = "resourcepacks/FA-Quivers-v2.3.1.zip"
+hash = "004e3f1c93cda1320d6d4ed4f7e5389b4ecbf0e103665beaa1396cb9e67124ea"
+
+[[files]]
+file = "resourcepacks/FA-Spiders-v2.3.1.zip"
+hash = "995e1e2442b7449d8d6abf2a44da977cca6e13d03b89fd83a0e2482f7803fdc4"
 
 [[files]]
 file = "resourcepacks/FreshAnimations_v1.11.2_1.20.zip"
@@ -27264,9 +27300,16 @@ file = "resourcepacks/LowOnFire 1.21.3.zip"
 hash = "55ab1c3595da0d8174efe28c2ef9a35e49997a371c67bb7664e841d26954dc15"
 
 [[files]]
-file = "resourcepacks/neo-vitae-bloodborn.pw.toml"
-hash = "9b948bc861e74cb6c0504f4a6aca85b93d5b70ff6cdbc3625c8ef93dc7bf517d"
-metafile = true
+file = "resourcepacks/Neo Vitae - Bloodborn.zip"
+hash = "23ddbd60cfe2d1377dbe26583b32d57485d57af94adaf4b3410b08a9d39c383b"
+
+[[files]]
+file = "resourcepacks/Soft-Weather-1.0-Universal.zip"
+hash = "3f47ccac79c0c9ff2f723e4d8061f5881ca5323931be29f9009d42682cdcc1dd"
+
+[[files]]
+file = "resourcepacks/[Compressed] Alternative Rain Sounds 1.21-1.21.1.zip"
+hash = "368318cfe1152ca411f56d9595b35bd1a3dc9c2d52cca059103d4f688d2be218"
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.9.3.zip"
