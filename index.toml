@@ -24496,8 +24496,12 @@ file = "kubejs/data/natal/function/snow/tick.mcfunction"
 hash = "631495ef4e6937e75a506a77992ed020d31ef94d6643425aa50da7c321ddb983"
 
 [[files]]
+file = "kubejs/server_scripts/main.js"
+hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
+
+[[files]]
 file = "kubejs/server_scripts/natal_music.js"
-hash = "eb52049385dc8eb3c3f1d8e5ed67273a59f28e605d83aac10c0c66ea88be88b3"
+hash = "a129360d5380a5cc78f2a3287b118140d0518407ef4e6d8e90277682cf9f79e0"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"

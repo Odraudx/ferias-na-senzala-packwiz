@@ -1,67 +1,356 @@
-// Natal no Spawn - Minecraft Java 1.21.1 / NeoForge / KubeJS 2101.7.2
-// Comandos exclusivos para OP: /natalmusic volume <0-100>, status, start, stop, restart
-// A faixa e um som posicional mono, emitido de X=-264, Y=65, Z=776.
+// Natal Spawn - Minecraft 1.21.1 / NeoForge / KubeJS 2101.7.2
+// Rev. 8 - Acoustic Lib 0.4.0 | Fix: explicit Java overload selection
+// Global soundtrack clock begins on the first server tick, even with zero players.
+// Only players inside the Overworld plaza rectangle receive audio.
+// Source: -264, 65, 776 | Zone X [-275, -248], Z [756, 800].
+// Default volume: 2% (0.02). Leaving the zone fades out over 3.5 seconds.
 
-var NATAL_MUSIC_X = -264;
-var NATAL_MUSIC_Y = 65;
-var NATAL_MUSIC_Z = 776;
-var NATAL_MUSIC_RADIUS = 96;
-// /playsound volume 6 controla o alcance de transmissao: 16 * 6 = 96 blocos.
-// A intensidade real e controlada pelo campo "volume" de cada evento em sounds.json.
-var NATAL_MUSIC_COMMAND_VOLUME = 6.0;
-// Duracao de referencia do album: 51:23. Substitua pelo valor exato retornado por ffprobe
-// para o arquivo OGG que sera instalado. A verificacao do reinicio ocorre a cada 1 segundo.
-var NATAL_TRACK_DURATION_SECONDS = 3107;
-var NATAL_TRACK_DURATION_TICKS = Math.ceil(NATAL_TRACK_DURATION_SECONDS * 20);
+var NATAL_MUSIC_API_READY = false;
+var AcousticApi = null;
+var ResourceLocation = null;
+var Collections = null;
+var SoundSource = null;
+var JavaLong = null;
+var NATAL_MUSIC_SOUND = null;
 
-// Estado temporario mantido enquanto o script estiver carregado.
-var NATAL_MUSIC_RUNTIME = { activePlayers: {}, tickCounter: 0 };
-
-function natalMusicEventId(volume) {
-  var safeVolume = Math.max(1, Math.min(100, Math.round(Number(volume) || 1)));
-  var suffix = safeVolume < 10 ? '00' + safeVolume : (safeVolume < 100 ? '0' + safeVolume : '' + safeVolume);
-  return 'natal:christmas_' + suffix;
+try {
+  AcousticApi = Java.loadClass('org.bmp.acoustic.AcousticApi');
+  ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation');
+  Collections = Java.loadClass('java.util.Collections');
+  SoundSource = Java.loadClass('net.minecraft.sounds.SoundSource');
+  JavaLong = Java.loadClass('java.lang.Long');
+  NATAL_MUSIC_SOUND = ResourceLocation.fromNamespaceAndPath('natal', 'christmas_classics');
+  NATAL_MUSIC_API_READY = true;
+  console.info('[NatalMusic] Acoustic Lib API carregada. Som natal: ' + NATAL_MUSIC_SOUND);
+} catch (error) {
+  console.error('[NatalMusic] Acoustic Lib 0.4.0 nao foi encontrada. Instale Acoustic Lib 0.4.0 e Kotlin for Forge 5.9+ no servidor e nos clientes. Erro: ' + error);
 }
+
+var NATAL_MUSIC_ZONE = {
+  minX: -275,
+  maxX: -248,
+  minZ: 756,
+  maxZ: 800
+};
+
+var NATAL_MUSIC_SOURCE = {
+  x: -264.0,
+  y: 65.0,
+  z: 776.0,
+  // The rectangular listener gate below is the actual boundary.
+  // This range only controls attenuation inside that rectangle.
+  range: 48.0
+};
+
+var NATAL_MUSIC_TRACK_SECONDS = 3106.899592;
+var NATAL_MUSIC_TRACK_TICKS = 62138;
+var NATAL_MUSIC_DEFAULT_PERCENT = 2;
+var NATAL_MUSIC_CONFIG_VERSION = 3;
+var NATAL_MUSIC_CHECK_TICKS = 5;
+var NATAL_MUSIC_FADE_IN_SECONDS = 1.25;
+var NATAL_MUSIC_FADE_OUT_SECONDS = 3.5;
+var NATAL_MUSIC_VOLUME_TRANSITION_SECONDS = 0.8;
+
+var NATAL_MUSIC_RUNTIME = {
+  serverStartGameTime: null,
+  tickCounter: 0,
+  generation: 0,
+  activePlayers: {},
+  apiWarningPrinted: false,
+  clockErrorReported: false
+};
 
 function natalMusicEnsureData(server) {
   var data = server.persistentData;
+
   if (!data.getBoolean('natal_music_initialized')) {
-    data.putInt('natal_music_volume', 60);
+    data.putInt('natal_music_volume', NATAL_MUSIC_DEFAULT_PERCENT);
     data.putBoolean('natal_music_enabled', true);
     data.putBoolean('natal_music_initialized', true);
   }
+
+  // One-time migration: enforce the requested 2% default for existing installs.
+  // Later OP changes remain persistent across server restarts.
+  if (data.getInt('natal_music_config_version') < NATAL_MUSIC_CONFIG_VERSION) {
+    data.putInt('natal_music_volume', NATAL_MUSIC_DEFAULT_PERCENT);
+    data.putInt('natal_music_config_version', NATAL_MUSIC_CONFIG_VERSION);
+  }
 }
 
-function natalMusicStop(server, playerName, volume) {
-  var safeVolume = Math.round(Number(volume) || 0);
-  if (safeVolume <= 0) return;
-  server.runCommandSilent('stopsound ' + playerName + ' record ' + natalMusicEventId(safeVolume));
+function natalMusicPlayerId(player) {
+  return String(player.uuid);
 }
 
-function natalMusicPlay(server, playerName, volume) {
-  var safeVolume = Math.round(Number(volume) || 0);
-  if (safeVolume <= 0) return;
-  server.runCommandSilent(
-    'playsound ' + natalMusicEventId(safeVolume) + ' record ' + playerName + ' ' +
-    NATAL_MUSIC_X + ' ' + NATAL_MUSIC_Y + ' ' + NATAL_MUSIC_Z + ' ' +
-    NATAL_MUSIC_COMMAND_VOLUME + ' 1 0'
+function natalMusicPlayerName(player) {
+  return String(player.username);
+}
+
+function natalMusicPlayerCollection(player) {
+  return Collections.singletonList(player);
+}
+
+// Rhino cannot infer whether Collections.singletonList matches the Acoustic
+// ServerPlayer... overload or the Collection overload. Select the exact
+// Collection signatures explicitly, as supported by KubeJS Java interop.
+function natalMusicApiPlay(sound, player) {
+  return AcousticApi['play(net.minecraft.resources.ResourceLocation,java.util.Collection)'](
+    sound,
+    natalMusicPlayerCollection(player)
   );
 }
 
-function natalMusicRestartActive(server, newVolume) {
-  var active = NATAL_MUSIC_RUNTIME.activePlayers;
-  Object.keys(active).forEach(function (id) {
-    var state = active[id];
-    natalMusicStop(server, state.name, state.volume);
-    if (newVolume > 0) natalMusicPlay(server, state.name, newVolume);
-    state.elapsedTicks = 0;
-    state.volume = newVolume;
-  });
+function natalMusicApiStop(instanceId, player) {
+  return AcousticApi['stop(java.lang.String,java.util.Collection)'](
+    instanceId,
+    natalMusicPlayerCollection(player)
+  );
 }
+
+function natalMusicApiUpdate(instanceId, player) {
+  return AcousticApi['update(java.lang.String,java.util.Collection)'](
+    instanceId,
+    natalMusicPlayerCollection(player)
+  );
+}
+
+function natalMusicWorldTime(server) {
+  // ServerLevel itself does not expose getGameTime() to Rhino.
+  // KubeJS exposes Level#getLevelData() as `levelData`, and LevelData#getGameTime()
+  // as `gameTime` on that object (KubeJS 1.21.1 type reference).
+  var level = server.overworld();
+  var value = level.levelData.gameTime;
+  var numeric = Number(value);
+
+  if (value === null || value === undefined || !isFinite(numeric)) {
+    throw new Error('A propriedade ServerLevel.levelData.gameTime nao retornou um game time valido: ' + value);
+  }
+
+  return numeric;
+}
+
+// This clock is established by ServerEvents.tick, not by player login.
+// Server ticks continue while the dedicated server has zero online players.
+function natalMusicGetPhase(server) {
+  var now = natalMusicWorldTime(server);
+  if (NATAL_MUSIC_RUNTIME.serverStartGameTime === null) {
+    NATAL_MUSIC_RUNTIME.serverStartGameTime = now;
+    console.info('[NatalMusic] Relogio global da playlist iniciado no boot do servidor: gameTime=' + now);
+  }
+
+  var elapsedTicks = Math.max(0, now - NATAL_MUSIC_RUNTIME.serverStartGameTime);
+  var phaseTicks = elapsedTicks % NATAL_MUSIC_TRACK_TICKS;
+
+  return {
+    now: now,
+    elapsedTicks: elapsedTicks,
+    phaseTicks: phaseTicks,
+    offsetSeconds: phaseTicks / 20.0,
+    ticksToNextLoop: NATAL_MUSIC_TRACK_TICKS - phaseTicks
+  };
+}
+
+function natalMusicIsInsideZone(player) {
+  if (String(player.level.dimension) !== 'minecraft:overworld') return false;
+
+  var x = Number(player.x);
+  var z = Number(player.z);
+  return x >= NATAL_MUSIC_ZONE.minX && x <= NATAL_MUSIC_ZONE.maxX &&
+    z >= NATAL_MUSIC_ZONE.minZ && z <= NATAL_MUSIC_ZONE.maxZ;
+}
+
+function natalMusicMakeBuilder(player, instanceId, volumePercent) {
+  return natalMusicApiPlay(NATAL_MUSIC_SOUND, player)
+    .withId(instanceId)
+    .volume(Math.max(0, Math.min(100, Number(volumePercent))) / 100.0)
+    .category(SoundSource.RECORDS)
+    .at(NATAL_MUSIC_SOURCE.x, NATAL_MUSIC_SOURCE.y, NATAL_MUSIC_SOURCE.z)
+    .range(NATAL_MUSIC_SOURCE.range)
+    .exclusive(true);
+}
+
+function natalMusicStartForPlayer(server, player, volumePercent) {
+  if (!NATAL_MUSIC_API_READY) {
+    if (!NATAL_MUSIC_RUNTIME.apiWarningPrinted) {
+      console.error('[NatalMusic] Reproducao indisponivel: Acoustic Lib 0.4.0 nao esta carregada.');
+      NATAL_MUSIC_RUNTIME.apiWarningPrinted = true;
+    }
+    return null;
+  }
+
+  var phase = natalMusicGetPhase(server);
+  var playerPart = natalMusicPlayerId(player).replace(/-/g, '');
+  NATAL_MUSIC_RUNTIME.generation++;
+  var generation = String(NATAL_MUSIC_RUNTIME.generation);
+  var baseId = 'natal_plaza_' + playerPart + '_' + generation;
+  var tailId = baseId + '_tail';
+  var loopId = baseId + '_loop';
+  var ids = [];
+
+  try {
+    if (phase.phaseTicks === 0) {
+      // The global track is exactly at its beginning: start infinite playback now.
+      natalMusicMakeBuilder(player, loopId, volumePercent)
+        .start(0.0)
+        .loop()
+        .fadeIn(NATAL_MUSIC_FADE_IN_SECONDS, false)
+        .execute();
+      ids.push(loopId);
+    } else {
+      // Late listener: play the remaining tail of the current global cycle once.
+      natalMusicMakeBuilder(player, tailId, volumePercent)
+        .start(phase.offsetSeconds)
+        .end(NATAL_MUSIC_TRACK_SECONDS)
+        .once()
+        .fadeIn(NATAL_MUSIC_FADE_IN_SECONDS, false)
+        .execute();
+      ids.push(tailId);
+
+      // At the next global boundary, switch to the full track and loop it forever.
+      // Acoustic 0.4.0 schedules this against the client's synchronized level gameTime.
+      var nextLoopGameTime = phase.now + phase.ticksToNextLoop;
+      natalMusicMakeBuilder(player, loopId, volumePercent)
+        .start(0.0)
+        .startAt(JavaLong.valueOf(String(nextLoopGameTime)))
+        .loop()
+        .execute();
+      ids.push(loopId);
+    }
+
+    console.info('[NatalMusic] Ouvinte conectado a playlist global: ' + natalMusicPlayerName(player) +
+      ' | ganho=' + volumePercent + '%' +
+      ' | faixa=' + phase.offsetSeconds.toFixed(2) + 's' +
+      ' | proximo loop em=' + (phase.ticksToNextLoop / 20.0).toFixed(2) + 's' +
+      ' | retangulo X=' + NATAL_MUSIC_ZONE.minX + '..' + NATAL_MUSIC_ZONE.maxX +
+      ' Z=' + NATAL_MUSIC_ZONE.minZ + '..' + NATAL_MUSIC_ZONE.maxZ);
+
+    return {
+      name: natalMusicPlayerName(player),
+      ids: ids,
+      volume: Number(volumePercent)
+    };
+  } catch (error) {
+    console.error('[NatalMusic] Falha ao iniciar a faixa para ' + natalMusicPlayerName(player) + ': ' + error);
+    return null;
+  }
+}
+
+function natalMusicStopState(player, state, fadeSeconds) {
+  if (!NATAL_MUSIC_API_READY || !state || !state.ids) return;
+
+  try {
+    state.ids.forEach(function (instanceId) {
+      natalMusicApiStop(instanceId, player)
+        .fadeOut(fadeSeconds)
+        .execute();
+    });
+  } catch (error) {
+    console.error('[NatalMusic] Falha ao aplicar fade-out para ' + natalMusicPlayerName(player) + ': ' + error);
+  }
+}
+
+function natalMusicUpdateStateVolume(player, state, volumePercent) {
+  if (!NATAL_MUSIC_API_READY || !state || !state.ids) return;
+
+  try {
+    var nextGain = Math.max(0, Math.min(100, Number(volumePercent))) / 100.0;
+    state.ids.forEach(function (instanceId) {
+      natalMusicApiUpdate(instanceId, player)
+        .volume(nextGain, NATAL_MUSIC_VOLUME_TRANSITION_SECONDS)
+        .execute();
+    });
+    state.volume = Number(volumePercent);
+  } catch (error) {
+    console.error('[NatalMusic] Falha ao atualizar volume de ' + natalMusicPlayerName(player) + ': ' + error);
+  }
+}
+
+function natalMusicFindOnlinePlayer(server, expectedId) {
+  var found = null;
+  server.players.forEach(function (player) {
+    if (natalMusicPlayerId(player) === expectedId) found = player;
+  });
+  return found;
+}
+
+function natalMusicStopAll(server, fadeSeconds) {
+  Object.keys(NATAL_MUSIC_RUNTIME.activePlayers).forEach(function (id) {
+    var player = natalMusicFindOnlinePlayer(server, id);
+    if (player) {
+      natalMusicStopState(player, NATAL_MUSIC_RUNTIME.activePlayers[id], fadeSeconds);
+    }
+  });
+  NATAL_MUSIC_RUNTIME.activePlayers = {};
+}
+
+function natalMusicGetPositionInfo(player) {
+  return {
+    dimension: String(player.level.dimension),
+    x: Number(player.x),
+    y: Number(player.y),
+    z: Number(player.z),
+    inside: natalMusicIsInsideZone(player)
+  };
+}
+
+// The clock advances on every server tick, even if server.players is empty.
+// The rectangle decides only which online clients receive the ambient audio.
+ServerEvents.tick(function (event) {
+  var server = event.server;
+  natalMusicEnsureData(server);
+
+  // Keep the service alive even when nobody is online. If the world-time API
+  // ever fails, report once and skip this tick instead of spamming stack traces.
+  try {
+    natalMusicGetPhase(server);
+  } catch (clockError) {
+    if (!NATAL_MUSIC_RUNTIME.clockErrorReported) {
+      console.error('[NatalMusic] Nao foi possivel ler o relogio global do Overworld. Verifique ServerLevel.levelData.gameTime. Erro: ' + clockError);
+      NATAL_MUSIC_RUNTIME.clockErrorReported = true;
+    }
+    return;
+  }
+  NATAL_MUSIC_RUNTIME.clockErrorReported = false;
+
+  NATAL_MUSIC_RUNTIME.tickCounter++;
+  if (NATAL_MUSIC_RUNTIME.tickCounter % NATAL_MUSIC_CHECK_TICKS !== 0) return;
+
+  var data = server.persistentData;
+  var enabled = data.getBoolean('natal_music_enabled');
+  var volume = data.getInt('natal_music_volume');
+  var online = {};
+
+  server.players.forEach(function (player) {
+    var id = natalMusicPlayerId(player);
+    online[id] = true;
+
+    var inside = natalMusicIsInsideZone(player);
+    var state = NATAL_MUSIC_RUNTIME.activePlayers[id];
+
+    if (enabled && inside) {
+      if (!state) {
+        var started = natalMusicStartForPlayer(server, player, volume);
+        if (started) NATAL_MUSIC_RUNTIME.activePlayers[id] = started;
+      } else if (state.volume !== volume) {
+        // Change gain in-place. Never restart or seek the current song on volume changes.
+        natalMusicUpdateStateVolume(player, state, volume);
+      }
+    } else if (state) {
+      natalMusicStopState(player, state, NATAL_MUSIC_FADE_OUT_SECONDS);
+      delete NATAL_MUSIC_RUNTIME.activePlayers[id];
+      console.info('[NatalMusic] Ouvinte saiu da praca: ' + natalMusicPlayerName(player) +
+        ' | fade-out=' + NATAL_MUSIC_FADE_OUT_SECONDS + 's');
+    }
+  });
+
+  Object.keys(NATAL_MUSIC_RUNTIME.activePlayers).forEach(function (id) {
+    if (!online[id]) delete NATAL_MUSIC_RUNTIME.activePlayers[id];
+  });
+});
 
 ServerEvents.basicCommand('natalmusic', function (event) {
   var server = event.server;
   natalMusicEnsureData(server);
+
   var data = server.persistentData;
   var args = String(event.input || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
   var action = args[0] || 'status';
@@ -73,121 +362,77 @@ ServerEvents.basicCommand('natalmusic', function (event) {
       event.respond('Uso: /natalmusic volume <0-100>');
       return;
     }
-
     var requestedVolume = Number(args[1]);
     if (requestedVolume < 0 || requestedVolume > 100) {
       event.respond('O volume precisa estar entre 0 e 100.');
       return;
     }
 
-    if (requestedVolume === currentVolume) {
-      event.respond('O volume global ja esta em ' + requestedVolume + '%.');
-      return;
-    }
-
     data.putInt('natal_music_volume', requestedVolume);
-    if (enabled) {
-      natalMusicRestartActive(server, requestedVolume);
-      event.respond('Volume global alterado para ' + requestedVolume + '%. A faixa dos jogadores na area foi reiniciada para aplicar o novo volume.');
-    } else {
-      event.respond('Volume global salvo em ' + requestedVolume + '%. A musica esta desativada; o novo volume sera usado quando for ativada.');
-    }
+    var updated = 0;
+    Object.keys(NATAL_MUSIC_RUNTIME.activePlayers).forEach(function (id) {
+      var player = natalMusicFindOnlinePlayer(server, id);
+      if (player) {
+        natalMusicUpdateStateVolume(player, NATAL_MUSIC_RUNTIME.activePlayers[id], requestedVolume);
+        updated++;
+      }
+    });
+    event.respond('Volume global: ' + requestedVolume + '%. Alteracao suave aplicada sem reiniciar a faixa (' + updated + ' ouvinte(s)).');
     return;
   }
 
   if (action === 'status') {
+    var phase = natalMusicGetPhase(server);
     event.respond(
-      'Musica natalina: ' + (enabled ? 'ativada' : 'desativada') +
-      ' | Volume global: ' + currentVolume + '%' +
-      ' | Emissor: ' + NATAL_MUSIC_X + ' ' + NATAL_MUSIC_Y + ' ' + NATAL_MUSIC_Z +
-      ' | Alcance: ' + NATAL_MUSIC_RADIUS + ' blocos.'
+      'Musica da praca: ' + (enabled ? 'ativada' : 'desativada') +
+      ' | Volume: ' + currentVolume + '%' +
+      ' | Relogio global: ativo desde o boot' +
+      ' | Posicao: ' + phase.offsetSeconds.toFixed(1) + 's / ' + NATAL_MUSIC_TRACK_SECONDS + 's' +
+      ' | Zona X=' + NATAL_MUSIC_ZONE.minX + '..' + NATAL_MUSIC_ZONE.maxX +
+      ', Z=' + NATAL_MUSIC_ZONE.minZ + '..' + NATAL_MUSIC_ZONE.maxZ +
+      ' | Fonte=' + NATAL_MUSIC_SOURCE.x + ' ' + NATAL_MUSIC_SOURCE.y + ' ' + NATAL_MUSIC_SOURCE.z +
+      ' | Alcance acustico=' + NATAL_MUSIC_SOURCE.range + ' blocos' +
+      ' | Ouvintes=' + Object.keys(NATAL_MUSIC_RUNTIME.activePlayers).length +
+      ' | Acoustic API=' + (NATAL_MUSIC_API_READY ? 'OK' : 'AUSENTE')
     );
     return;
   }
 
-  if (action === 'stop') {
-    var playersToStop = NATAL_MUSIC_RUNTIME.activePlayers;
-    Object.keys(playersToStop).forEach(function (id) {
-      var state = playersToStop[id];
-      natalMusicStop(server, state.name, state.volume);
+  if (action === 'debug') {
+    var reports = [];
+    server.players.forEach(function (player) {
+      var info = natalMusicGetPositionInfo(player);
+      var id = natalMusicPlayerId(player);
+      reports.push(
+        natalMusicPlayerName(player) + ': dim=' + info.dimension +
+        ', pos=' + info.x.toFixed(1) + ' ' + info.y.toFixed(1) + ' ' + info.z.toFixed(1) +
+        ', dentro_da_praca=' + info.inside +
+        ', recebendo_audio=' + Boolean(NATAL_MUSIC_RUNTIME.activePlayers[id])
+      );
     });
-    NATAL_MUSIC_RUNTIME.activePlayers = {};
+    event.respond(reports.length ? 'NatalMusic DEBUG | ' + reports.join(' || ') : 'Nenhum jogador online. O relogio global continua avancando desde o boot.');
+    return;
+  }
+
+  if (action === 'stop') {
+    natalMusicStopAll(server, NATAL_MUSIC_FADE_OUT_SECONDS);
     data.putBoolean('natal_music_enabled', false);
-    event.respond('Musica natalina desativada para todos os jogadores.');
+    event.respond('Musica da praca desativada. O relogio global continua avancando.');
     return;
   }
 
   if (action === 'start') {
-    if (!enabled) {
-      NATAL_MUSIC_RUNTIME.activePlayers = {};
-      data.putBoolean('natal_music_enabled', true);
-      event.respond('Musica natalina ativada. Ela comecara para quem estiver dentro da area sonora.');
-    } else {
-      event.respond('A musica natalina ja esta ativada.');
-    }
+    data.putBoolean('natal_music_enabled', true);
+    event.respond('Musica da praca ativada. Jogadores dentro do retangulo receberao a posicao atual da playlist.');
     return;
   }
 
   if (action === 'restart') {
-    if (!enabled) {
-      event.respond('A musica esta desativada. Use /natalmusic start antes de reiniciar.');
-      return;
-    }
-    natalMusicRestartActive(server, currentVolume);
-    event.respond('Musica reiniciada para os jogadores atualmente dentro da area sonora.');
+    natalMusicStopAll(server, 0.75);
+    NATAL_MUSIC_RUNTIME.serverStartGameTime = natalMusicWorldTime(server);
+    event.respond('Relogio global reiniciado do inicio. O audio sera sincronizado para os ouvintes dentro da praca.');
     return;
   }
 
-  event.respond('Comandos: /natalmusic volume <0-100> | status | start | stop | restart');
-});
-
-// Verifica a posicao uma vez por segundo para evitar executar logica desnecessaria a cada tick.
-ServerEvents.tick(function (event) {
-  NATAL_MUSIC_RUNTIME.tickCounter++;
-  if (NATAL_MUSIC_RUNTIME.tickCounter % 20 !== 0) return;
-
-  var server = event.server;
-  natalMusicEnsureData(server);
-  var data = server.persistentData;
-  var enabled = data.getBoolean('natal_music_enabled');
-  var volume = data.getInt('natal_music_volume');
-  var active = NATAL_MUSIC_RUNTIME.activePlayers;
-  var online = {};
-
-  server.players.forEach(function (player) {
-    var id = String(player.uuid);
-    var name = String(player.username);
-    online[id] = true;
-
-    // LevelKJS expõe .overworld como booleano; evita comparar wrappers de dimensao.
-    var inOverworld = player.level.overworld === true;
-    var dx = player.x - NATAL_MUSIC_X;
-    var dz = player.z - NATAL_MUSIC_Z;
-    var inside = inOverworld && (dx * dx + dz * dz) <= (NATAL_MUSIC_RADIUS * NATAL_MUSIC_RADIUS);
-    var state = active[id];
-
-    if (enabled && inside) {
-      if (!state) {
-        active[id] = { name: name, elapsedTicks: 0, volume: volume };
-        natalMusicPlay(server, name, volume);
-      } else {
-        state.name = name;
-        state.elapsedTicks += 20;
-        if (state.elapsedTicks >= NATAL_TRACK_DURATION_TICKS) {
-          natalMusicStop(server, name, state.volume);
-          natalMusicPlay(server, name, volume);
-          state.elapsedTicks = 0;
-          state.volume = volume;
-        }
-      }
-    } else if (state) {
-      natalMusicStop(server, name, state.volume);
-      delete active[id];
-    }
-  });
-
-  // Remove estados de jogadores que desconectaram.
-  Object.keys(active).forEach(function (id) {
-    if (!online[id]) delete active[id];
-  });
+  event.respond('Comandos: /natalmusic volume <0-100> | status | start | stop | restart | debug');
 });
