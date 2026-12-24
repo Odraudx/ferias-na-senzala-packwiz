@@ -27100,6 +27100,10 @@ hash = "303998a30a67a3c2ccbe9e9bf552a84f282d772de71f53a00da516273dc69599"
 metafile = true
 
 [[files]]
+file = "mods/unrestrictedtreegrowth-1.0.1-adaptive-1.21.1.jar"
+hash = "3a3f84ff4a4200b932459c3a0db2cbad51369b3a21d62f6f7da19dcb3b154af4"
+
+[[files]]
 file = "mods/uranus.pw.toml"
 hash = "9dc074ad00875a9764529cd51063ecf1f22fd4f049ecb3a5466719f0c26e944a"
 metafile = true
