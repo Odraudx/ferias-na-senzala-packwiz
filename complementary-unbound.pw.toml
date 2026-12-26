@@ -5,7 +5,7 @@ side = "client"
 [download]
 hash-format = "sha1"
 hash = "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5"
-mode = "metadata:curseforge"
+url = "https://raw.githubusercontent.com/Odraudx/ferias-na-senzala-packwiz/main/shaderpacks/ComplementaryUnbound_r5.10.1.zip"
 
 [update]
 [update.curseforge]

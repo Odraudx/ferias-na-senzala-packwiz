@@ -91,9 +91,9 @@ for entry in index["files"]:
                 cf = meta.get("update", {}).get("curseforge", {})
                 if not cf.get("project-id") or not cf.get("file-id"):
                     fail(f"Incomplete CurseForge reference: {rel}")
-            prefix = "https://raw.githubusercontent.com/Odraudx/ferias-na-senzala-packwiz/main/client-only-source/"
+            prefix = "https://raw.githubusercontent.com/Odraudx/ferias-na-senzala-packwiz/main/"
             if url.startswith(prefix):
-                source = safe_path("client-only-source/" + unquote(url[len(prefix):]))
+                source = safe_path(unquote(url[len(prefix):]))
                 if side != "client":
                     fail(f"Client source has wrong side: {rel}")
                 verify(source, alg, expected)
