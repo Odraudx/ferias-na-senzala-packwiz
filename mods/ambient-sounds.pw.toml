@@ -1,0 +1,8 @@
+name = "AmbientSounds"
+filename = "AmbientSounds_NEOFORGE_v6.3.4_mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Odraudx/ferias-na-senzala-packwiz/main/client-only-source/AmbientSounds_NEOFORGE_v6.3.4_mc1.21.1.jar"
+hash-format = "sha1"
+hash = "26fefc1e78af65380572e42f603c5f26783f88e9"

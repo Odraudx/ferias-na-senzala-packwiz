@@ -1,0 +1,8 @@
+name = "Entity Sound Features"
+filename = "entity_sound_features-0.8.2-1.21-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Odraudx/ferias-na-senzala-packwiz/main/client-only-source/entity_sound_features-0.8.2-1.21-neoforge.jar"
+hash-format = "sha1"
+hash = "74932e01844b2524d5d7ad958d4bc638ac5743c1"

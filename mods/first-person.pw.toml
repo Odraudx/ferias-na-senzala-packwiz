@@ -1,0 +1,8 @@
+name = "FirstPerson"
+filename = "firstperson-neoforge-2.7.1-mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Odraudx/ferias-na-senzala-packwiz/main/client-only-source/firstperson-neoforge-2.7.1-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "5c0ceb4b32b6f2db82d05cb4841603854ed1490b"

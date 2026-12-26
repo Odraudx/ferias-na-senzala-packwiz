@@ -1,0 +1,8 @@
+name = "3D Skin Layers"
+filename = "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Odraudx/ferias-na-senzala-packwiz/main/client-only-source/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "d4864fac231ff3d360e08a82f06553c3f76de8a6"

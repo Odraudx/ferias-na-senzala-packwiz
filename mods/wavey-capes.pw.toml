@@ -1,0 +1,8 @@
+name = "WaveyCapes"
+filename = "waveycapes-neoforge-1.9.2-mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Odraudx/ferias-na-senzala-packwiz/main/client-only-source/waveycapes-neoforge-1.9.2-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "c765d2fb6049ba4cc6568501469b78072482ca7c"

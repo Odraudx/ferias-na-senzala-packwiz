@@ -24565,12 +24565,9 @@ hash = "cce5a3243db433534b1f7c65d1087e03ab2f73c9bf8ebd75603878732f038531"
 metafile = true
 
 [[files]]
-file = "mods/AmbientSounds_NEOFORGE_v6.3.4_mc1.21.1.jar"
-hash = "d8e264af9bd7e3118f6613cebb94b4f0a21c7a7ba4ccedb5225e7fe973894b15"
-
-[[files]]
-file = "mods/BetterF3-11.0.3-NeoForge-1.21.1.jar"
-hash = "1a97b6ca5c81b3b18d653f403929908e3b48bb1bdb6e8bd8559f89cf0294dc26"
+file = "mods/3d-skin-layers.pw.toml"
+hash = "7295d2588c46d953f3717bb1aa25493441a4709c7bb8978c6aef31de87932953"
+metafile = true
 
 [[files]]
 file = "mods/CreativeCore_NEOFORGE_v2.13.36_mc1.21.1.jar"
@@ -24581,20 +24578,8 @@ file = "mods/EasyEmeraldTools-NeoForge-1.21.1-1.6.33.jar"
 hash = "a1e399c8e2fb6a4300cca74c1179afd56ba8cad5654e030846042bbd431f1e9d"
 
 [[files]]
-file = "mods/EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar"
-hash = "5edf83eba1c33ce1615e926e57c0b989b75e559b1298f7a4a9b790c80f2f653f"
-
-[[files]]
-file = "mods/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar"
-hash = "ded9ea8677f407cbf280b0ee33866ae70859a7c476ef0f60fd35a9be2ee9b91a"
-
-[[files]]
 file = "mods/Quark-4.1-488.jar"
 hash = "f693092c4bc54e8ef427ff98f93926fd85875e45d2697b9db7c45f551ae24feb"
-
-[[files]]
-file = "mods/ShoulderSurfing-NeoForge-1.21.1-4.22.6.jar"
-hash = "91daa597b802536b3271200bb7408b7c037f668f34190c2a105f8e727935cc14"
 
 [[files]]
 file = "mods/Vampirism-1.21-1.10.13.jar"
@@ -24725,6 +24710,11 @@ metafile = true
 [[files]]
 file = "mods/almostunified.pw.toml"
 hash = "3e902846339c2bb422d614993ba499fef007f185c9c29cb55804e3270ebb5ef7"
+metafile = true
+
+[[files]]
+file = "mods/ambient-sounds.pw.toml"
+hash = "49e243d5df76bf95926fe949d9e15ff44b98d535b8fe019fb8104eb95566ceb6"
 metafile = true
 
 [[files]]
@@ -24929,12 +24919,17 @@ metafile = true
 
 [[files]]
 file = "mods/better-advancements.pw.toml"
-hash = "bb2700ce31fc7cd121ecf07f106302303ee366b7573b77bbdd97eee955233cda"
+hash = "5f30c1c0363dd44c10db196a8d8a7f164ff06e06b0b80234a519d9e49b2a7f84"
 metafile = true
 
 [[files]]
 file = "mods/better-compatibility-checker.pw.toml"
 hash = "55fe1f1a0b72abf4b697b3e0d8f5449e590bb519d26a29e6eeac049161003a34"
+metafile = true
+
+[[files]]
+file = "mods/betterf3.pw.toml"
+hash = "25bc3200a895c9bbb0360198f1c316a9db9f1b5fd491d781071edf788a3084c9"
 metafile = true
 
 [[files]]
@@ -24969,7 +24964,7 @@ metafile = true
 
 [[files]]
 file = "mods/borderless.pw.toml"
-hash = "513ba49ef3319ad94cc1e10af4314c774aaccf6b485beaecf79ecd2b3227d0a4"
+hash = "e30d4fa1f4f60479ee63f2d85947bb12b6bfe888124d79ee0f16390ec1710ab8"
 metafile = true
 
 [[files]]
@@ -24994,7 +24989,7 @@ metafile = true
 
 [[files]]
 file = "mods/bridging-mod.pw.toml"
-hash = "e5c9649e2e622248382ac05979512e14e652b32fe31e592db3b4aef9fc2a9488"
+hash = "9ea9a3018efe43ae83284cb05614459dc5eb69ef4816228ba79766551fcddad2"
 metafile = true
 
 [[files]]
@@ -25042,8 +25037,9 @@ hash = "a471ec05d756850dfea0763087dbd1852727e0c00ab06dcd2a3ae8e38e76f8e0"
 metafile = true
 
 [[files]]
-file = "mods/chat_heads-0.15.7-neoforge-1.21.jar"
-hash = "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391"
+file = "mods/chat-heads.pw.toml"
+hash = "b63acbbb9e4889a354c9db2836581699ff841a925318f31af8713f4299349c73"
+metafile = true
 
 [[files]]
 file = "mods/chipped.pw.toml"
@@ -25106,17 +25102,17 @@ hash = "81503885e59ea463e858271e3d224505519bff475d59a43e73964d645c0577fc"
 
 [[files]]
 file = "mods/colorful-hearts.pw.toml"
-hash = "57f8e906e0ec4815d1aceb9df17ccb026d74337aa6964737c0757eaf8ad86364"
+hash = "acf12138141565b8340ff5f44307809459d57768e696068505360736563b2376"
 metafile = true
 
 [[files]]
 file = "mods/colorwheel-patcher.pw.toml"
-hash = "a1d1bb2f867ad26d0b1aaa89cc13b21274d2dd672586863885f526c9c194c68c"
+hash = "8af0feaaeea69a4d7d93cef40af7dbfd6d0ee3c30f1ff00cffdefb7a222cafc9"
 metafile = true
 
 [[files]]
 file = "mods/colorwheel.pw.toml"
-hash = "95aeabd9d27458caa5cc8e9713ef175d73bf363f3a906e16d61536b8fd3d53dc"
+hash = "eb7e71de54acb05420aa24ce7badf2aa340f9f1c8a5461220f22ff0100a0d991"
 metafile = true
 
 [[files]]
@@ -25156,7 +25152,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "42ffb6f5835250003da6ca3667ff751709ea295faee43b49c365b0f6c1e8f4d8"
+hash = "616036c38fafbcaf00c0720d947ec39f571d885a014f0c81b5eeeb4193784e0e"
 metafile = true
 
 [[files]]
@@ -25329,7 +25325,7 @@ metafile = true
 
 [[files]]
 file = "mods/drippy-loading-screen.pw.toml"
-hash = "9d0682ec9191f72e81a4b84ffdc75a4d219e17a8a3d0151e0cf6633e34c786fd"
+hash = "a0a08557c2985af8f6c92adef8b654c8f8b239277c4bb8eb94810b22109cc351"
 metafile = true
 
 [[files]]
@@ -25398,16 +25394,19 @@ hash = "019d7c110e2fcf7c908d4f58c7abd29ac2adbd20631fa63d77cb35d8dd6c2a45"
 metafile = true
 
 [[files]]
-file = "mods/entity_model_features-3.3.12-1.21-neoforge.jar"
-hash = "3ba0bf7b487660920d12cc0ff6cb5de1763f024a080fe0cd7d64e1c8e0f7f190"
+file = "mods/entity-model-features.pw.toml"
+hash = "2daafcd08400fd1f31f6896e16a4308f24901108233503ede4bd8802ee9e24fa"
+metafile = true
 
 [[files]]
-file = "mods/entity_sound_features-0.8.2-1.21-neoforge.jar"
-hash = "d139dc128d1aa0c234b6b19b26e9f04f7545af5d6b41e4faaac00d806ebab8cf"
+file = "mods/entity-sound-features.pw.toml"
+hash = "617cd88e434a6fa0478c6630ec794bf45baf3fb32a1ef84050284b859178fac5"
+metafile = true
 
 [[files]]
-file = "mods/entity_texture_features-7.2.7-1.21-neoforge.jar"
-hash = "6e4b1870d59ef6e337961c12a93760b05900e1e51c97def7953a4c5a551153ee"
+file = "mods/entity-texture-features.pw.toml"
+hash = "504df89fafb66d30b00fd142379675f012b7adc7f6d5c2361f541daf2025ff4f"
+metafile = true
 
 [[files]]
 file = "mods/eternal-starlight.pw.toml"
@@ -25476,7 +25475,7 @@ metafile = true
 
 [[files]]
 file = "mods/extreme-sound-muffler.pw.toml"
-hash = "c8dc552aab96bc9ab2fcaa0ae5a240f47ae828c934f8eeb5269cfe642ff8ceb5"
+hash = "d106889bc360ce61c2c3242624d33b38891a782d5430fd2247aa0e2e5457487f"
 metafile = true
 
 [[files]]
@@ -25485,8 +25484,9 @@ hash = "f8890e55be67dddba9789c5913e934ae06c2f0c3af83c231916c0ef305a16ff5"
 metafile = true
 
 [[files]]
-file = "mods/fallingleaves-1.21.1-2.6.0.jar"
-hash = "bd61dea7abfbe756c9dab53ec8bcd236e3f5df2767aeaa57653e4b8e48fa8ce4"
+file = "mods/falling-leaves.pw.toml"
+hash = "24c9a5abcac13a05d31c04d52186433f895a48d06976af0450714bb234853cd7"
+metafile = true
 
 [[files]]
 file = "mods/fancymenu.pw.toml"
@@ -25529,8 +25529,9 @@ hash = "4fd9a5e23d8c34d8327d4a035dc793a3522a77508a6af28e5e8793d86a14fb64"
 metafile = true
 
 [[files]]
-file = "mods/firstperson-neoforge-2.7.1-mc1.21.1.jar"
-hash = "174f26cdc4ec39aa1327e230084637120750f3b96ecab3fa8a1ffeb4e9b80ac9"
+file = "mods/first-person.pw.toml"
+hash = "7c0150c27463dcc0fb05d4f7ccbad9f855699ae01255a62db309341ecaecc1f7"
+metafile = true
 
 [[files]]
 file = "mods/flickerfix.pw.toml"
@@ -25755,7 +25756,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "b308dfacb39de2e41e90ea4e5489d0075b60ed0e3f2a7d4e5d57ea8343db9a57"
+hash = "87d5822fd5757378e66eb480206d9a5b20d6b26be6700afa8c2b08c5898ab80b"
 metafile = true
 
 [[files]]
@@ -25830,7 +25831,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris-search.pw.toml"
-hash = "c5164ab8d2aa479167144bede2b39e05aab5bd410a30aaa66d7ffc7df024872f"
+hash = "6089701c53e93a2d9080c77e8fa970c5e1b52425955644423a110e018bd1c619"
 metafile = true
 
 [[files]]
@@ -25937,7 +25938,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-zoom.pw.toml"
-hash = "c410f9944521f0ce90341eaa958c00ee6d396d68729b91248f6cf39d868eedfe"
+hash = "3c156bdc1580e70fc9d45865ea6dbf8df613d7860edd3bcefea22041a842bbd1"
 metafile = true
 
 [[files]]
@@ -26211,7 +26212,7 @@ metafile = true
 
 [[files]]
 file = "mods/model-gap-fix.pw.toml"
-hash = "0f697b680492ec68f4db792705f84f27fa54afacba3c92a578e2c1b821bc894f"
+hash = "de97e04da7383f948463a2c2dd73884a474a9b20a64591061dd27cd0bc8988c2"
 metafile = true
 
 [[files]]
@@ -26271,7 +26272,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-overlays-updated.pw.toml"
-hash = "6600dee874877061c0da19b4ebf8579cf6f8239b718f29fc672fce057c896aa7"
+hash = "78baec05267991521c1a1da5b749e856f41050ef463da29ada55669fb64bc96b"
 metafile = true
 
 [[files]]
@@ -26286,7 +26287,7 @@ metafile = true
 
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
-hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
+hash = "057044d2179d9e10b616ef8fa4cc870ad350842fc5c325ce0b3766160852cd13"
 metafile = true
 
 [[files]]
@@ -26355,7 +26356,7 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "2d30df1576f88fbd1e5d6bb326652e5bf6f8badf0cd99bde801f86f613861567"
+hash = "04e732c73aee36463f4d136e9f2598ab10ce82ba85b97821f0d665370f6d9279"
 metafile = true
 
 [[files]]
@@ -26521,6 +26522,11 @@ hash = "a6f8726db6be3d6efc3a3561166db9d30d48dc2feef5e5d7e0ecbff86b3a2f82"
 metafile = true
 
 [[files]]
+file = "mods/presence-footsteps.pw.toml"
+hash = "85646fd5d65e49ccd0bbbacbac2e0350f0153fd29e43075db514e509804930a5"
+metafile = true
+
+[[files]]
 file = "mods/prickle.pw.toml"
 hash = "eab2f56ff9135b3b7253ea5a73deae2f887e2876f5f0432936044a6e926937b4"
 metafile = true
@@ -26570,7 +26576,7 @@ hash = "3011f512bdcc231778a225941187a70e4282b0b526d7d93f2b0896cde9b796c5"
 
 [[files]]
 file = "mods/rebind-narrator.pw.toml"
-hash = "677aef260db791759c11414987cb26c1a6a803b6419baf9fced02a013a722ec0"
+hash = "94bdde5376e39fce39091fd200315803e53b4b66ee9ab58f1fd08ef960a4e650"
 metafile = true
 
 [[files]]
@@ -26774,6 +26780,11 @@ hash = "9478f11cf76a0b80402d0ca90dcf275320e5ec91a87382c8f03ce6fc7de18dc6"
 metafile = true
 
 [[files]]
+file = "mods/shoulder-surfing.pw.toml"
+hash = "5a732e8c2c506e52263894f349c429abc8fba943ad758bdd014b6042ebdbd81f"
+metafile = true
+
+[[files]]
 file = "mods/shrink_.pw.toml"
 hash = "f8cff4c66e5e30ef5001f0f56ff1c0511d96c2be42f79cbd68bda7c20874f93d"
 metafile = true
@@ -26825,10 +26836,6 @@ hash = "1990a71ba2d393a1d113e196bd4e1d7c0d0beaa4b258d2a5acd260c13e534ea3"
 [[files]]
 file = "mods/skill_tree-neoforge-1.6.1+1.21.1.jar"
 hash = "059150f9dfd3b97ddbf00eab2774abb260c5276e4932d4fb61be2dc77baa6cae"
-
-[[files]]
-file = "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
-hash = "0b6594418245efbe4ae2cf7fde133878d56a4c41eff06e231ba7e1a233e0b615"
 
 [[files]]
 file = "mods/smartbrainlib.pw.toml"
@@ -27037,7 +27044,7 @@ metafile = true
 
 [[files]]
 file = "mods/toast-control.pw.toml"
-hash = "29d1e04030fcbdad4ee91eb9bc0b0d6b8907ffe967c9bd0543e8bb7e3dab5282"
+hash = "59dba91bb98d9ec0b16dfd33cb975635a5b33a3c816b6c6a8f56d0416396b5e1"
 metafile = true
 
 [[files]]
@@ -27146,8 +27153,9 @@ file = "mods/voicechat-neoforge-1.21.1-2.6.16.jar"
 hash = "1d3cc0668f3aaad383e2f0940c14c8c7d278ff6f71332afbac6d368a2438bedc"
 
 [[files]]
-file = "mods/waveycapes-neoforge-1.9.2-mc1.21.1.jar"
-hash = "9dfd72fbbeaefeb61d3a8352233bdfb564453d029139c436f5f82095e7409649"
+file = "mods/wavey-capes.pw.toml"
+hash = "66fba97f4e9c520bb746da74e1ec6ba19ee2f33e49bd6c779d0d345e2f7e995e"
+metafile = true
 
 [[files]]
 file = "mods/waystones.pw.toml"

@@ -1,0 +1,8 @@
+name = "Entity Model Features"
+filename = "entity_model_features-3.3.12-1.21-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Odraudx/ferias-na-senzala-packwiz/main/client-only-source/entity_model_features-3.3.12-1.21-neoforge.jar"
+hash-format = "sha1"
+hash = "e9a163b77243cdfcb0ad3d698dc48a60cb8710e9"

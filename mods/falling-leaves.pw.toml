@@ -1,0 +1,8 @@
+name = "Falling Leaves"
+filename = "fallingleaves-1.21.1-2.6.0.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Odraudx/ferias-na-senzala-packwiz/main/client-only-source/fallingleaves-1.21.1-2.6.0.jar"
+hash-format = "sha1"
+hash = "c1ae4a2ca27be388d4c2fc75eff208059eaf4cc9"

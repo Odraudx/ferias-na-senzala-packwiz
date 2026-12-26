@@ -1,0 +1,8 @@
+name = "Shoulder Surfing Reloaded"
+filename = "ShoulderSurfing-NeoForge-1.21.1-4.22.6.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Odraudx/ferias-na-senzala-packwiz/main/client-only-source/ShoulderSurfing-NeoForge-1.21.1-4.22.6.jar"
+hash-format = "sha1"
+hash = "53cdd4c6abcb2acb8c0d3ba832131aafad8124e4"
