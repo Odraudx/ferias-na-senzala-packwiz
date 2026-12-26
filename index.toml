@@ -16,7 +16,7 @@ metafile = true
 
 [[files]]
 file = "complementary-unbound.pw.toml"
-hash = "9b5030e3548606b04bf177444b910081c30643da92235a0d628f91372c2a7ae0"
+hash = "003fcba0179531644b3d4d209200ac77db3739e8ffb37f73b14d10368f962509"
 metafile = true
 
 [[files]]
@@ -27355,6 +27355,3 @@ hash = "3f47ccac79c0c9ff2f723e4d8061f5881ca5323931be29f9009d42682cdcc1dd"
 file = "resourcepacks/[Compressed] Alternative Rain Sounds 1.21-1.21.1.zip"
 hash = "368318cfe1152ca411f56d9595b35bd1a3dc9c2d52cca059103d4f688d2be218"
 
-[[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip"
-hash = "1e0f191d15966f70f5369217a61230b2d6b13975921503ff6dd1cd9f7d2759c4"
