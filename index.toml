@@ -24566,7 +24566,7 @@ metafile = true
 
 [[files]]
 file = "mods/3d-skin-layers.pw.toml"
-hash = "7295d2588c46d953f3717bb1aa25493441a4709c7bb8978c6aef31de87932953"
+hash = "cc84049d9a21ba021467f484c79a7177b302ce1b77d85f7e49803535819c1c07"
 metafile = true
 
 [[files]]
@@ -24714,7 +24714,7 @@ metafile = true
 
 [[files]]
 file = "mods/ambient-sounds.pw.toml"
-hash = "49e243d5df76bf95926fe949d9e15ff44b98d535b8fe019fb8104eb95566ceb6"
+hash = "eb80f2fa3d82e77d9d6ed6c1678276ed37027cb3ca396ebb33a223ada7f34cf6"
 metafile = true
 
 [[files]]
@@ -24929,7 +24929,7 @@ metafile = true
 
 [[files]]
 file = "mods/betterf3.pw.toml"
-hash = "25bc3200a895c9bbb0360198f1c316a9db9f1b5fd491d781071edf788a3084c9"
+hash = "0eeaefdfb2f13445f9f6f3622d0074fe61818abb65e88e855bb7958f5705a88c"
 metafile = true
 
 [[files]]
@@ -25038,7 +25038,7 @@ metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "b63acbbb9e4889a354c9db2836581699ff841a925318f31af8713f4299349c73"
+hash = "173c44dac3fcb9b760ac4b2fe1c4195190d12ead85d7679e5c562e7125ee6cae"
 metafile = true
 
 [[files]]
@@ -25395,17 +25395,17 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "2daafcd08400fd1f31f6896e16a4308f24901108233503ede4bd8802ee9e24fa"
+hash = "8bb290ac84334beeff7239e770cbb0dfda2940d10a983e50f27cac4330950b26"
 metafile = true
 
 [[files]]
 file = "mods/entity-sound-features.pw.toml"
-hash = "617cd88e434a6fa0478c6630ec794bf45baf3fb32a1ef84050284b859178fac5"
+hash = "a120131d3d55bf3982c1d25b8f341338d6875b9a7285893e34afa79be0c2ed01"
 metafile = true
 
 [[files]]
 file = "mods/entity-texture-features.pw.toml"
-hash = "504df89fafb66d30b00fd142379675f012b7adc7f6d5c2361f541daf2025ff4f"
+hash = "2ce71b0b29e4ef8d192371821b0897263a850d60a3666e3382936a6e26f05586"
 metafile = true
 
 [[files]]
@@ -25485,7 +25485,7 @@ metafile = true
 
 [[files]]
 file = "mods/falling-leaves.pw.toml"
-hash = "24c9a5abcac13a05d31c04d52186433f895a48d06976af0450714bb234853cd7"
+hash = "3d5a388ddd06eda14fbbbfb190c9cf49d899cab1d31609548df0d72f262f9f0f"
 metafile = true
 
 [[files]]
@@ -25530,7 +25530,7 @@ metafile = true
 
 [[files]]
 file = "mods/first-person.pw.toml"
-hash = "7c0150c27463dcc0fb05d4f7ccbad9f855699ae01255a62db309341ecaecc1f7"
+hash = "12637e1389e260920fa55f09e2474cd040106a8f16b97039337eb3c8d34e0c53"
 metafile = true
 
 [[files]]
@@ -26523,7 +26523,7 @@ metafile = true
 
 [[files]]
 file = "mods/presence-footsteps.pw.toml"
-hash = "85646fd5d65e49ccd0bbbacbac2e0350f0153fd29e43075db514e509804930a5"
+hash = "269a7747c83b8edf122435e31bd359ecb39e9728faff0ea1b7a1e7045c3506ed"
 metafile = true
 
 [[files]]
@@ -26781,7 +26781,7 @@ metafile = true
 
 [[files]]
 file = "mods/shoulder-surfing.pw.toml"
-hash = "5a732e8c2c506e52263894f349c429abc8fba943ad758bdd014b6042ebdbd81f"
+hash = "0c952ca5b9ba1fb370d523982493ed6ea55cd92b826cba14cb91bf6086f86d9b"
 metafile = true
 
 [[files]]
@@ -27154,7 +27154,7 @@ hash = "1d3cc0668f3aaad383e2f0940c14c8c7d278ff6f71332afbac6d368a2438bedc"
 
 [[files]]
 file = "mods/wavey-capes.pw.toml"
-hash = "66fba97f4e9c520bb746da74e1ec6ba19ee2f33e49bd6c779d0d345e2f7e995e"
+hash = "b8e14ccf1d394ba0c70464cd6d14864cda17a8cbc13dffb0b7c8c00d343bea1a"
 metafile = true
 
 [[files]]
