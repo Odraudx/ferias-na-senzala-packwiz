@@ -60,10 +60,6 @@ file = "config/CoroUtil/General.toml"
 hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 
 [[files]]
-file = "config/DistantHorizons.toml"
-hash = "d1fc608a36590e2cf066c7311312e2225c6fed740153c4379006b7fb32b43969"
-
-[[files]]
 file = "config/EndRemastered-Fabric/Eyes/black_eye.json"
 hash = "0ce694b7842011f30705cbadc1140a105e15eabe5983dd62605d82e57fefd201"
 
