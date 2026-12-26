@@ -1,6 +1,6 @@
 name = "MakeUp - Ultra Fast | Shaders"
-filename = "MakeUp-UltraFast-9.6.zip"
-side = "both"
+filename = "shaderpacks/MakeUp-UltraFast-9.6.zip"
+side = "client"
 
 [download]
 hash-format = "sha1"
