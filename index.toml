@@ -24558,6 +24558,10 @@ file = "mods/EasyEmeraldTools-NeoForge-1.21.1-1.6.33.jar"
 hash = "a1e399c8e2fb6a4300cca74c1179afd56ba8cad5654e030846042bbd431f1e9d"
 
 [[files]]
+file = "mods/Iceberg-1.21.1-neoforge-1.3.3.jar"
+hash = "1eac4b5a560a6d094e2a8c82a1253577aa5437d5c34a57bd74571fb59abacc97"
+
+[[files]]
 file = "mods/Permutation-Project-1.0.0.jar"
 hash = "1d8a642db7cc0ed866fcc7e45081c706f151de82cc3add9c8fc5749c6a670da5"
 
@@ -25724,11 +25728,6 @@ hash = "ca565900b51b895c5fd482ef464ae8b658b9486c40289b7eeca5ac8094e677b2"
 metafile = true
 
 [[files]]
-file = "mods/iceberg.pw.toml"
-hash = "dbc34ada7af1fe08105d440312f544dc1fc0ef2032ef8bc0adda9f0e9c4fb067"
-metafile = true
-
-[[files]]
 file = "mods/illager-warship.pw.toml"
 hash = "9c29704cb4b162b8dc6a0fa8bdeddcb250a5029d7ab85467445dffb9156c484c"
 metafile = true
@@ -26836,14 +26835,12 @@ hash = "795add4311193a40605f4664f0f165630715d8498d199850c792fe5d09ce53c1"
 metafile = true
 
 [[files]]
-file = "mods/sodium-extra.pw.toml"
-hash = "b9d2d9c361ac465b572b7f010fc4ef1f91ef168fbc8d2591317e951aa569ee29"
-metafile = true
+file = "mods/sodium-extra-neoforge-0.9.7-mc1.21.1.jar"
+hash = "87813933edd3779fbce43784e855f464586ae876d3984290a106eb11dbdf41b8"
 
 [[files]]
-file = "mods/sodium.pw.toml"
-hash = "3fc6fd4a464740bd6cfe89571517cfda837dbad69f0218ef1159b527b1be45d6"
-metafile = true
+file = "mods/sodium-neoforge-0.8.15-mc1.21.1.jar"
+hash = "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a"
 
 [[files]]
 file = "mods/sophisticated-backpacks-create-integration.pw.toml"
