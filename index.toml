@@ -25403,10 +25403,6 @@ hash = "e211e28f7325cb877ef9358ee05273c647d35ab661a329e91dff3e57af3799da"
 metafile = true
 
 [[files]]
-file = "mods/eureka-2.0-unofficial-neoforge-1.21.1-2.0.0.jar"
-hash = "5d002f8bd03ce4d9c56a244ff278f18f4050ad8b584f13b4496969d3a7e116f0"
-
-[[files]]
 file = "mods/everythingcopper.pw.toml"
 hash = "2b0d52b0adbcd5045f28fbc4cd6ef4a93608c9930dece7702362d712f54f2dfc"
 metafile = true
@@ -25943,6 +25939,10 @@ metafile = true
 file = "mods/konkrete.pw.toml"
 hash = "e8ad4c0b1a01858f6d653672472641f24aeacf7d6fb3b63a4358157312381a76"
 metafile = true
+
+[[files]]
+file = "mods/kotlinforforge-5.13.0-all.jar"
+hash = "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
 
 [[files]]
 file = "mods/kubejs-tweaks.pw.toml"
