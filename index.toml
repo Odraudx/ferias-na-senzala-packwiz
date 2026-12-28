@@ -5,21 +5,6 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "bsl-shaders.pw.toml"
-hash = "e223cb15aa45b9cfa1ab3fb633c0e093f6ff0183c9f66137ea4c4be1c786f649"
-metafile = true
-
-[[files]]
-file = "complementary-reimagined.pw.toml"
-hash = "5693f783325a7a11444e6b835c252a27a5c35442299a5dbb7339aeba6a707bdc"
-metafile = true
-
-[[files]]
-file = "complementary-unbound.pw.toml"
-hash = "003fcba0179531644b3d4d209200ac77db3739e8ffb37f73b14d10368f962509"
-metafile = true
-
-[[files]]
 file = "config/.puzzle_cache/mojangstudios.png"
 hash = "27d2a588a33e94aff8cea4ea6090509ab3e10640f980e63dfd317c6b0dcd30df"
 
@@ -24558,11 +24543,6 @@ hash = "fd64d18afd9813346acf3c2be3a19cc553edb3c480c3683fda80fe324687bd6a"
 [[files]]
 file = "libraries-integratedscripting/xz-25.2.4.jar"
 hash = "47e18d6524be9e2eee5dbd947e2cc8ff74ffdc68a9f5cc2b7c461e4030bc1976"
-
-[[files]]
-file = "makeup-ultra-fast-shader.pw.toml"
-hash = "cce5a3243db433534b1f7c65d1087e03ab2f73c9bf8ebd75603878732f038531"
-metafile = true
 
 [[files]]
 file = "mods/3d-skin-layers.pw.toml"
