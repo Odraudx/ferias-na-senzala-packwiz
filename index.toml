@@ -25403,6 +25403,10 @@ hash = "e211e28f7325cb877ef9358ee05273c647d35ab661a329e91dff3e57af3799da"
 metafile = true
 
 [[files]]
+file = "mods/eureka-2.0-unofficial-neoforge-1.21.1-2.0.0.jar"
+hash = "5d002f8bd03ce4d9c56a244ff278f18f4050ad8b584f13b4496969d3a7e116f0"
+
+[[files]]
 file = "mods/everythingcopper.pw.toml"
 hash = "2b0d52b0adbcd5045f28fbc4cd6ef4a93608c9930dece7702362d712f54f2dfc"
 metafile = true
@@ -25944,6 +25948,10 @@ metafile = true
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "1506a3d749a45bc760b3ad57ef1fbb959f0c166b6d1d4955114fd66db7a4855d"
 metafile = true
+
+[[files]]
+file = "mods/kotlinforforge-5.13.0-all.jar"
+hash = "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
 
 [[files]]
 file = "mods/kubejs-tweaks.pw.toml"
@@ -27102,6 +27110,10 @@ metafile = true
 file = "mods/valhelsia-core.pw.toml"
 hash = "c00a6ef6f5e855b3144ad48f5df41d05150c5d11cecd558704f9b827b756300d"
 metafile = true
+
+[[files]]
+file = "mods/valkyrien-skies-2.0-unofficial-neoforge-1.21.1-2.0.0.jar"
+hash = "94374a55eaf8baa61168e456d0c2436045f83714b7f5bd55b8643a27c3d8f9d9"
 
 [[files]]
 file = "mods/vampire_spells_addon-neoforge-1.21.1-0.0.10.jar"
