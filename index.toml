@@ -24562,10 +24562,6 @@ file = "mods/Iceberg-1.21.1-neoforge-1.3.3.jar"
 hash = "1eac4b5a560a6d094e2a8c82a1253577aa5437d5c34a57bd74571fb59abacc97"
 
 [[files]]
-file = "mods/Permutation-Project-1.0.0.jar"
-hash = "1d8a642db7cc0ed866fcc7e45081c706f151de82cc3add9c8fc5749c6a670da5"
-
-[[files]]
 file = "mods/Quark-4.1-488.jar"
 hash = "f693092c4bc54e8ef427ff98f93926fd85875e45d2697b9db7c45f551ae24feb"
 
@@ -26453,6 +26449,10 @@ metafile = true
 file = "mods/patchouli.pw.toml"
 hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
 metafile = true
+
+[[files]]
+file = "mods/permutation-1.1.0.jar"
+hash = "698ec29f60941e170417415102d5024f9fef92d951b227c166b00b1cbe536d26"
 
 [[files]]
 file = "mods/pipez.pw.toml"
