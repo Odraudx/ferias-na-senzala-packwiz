@@ -24562,6 +24562,10 @@ file = "mods/Iceberg-1.21.1-neoforge-1.3.3.jar"
 hash = "1eac4b5a560a6d094e2a8c82a1253577aa5437d5c34a57bd74571fb59abacc97"
 
 [[files]]
+file = "mods/Permutation-Project-1.2.0.jar"
+hash = "78a9c6915220f76b0e563fe863e39bcfa329a4533f8bff9c628cc06138ec90cb"
+
+[[files]]
 file = "mods/Quark-4.1-488.jar"
 hash = "f693092c4bc54e8ef427ff98f93926fd85875e45d2697b9db7c45f551ae24feb"
 
@@ -26450,10 +26454,6 @@ hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
 metafile = true
 
 [[files]]
-file = "mods/permutation-1.1.0.jar"
-hash = "698ec29f60941e170417415102d5024f9fef92d951b227c166b00b1cbe536d26"
-
-[[files]]
 file = "mods/pipez.pw.toml"
 hash = "3c4fbbd6d5cfcb5ac1faaf56fc85ae79194f3c0155013afc39e4fed20a3812c1"
 metafile = true
@@ -27101,6 +27101,10 @@ metafile = true
 file = "mods/valhelsia-core.pw.toml"
 hash = "c00a6ef6f5e855b3144ad48f5df41d05150c5d11cecd558704f9b827b756300d"
 metafile = true
+
+[[files]]
+file = "mods/vampire-target-fix-1.0.3+1.21.1.jar"
+hash = "f9faf42a5d63678e133ef962d5792e4f16baa7d4dc70c631f24ba0f8dcd4902b"
 
 [[files]]
 file = "mods/vampire_spells_addon-neoforge-1.21.1-0.0.10.jar"
