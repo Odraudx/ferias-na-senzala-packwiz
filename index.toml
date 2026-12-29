@@ -26450,8 +26450,8 @@ hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
 metafile = true
 
 [[files]]
-file = "mods/permutation-1.3.0.jar"
-hash = "2fe6bc43a1ee0ecd4dba628bcd95c1efcb773003dfc42d5cdb514a467cc5e1a3"
+file = "mods/permutation-1.3.1-sources.jar"
+hash = "c1576476d2f1f59c23ca009ad6cdbaeb2a508d978c0335a8b3b28cc10b911ad7"
 
 [[files]]
 file = "mods/pipez.pw.toml"
