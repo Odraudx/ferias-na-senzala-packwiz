@@ -27111,6 +27111,10 @@ file = "mods/vampire_spells_addon-neoforge-1.21.1-0.0.10.jar"
 hash = "7fece3275e2e084d97493ed0c2679b3e46f91bb0153b685a2e1256ae6caea9b8"
 
 [[files]]
+file = "mods/vampirism-sanctification-1.0.0.jar"
+hash = "e0268ecd2373a0af4ed412db06761f435d107c8791841e3671c67dd6ccee5f61"
+
+[[files]]
 file = "mods/vampirism_integrations-1.21.1-1.10.2.jar"
 hash = "a0694186c5c0bb56084e90452adc16f18a8f735029a76510a91d8f5967848706"
 
