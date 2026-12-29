@@ -30873,752 +30873,744 @@ file = "kubejs/assets/keybindspurger/lang/pt_br.json"
 hash = "0083d2e6a5ae18c73bd16ab9ec3504d0c697d4bd65db3135252b66e1472031c5"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/blockstates/air_essence_block.json"
+file = "kubejs/assets/kubejs/blockstates/air_essence_block.json"
 hash = "57fb774797702351ddfaba9d9f51a388626c2dd22367b5972f3d3e796c48b7e1"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/blockstates/blaze_block.json"
+file = "kubejs/assets/kubejs/blockstates/blaze_block.json"
 hash = "b7d020102f80ec4652f4ddad322b8408cd8eee6d7cd163336b87d5fa376d8d12"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/blockstates/blaze_powder_block.json"
+file = "kubejs/assets/kubejs/blockstates/blaze_powder_block.json"
 hash = "14252c4c743dafa9bc748fd6283cc08fe3af6134221f53fcb9aeec78ad6f0655"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/blockstates/earth_essence_block.json"
+file = "kubejs/assets/kubejs/blockstates/earth_essence_block.json"
 hash = "b8b04ee1754db3d72157fe25dcbe2c25cfabc7b1bb282164aea6b2895be35dfe"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/blockstates/fire_essence_block.json"
+file = "kubejs/assets/kubejs/blockstates/fire_essence_block.json"
 hash = "b7166da64254e7d9aa49a1a438bfe79693bcfa23956d9b0db592185599a1d483"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/blockstates/magical_soil.json"
+file = "kubejs/assets/kubejs/blockstates/magical_soil.json"
 hash = "c9cffd01a2dea78eb610b1d66ac7ffd9b483bebed298b78520a88a8b80f6d1a6"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/blockstates/pink_slime_block.json"
+file = "kubejs/assets/kubejs/blockstates/pink_slime_block.json"
 hash = "900d9f9555d85a2672dde6fc3c0e8e59b72a914a51191c8a075b127574e08553"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/blockstates/water_essence_block.json"
+file = "kubejs/assets/kubejs/blockstates/water_essence_block.json"
 hash = "7763d962c9757c3ded4d8164a5ee008719b08a53055d9bf1faa62bdf1b15097b"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/lang/en_us.json"
+file = "kubejs/assets/kubejs/lang/en_us.json"
 hash = "c5a146d2624b92b6fd83def501df9e973598b1e8c8db59a4fe4ed9f1c57bb9ff"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/lang/ja_jp.json"
+file = "kubejs/assets/kubejs/lang/ja_jp.json"
 hash = "e50488599bfa021b38e5a1645e3e016e0b651ab55a9f8b08b8266f5422fddef4"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/lang/pt_br.json"
+file = "kubejs/assets/kubejs/lang/pt_br.json"
 hash = "10bbe90586757a7774a828cf6aeafcab99ed4531a269f611967b73ed96084c68"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/lang/zh_cn.json"
+file = "kubejs/assets/kubejs/lang/zh_cn.json"
 hash = "f7ff9e54c216bde199657153adaf10962d6ab7cc1b0e085d365c2284d2547c11"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/air_essence_block.json"
+file = "kubejs/assets/kubejs/models/block/air_essence_block.json"
 hash = "19bdb3f1217aaaba4cb2c5f97aa4d2238edd196f3d8b31cffbde062c904c4d5d"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/blaze_block.json"
+file = "kubejs/assets/kubejs/models/block/blaze_block.json"
 hash = "acc02baba34f2d1ff14e95210cbbd40209a819fd0e8318cec192cba7040d43a3"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/blaze_powder_block.json"
+file = "kubejs/assets/kubejs/models/block/blaze_powder_block.json"
 hash = "afff20c6bf66f277d706c7adf86c643acc5891fe4469f30d0f6c84a77a9555d8"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/ancient_stone_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/ancient_stone_cell.json"
 hash = "3f011659f9b2eff941cc17a46e0f5c17f7a15f3e40741f5809f16a8f286541d7"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/andesite_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/andesite_cell.json"
 hash = "3216effbb0bd6ef532266a828bb61b05fd98567a84089d7171510113a9865f91"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/basalt_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/basalt_cell.json"
 hash = "4bbe6c0f4167022f471007d50f1b52070fba67d0c3cd8297823cdd1cb68a8a86"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/black_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/black_cell.json"
 hash = "26c83985235f8b357a38f887dc7c8b34195e1c8b18891129c0c64454195eedc7"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/blackstone_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/blackstone_cell.json"
 hash = "ee8922fee064749176ca423cbb567a619ae333099428cd854342e15601aab258"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/blue_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/blue_cell.json"
 hash = "dbfdc213c065f04f86cbac1ef0a31769b0e147b0244bae22837b12681a7b3b10"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/brown_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/brown_cell.json"
 hash = "fe7209dff4f9af349673f306ecad35cd2632256a322fc1d1378ca897263cd260"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/calcite_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/calcite_cell.json"
 hash = "ba8d6ff45dfe816ea19dc44c10eb579c51d59ca83a55d7c9fa905cb99fd4b197"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/clay_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/clay_cell.json"
 hash = "bc7034726a09217692b8a69305b2e8a7698c86a5b02611d902afdd17d9e48547"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/cobbled_deepslate_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/cobbled_deepslate_cell.json"
 hash = "5bbae71a90bb130d9c15d5458e4b8a94c1f6060fe09478e45a21c06250eebc5f"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/cyan_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/cyan_cell.json"
 hash = "8d1b215242aee48484d8b1ef5eed1fa116ab1cfcd55061bde9ec925cb3711187"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/diorite_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/diorite_cell.json"
 hash = "b4c2aa3676d2f611981ab217e5959d87d458bb5a0ed21b016450d859a6ed0c0c"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/dirt_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/dirt_cell.json"
 hash = "1e81826c5ba5a270777b84c7cadcd0f302733e70bfec145280c0875d70cd7067"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/end_stone_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/end_stone_cell.json"
 hash = "b4044738d37730bccd94a5a85e836e9a9903a15545b04f0dc059090be534690f"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/granite_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/granite_cell.json"
 hash = "e54b94e8c970b15b3353a9f33140c17d357561829d17ece2cafbb9c939b1c165"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/gravel_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/gravel_cell.json"
 hash = "93ce35f6695f75d3bd27fe905d37c783ec459c078211bcfaf29fc2d767cbe1f1"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/gray_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/gray_cell.json"
 hash = "b38380055997a63f9f156e365f3c7bb7a6b6df4983f7b412331738b38c083fbc"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/green_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/green_cell.json"
 hash = "403afbb0b7c90021f9035da96bbc56ef2eab3196fca587f5f1899ab573476516"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/kivi_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/kivi_cell.json"
 hash = "1b954d94d120990c47ed2b763ca2cfe2c491a13598481c057a273b9ad2477da9"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/lava_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/lava_cell.json"
 hash = "c0a1c153842b1e63e0410a2cb34cb33bab66a1216cb6d779de43483f355a02c9"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/light_blue_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/light_blue_cell.json"
 hash = "04eb19573750ea3f4dfa3d1834a107ac4803877bd27401923378f0d508a785b7"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/light_gray_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/light_gray_cell.json"
 hash = "e84154f520c6b6e9a3f38bc9bfca79664ba9429285f356f0077c350dc2aaa0c2"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/lime_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/lime_cell.json"
 hash = "40b8f3d4851ad555ebc3443f72b65447ca697e7fe0caca8354833f2e136e5244"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/magenta_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/magenta_cell.json"
 hash = "a9b5b88c78eae3ec6752ef2b63866706acf13ab926f72b7630d5c5771695e671"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/moss_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/moss_cell.json"
 hash = "0a38c56d564c3d5981e3d4bb31438e1a2e08d0d3f7d9468487d7cb0d0447e3c0"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/netherrack_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/netherrack_cell.json"
 hash = "440abfc6dc5c4134a2f714fbc2145829a565ed71441b14940a303228d71d3601"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/orange_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/orange_cell.json"
 hash = "05e6469748120cd98a8b7cb301092896e927a828edb517407e2af9fe71295b1e"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/pink_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/pink_cell.json"
 hash = "67d40ec6be034c789ae89a6a8d225f1c2462f5b18f3f848726e0b7dabb3efa55"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/purple_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/purple_cell.json"
 hash = "58582ab3de3bb43549ab46483970e6d1231b9aa71f623fd91a58ad30d59a2397"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/red_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/red_cell.json"
 hash = "2eb4f4deea4c315ee705eb7eec64d4e12382e8866b15f0c0397629db36f2fe08"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/red_sand_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/red_sand_cell.json"
 hash = "d50abf5b0167b7e77562e46331e9ab776db71e1eb4ddb2906d194f9c351050ae"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/sand_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/sand_cell.json"
 hash = "d5edca647782f61f94d629b0a57752b65221eec3122fa1aab7e9a6893c702a43"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/sky_stone_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/sky_stone_cell.json"
 hash = "9e1549853d1b905314646943eced0348db3538156f3f6ba011dcf9b0a3bee46e"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/soul_sand_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/soul_sand_cell.json"
 hash = "f9b2147ccefa2096286b7c8c8c7e7fd7b24c4187754644f9b9af99cc2869625c"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/tuff_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/tuff_cell.json"
 hash = "4180a5c099a5b7dcda009f2158872b335e081c8303ccd0a76bbd16470f4f3483"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/white_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/white_cell.json"
 hash = "f2ffbd7ff1e6f035ddabe9f1098ec692c794f79c4c9dee959cbf22f8c0fd8adb"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/drive/yellow_cell.json"
+file = "kubejs/assets/kubejs/models/block/drive/yellow_cell.json"
 hash = "2e6e311cb5e920547d26e130acf5acdd197a85a31a9be6af491aaf64c70469ed"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/earth_essence_block.json"
+file = "kubejs/assets/kubejs/models/block/earth_essence_block.json"
 hash = "fd263f961ab21d660b2b3eb766518170e5b767121f3680e6671653601b193ec0"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/fire_essence_block.json"
+file = "kubejs/assets/kubejs/models/block/fire_essence_block.json"
 hash = "35847782218b5a2c9653a3310bdb81054bc8fa88eaf25dbad4461d4230dc6af9"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/magical_soil.json"
+file = "kubejs/assets/kubejs/models/block/magical_soil.json"
 hash = "07bff0551f47d0dce828f8f41c0b2e81f2eeb2e447acacbc3a4fc4d7b718462d"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/saltpeter_block.json"
+file = "kubejs/assets/kubejs/models/block/saltpeter_block.json"
 hash = "b3980e3ff75bb0337a9ef9098628c630c8961ea049f4300372924a9cfe01f1c9"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/models/block/water_essence_block.json"
+file = "kubejs/assets/kubejs/models/block/water_essence_block.json"
 hash = "7b2cd73fb5daa8ef76f7fe2aa5e46acaa44921e85de2cc3bc22c4eab80f62b7f"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/ponder/fission_logic.nbt"
+file = "kubejs/assets/kubejs/ponder/fission_logic.nbt"
 hash = "5b37c786ed01f46c06bf10e1476cdaac5edf2c6789691139a5c5a1ef90be9e89"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/ponder/fission_logic_example.nbt"
+file = "kubejs/assets/kubejs/ponder/fission_logic_example.nbt"
 hash = "e088ad25408442573d4be7a5e5c1c342606ca40ca58265b6aa63141a104339f7"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/ponder/fission_mek.nbt"
+file = "kubejs/assets/kubejs/ponder/fission_mek.nbt"
 hash = "37bd313441e2abc38cf1c3267326bd28a2e78711780e1a02168cb08bd339b38b"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/ponder/fusion_activation.nbt"
+file = "kubejs/assets/kubejs/ponder/fusion_activation.nbt"
 hash = "3e27a808d68d0556d352a986edd260546aae75fad67e137e7348bff0885b45ed"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/ponder/fusion_mek.nbt"
+file = "kubejs/assets/kubejs/ponder/fusion_mek.nbt"
 hash = "8d06ec1200f31762da945b11d68d7a1aa1b0a48d2df4bb5e33deaf8f5d26d025"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/ponder/induction_matrix.nbt"
+file = "kubejs/assets/kubejs/ponder/induction_matrix.nbt"
 hash = "d35cc0d7ae007761f5fcc9c990776bc5e2bc1203ba2e07928358890ef61391ee"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/ponder/reactor.nbt"
+file = "kubejs/assets/kubejs/ponder/reactor.nbt"
 hash = "b4ae37d6f2c9664e59f09e23b8d6e15598d543c892ba4ea679dbd391bc20f52e"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/ponder/sps.nbt"
+file = "kubejs/assets/kubejs/ponder/sps.nbt"
 hash = "8bbfef8db9364fb874859ad62355a34cd61b9af1d9b223f14ff2af12b8d66e14"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/ponder/turbine_mek.nbt"
+file = "kubejs/assets/kubejs/ponder/turbine_mek.nbt"
 hash = "db260149b77ba74370499e28c922aeb6d2fbfcf8313e3d3b9772fd6672fe05e8"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/air_essence_block.png"
+file = "kubejs/assets/kubejs/textures/block/air_essence_block.png"
 hash = "68374d76d89648d3a499b141cad9a516f089bec8f3f8d501bc10b3c4f4d05301"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/blaze_block.png"
+file = "kubejs/assets/kubejs/textures/block/blaze_block.png"
 hash = "66ba1057c5c233da9340ef089f12a1234254d3b0c99c9274a7556dd8ef455290"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/blaze_block_top.png"
+file = "kubejs/assets/kubejs/textures/block/blaze_block_top.png"
 hash = "2e252a0416cfec398f5a29ed0728fdca61495e978c726c2ec11fab22bd65ca76"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/blaze_powder_block.png"
+file = "kubejs/assets/kubejs/textures/block/blaze_powder_block.png"
 hash = "eb807dccc82e0b580746d5e1e0fa9a58f0bee2d8540e21e66b43c5150e9e9915"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/ancient_stone_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/ancient_stone_cell.png"
 hash = "1c880939b63a8d5771ee3fd92df66af643e213c95d0265b5fee9d0adfef362d4"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/andesite_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/andesite_cell.png"
 hash = "4c85d1307ca72e9929910f94a67870a788799d2fd6cabe41d834fb0c702a4232"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/basalt_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/basalt_cell.png"
 hash = "9f6f4e5079d67f9b15b7cad09a4cf07bb9bcdbc560741292cc37ede66354d2c3"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/black_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/black_cell.png"
 hash = "d267a3c7ca3bde245aaabbf8ee2cc933450fa04cd906f1655eaecda6c0d65b19"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/blackstone_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/blackstone_cell.png"
 hash = "44317ab9a8aa8c8b4cce97c384a6d16a869179ae7c5d53e58f7f345e0d0f9548"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/blue_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/blue_cell.png"
 hash = "1be61f1210dd5af234040a32e34094b67e7db53ff9397743aeff2e6fd004ca2b"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/brown_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/brown_cell.png"
 hash = "baedd0e03d7e3914c400ea07a0a652f6c7190302f3ac72a69748bfca96af1935"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/calcite_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/calcite_cell.png"
 hash = "98af7f168519ef41ed22edca6fed4e928c3217e17a68a420b6566f3578edcff2"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/clay_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/clay_cell.png"
 hash = "513b0f9e6399d07baffb6b6d2d70480ccbd4a321d583c964c42e4116e5186568"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/cobbled_deepslate_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/cobbled_deepslate_cell.png"
 hash = "181d73f6299091b414b7a12ec568470c288dc3d376ee64a64b87c2140da0c50d"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/cyan_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/cyan_cell.png"
 hash = "6b667a1435e82406131567950c5fed062823e6e0c92aaa2e90909cb4bbe76fef"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/diorite_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/diorite_cell.png"
 hash = "010b0b304ae3de4d1cba900342e0950c4ec0891010d63580ba8ad5f9fbb74a8f"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/dirt_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/dirt_cell.png"
 hash = "64950a8f7c036def6664a636980d3c58324667e71991aafe25b041347217a58e"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/end_stone_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/end_stone_cell.png"
 hash = "e257aede94c2326d3cf9cdb4c275aed898fc3e772efce29cbffdb24d57be1cff"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/granite_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/granite_cell.png"
 hash = "b8cc4c91203958b5ab96e06ad6c7988adde6106ce679d49c60974771e360f4e8"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/gravel_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/gravel_cell.png"
 hash = "866da5003e6a367e7aa9a093ae91a02e13a70b391928a89bf865d62b242fad19"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/gray_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/gray_cell.png"
 hash = "c7a166b7d94bd7e417ad168f9e4fc23737573c378fa65964e619ff5d0eee2ff5"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/green_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/green_cell.png"
 hash = "e6303b1d4065623cba64df73a3cbc06bf790d5eb3ddb995be32eaafaea657141"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/kivi_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/kivi_cell.png"
 hash = "dd62ae0d9e2b7ff1134cdcc127bb2921039a20164655cb0c52fc6cebf781ad92"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/lava_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/lava_cell.png"
 hash = "d16b35f3541da14074aefb6d5d060b670a2379dd90d9b8f27bdfe911fcf39728"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/light_blue_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/light_blue_cell.png"
 hash = "49941822b17f85e6bbb6aa88f14396ef569b88f8026d1cd83140da2244a992ed"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/light_gray_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/light_gray_cell.png"
 hash = "05fbd852cfefbd7f6dd83f099fc32bfab4582d19b9830963cfe3ec112ed4ecb3"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/lime_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/lime_cell.png"
 hash = "10e29e0857f03d8eedee811050efb5152945daff14ca2bf1cf2a8e476c4be9ea"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/magenta_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/magenta_cell.png"
 hash = "c3cf9fc99ffcc80a48a80a80717dc29279ed400c1b5f5913428031a453655151"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/moss_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/moss_cell.png"
 hash = "7df63ed6134672d02b1a3a63e59983f88551c72b6c0383c9d93dd51bf861f007"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/netherrack_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/netherrack_cell.png"
 hash = "e541c477aca3c1c16de7a8ab4bb8aa7d1a7b1bf951343a357db8f852cf6a3919"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/orange_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/orange_cell.png"
 hash = "5ad3b25ca36081e80b5cfa7a956e2960d583b9ffd30c2da6f48418d99e379c8f"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/pink_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/pink_cell.png"
 hash = "d65beda60fed9fe0af2b2ec8ccfa0bf1cec0298495ee67d60dc741844a72dfb1"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/purple_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/purple_cell.png"
 hash = "a4cbdabc97989aee20a2ea2594887e3771d0120d10b80690405cf440789a4cc3"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/red_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/red_cell.png"
 hash = "57adc4fdbab994a3aa40e8846d6e9a7cbb91e81797d03009f2776910ca6b3ee1"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/red_sand_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/red_sand_cell.png"
 hash = "8b0bd37748c592bea4601796f19e46a34f1b7c84ca5f2629c1d2f87fbecea407"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/sand_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/sand_cell.png"
 hash = "20b60549c13485382f3f09242abd2af306ef2320fa86092c5ff11f8367f07af3"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/sky_stone_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/sky_stone_cell.png"
 hash = "9f08936edc9acc55f6ac43310dda750b379aff9cc8838c0e65813cca73fdd710"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/soul_sand_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/soul_sand_cell.png"
 hash = "aa33c0debeacb0699fe2180358b3b66322ebf1492793447b8a07dbf0bafbd782"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/tuff_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/tuff_cell.png"
 hash = "6b0c6a5183a15839c370ee1433e650eb11bc998aa1324de0b00880f36937c535"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/white_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/white_cell.png"
 hash = "fc46b8987ca667d5184d4e7decea06416fc942e3c79819a299c0583c64813400"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/drive/yellow_cell.png"
+file = "kubejs/assets/kubejs/textures/block/drive/yellow_cell.png"
 hash = "8467918bee496f78a6403a8a359b0445e79f6b6322c6ac67f425add677d3896f"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/earth_essence_block.png"
+file = "kubejs/assets/kubejs/textures/block/earth_essence_block.png"
 hash = "f3e8bd25a9ba242e829188a7ef0fd790f2f33778c4ea9909b18e2376e2044639"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/fire_essence_block.png"
+file = "kubejs/assets/kubejs/textures/block/fire_essence_block.png"
 hash = "e18dff53c3c30c6bae287d87dfb898638715f2b99d7f50a4dce2ea93c840ac61"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/magical_soil_side.png"
+file = "kubejs/assets/kubejs/textures/block/magical_soil_side.png"
 hash = "04a566a6594ad7c50310bf087f94a0ba2ccebbc7e6af5be749f5dce63ca402db"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/magical_soil_side.png.mcmeta"
+file = "kubejs/assets/kubejs/textures/block/magical_soil_side.png.mcmeta"
 hash = "0c6d0bc3fd0b9aa6f2cb34ced31dfe31d0b72da0a17b40ce1aa3c85bfca33d6a"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/magical_soil_top.png"
+file = "kubejs/assets/kubejs/textures/block/magical_soil_top.png"
 hash = "8fe4f663da8ad9793b0c96d92b040f32a109456c5afb8525af5ef268a27f10fb"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/magical_soil_top.png.mcmeta"
+file = "kubejs/assets/kubejs/textures/block/magical_soil_top.png.mcmeta"
 hash = "d71b07f42895163f19d9da975ea27c535d67e7320bfa4a2692e8e139c88af1a4"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/saltpeter_block.png"
+file = "kubejs/assets/kubejs/textures/block/saltpeter_block.png"
 hash = "79f4cac5f66d656afa29d329327381f4f1d996dc9dcbe43a9cfa5ffeb2f10491"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/block/water_essence_block.png"
+file = "kubejs/assets/kubejs/textures/block/water_essence_block.png"
 hash = "c107be4431eed2e9b250fd7eb86ada7927e8e327dca20c8205bef4a949b4a42b"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/allthemodium_beam_package.png"
+file = "kubejs/assets/kubejs/textures/item/allthemodium_beam_package.png"
 hash = "36287fabe1336cffca10a3c053e07e275fe32af2a24d0766517257275415009b"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/allthemodium_bolt.png"
+file = "kubejs/assets/kubejs/textures/item/allthemodium_bolt.png"
 hash = "2567bf2b5371f99609ce3726183fe4ec40036b9091eca9c8fbad5b11f5734e3c"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/allthemodium_curved_plate.png"
+file = "kubejs/assets/kubejs/textures/item/allthemodium_curved_plate.png"
 hash = "5fc01f52f7ca3b6b6cec1b3083044473991ba0bbded831efc678c339b9afcf80"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/allthemodium_drill.png"
+file = "kubejs/assets/kubejs/textures/item/allthemodium_drill.png"
 hash = "3b693c0b5ce875143d30622e79ae7069f0c0013dfc086606a354524f3e6452ad"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/allthemodium_drill_head.png"
+file = "kubejs/assets/kubejs/textures/item/allthemodium_drill_head.png"
 hash = "5e1e14829137e16378bca592459834599544474d5695de847fcb4c10a42b1533"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/allthemodium_solar_sail_package.png"
+file = "kubejs/assets/kubejs/textures/item/allthemodium_solar_sail_package.png"
 hash = "0cf255806c0f16020284624b547a4af90aab036bcaa8bf174ba2af947f9dec89"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/ancient_stone_cell.png"
+file = "kubejs/assets/kubejs/textures/item/ancient_stone_cell.png"
 hash = "7ad8b0a946d49ae04388c250abe75cf5811199bea742a87907d0c317bca7efe5"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/andesite_cell.png"
+file = "kubejs/assets/kubejs/textures/item/andesite_cell.png"
 hash = "0af58414cf318e69bf3170eefeb427441658e7f571a739dcfd72ca7d39c5419c"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/atm_star_shard_1.png"
+file = "kubejs/assets/kubejs/textures/item/atm_star_shard_1.png"
 hash = "a12f95f22e4ccce3cc1fbe92cc1507f95da203f42f8e472e22ad891eba8bef3d"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/atm_star_shard_2.png"
+file = "kubejs/assets/kubejs/textures/item/atm_star_shard_2.png"
 hash = "c5fc15a26cfed7d2425c498bd2bd1ea4924c854723c205bfa2103e724effb4cd"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/atm_star_shard_3.png"
+file = "kubejs/assets/kubejs/textures/item/atm_star_shard_3.png"
 hash = "68ff8267d51fb27ddb8e88677a252b293304e21e892d46bdb74b543b7a684507"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/atm_star_shard_4.png"
+file = "kubejs/assets/kubejs/textures/item/atm_star_shard_4.png"
 hash = "7addcf98130f7782c3d0f20e9241ba9ebf610a7c4da72ca86446bd17d51cb5ed"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/atm_star_shard_5.png"
+file = "kubejs/assets/kubejs/textures/item/atm_star_shard_5.png"
 hash = "5fe49e404d0ccb7f17b8f41ed22a094b2263fadb9b37b348177e0e8ac4024d32"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/basalt_cell.png"
+file = "kubejs/assets/kubejs/textures/item/basalt_cell.png"
 hash = "16c689ac3faa91ad7cef062ab81ba4582707c859bcdc25ecc1a36cec163e41dc"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/base_powder.png"
+file = "kubejs/assets/kubejs/textures/item/base_powder.png"
 hash = "dff4fefca611a82a271339d05bf843ceff4ab2780715219939ce82744e9470d0"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/black_cell.png"
+file = "kubejs/assets/kubejs/textures/item/black_cell.png"
 hash = "94ea0acde163a6ce3cca0cb00e86e50c719f4ccb321a4c2d3a5841a641651fcf"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/blackstone_cell.png"
+file = "kubejs/assets/kubejs/textures/item/blackstone_cell.png"
 hash = "6b478366ade1c2ccabc24fc283b7b388a6efea2b878aefcba548a6f389b84ab8"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/blue_cell.png"
+file = "kubejs/assets/kubejs/textures/item/blue_cell.png"
 hash = "b4fd8d7b14f0612035e22ad7b45d5c3a6fc0217cf476146959c319e0aa28631a"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/brown_cell.png"
+file = "kubejs/assets/kubejs/textures/item/brown_cell.png"
 hash = "4aa8fa9cf2eacc4ca6898360274f2d25c475d3dc9d04b1d831526fb6b474011f"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/calcinated_base.png"
+file = "kubejs/assets/kubejs/textures/item/calcinated_base.png"
 hash = "b7d339d2282af9ffbe0a18368c61720ee94641511e9cc0415c70909be8657315"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/calcite_cell.png"
+file = "kubejs/assets/kubejs/textures/item/calcite_cell.png"
 hash = "4dfa5c90b21ed29e71808098823a8bd8f7a3677d4c6ff522dfa24b396a7a5650"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/clay_cell.png"
+file = "kubejs/assets/kubejs/textures/item/clay_cell.png"
 hash = "43e4cb32d7c00149e2606048aa0c8b35180791617c63d98ed3bfe32d56e49037"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/cobbled_deepslate_cell.png"
+file = "kubejs/assets/kubejs/textures/item/cobbled_deepslate_cell.png"
 hash = "3895611f7659e0e33a643bddc87bd6da8bf0ab05502d7b4e2a36d0de7a743bc9"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/cyan_cell.png"
+file = "kubejs/assets/kubejs/textures/item/cyan_cell.png"
 hash = "7e49d6ab234ca2c37c42ef6e5a6cb367b2ec03e8302af060646bd2b38a07fb86"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/diorite_cell.png"
+file = "kubejs/assets/kubejs/textures/item/diorite_cell.png"
 hash = "d8c730d77db7fc1ed73bd9dab6510fc564f5b01108c5ff21be76eb642d8e8251"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/dirt_cell.png"
+file = "kubejs/assets/kubejs/textures/item/dirt_cell.png"
 hash = "39ea029a512ab36d0dcff2cabddc529304969fc8c6dc85f9a02d23e9acdbb29a"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/end_stone_cell.png"
+file = "kubejs/assets/kubejs/textures/item/end_stone_cell.png"
 hash = "530b47d073976e5b306c4eb9dd0271710bebd8ade9aceb1981d312e10dd9ebbf"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/fire_eye.png"
+file = "kubejs/assets/kubejs/textures/item/fire_eye.png"
 hash = "00533986a79906703e405b94f0fea94b7804545058b3565bd61a6d9ed2c9bde4"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/fire_pearl.png"
+file = "kubejs/assets/kubejs/textures/item/fire_pearl.png"
 hash = "1235304ff6d4aee56c77a40c247ce3d571fb2fac5652c3260070cb4c56ef7f1f"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/granite_cell.png"
+file = "kubejs/assets/kubejs/textures/item/granite_cell.png"
 hash = "557e94ed6322579d3ef8a5dc4a0094732b3dde690ddc1b910a063993412c30ce"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/gravel_cell.png"
+file = "kubejs/assets/kubejs/textures/item/gravel_cell.png"
 hash = "92db8c7070a1e0133a88ba7d2f81995bfc4f97acc54462dbd1e14a99e5f7c283"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/gray_cell.png"
+file = "kubejs/assets/kubejs/textures/item/gray_cell.png"
 hash = "8c50cec6bfce46428254b3ae0c5a5029a293e56a95748343e656b2e29b3f31a9"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/green_cell.png"
+file = "kubejs/assets/kubejs/textures/item/green_cell.png"
 hash = "dc7e0587fd6d2727dbc742925ae12bbe1631ce1eff4ebb27d5cfec973da2c2bd"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/ice_eye.png"
+file = "kubejs/assets/kubejs/textures/item/ice_eye.png"
 hash = "0b22a43212f9bb5cfc6dce135a8efbfc5f8ad3dd4b2583b5deabce9e2bbbbd04"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/ice_pearl.png"
+file = "kubejs/assets/kubejs/textures/item/ice_pearl.png"
 hash = "d5fe25fcc3ea96abaf5b2bfaccba444da17497d417e7abaff40d93143b41adc8"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/kivi_cell.png"
+file = "kubejs/assets/kubejs/textures/item/kivi_cell.png"
 hash = "1ce2fd92219c0cefcef88e6270b978f12ce6b8962f69b2ebdfca8a45af6cedcf"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/lava_cell.png"
+file = "kubejs/assets/kubejs/textures/item/lava_cell.png"
 hash = "c9e3f0ce942485bdcc6e886fcdd33971bf2307d8e8880dd5c388ec0bf85be6f6"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/light_blue_cell.png"
+file = "kubejs/assets/kubejs/textures/item/light_blue_cell.png"
 hash = "7c47f97fca964c28908e8846100f8c8ccdbfe8cef001d9aa2b2c863e58e1586e"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/light_gray_cell.png"
+file = "kubejs/assets/kubejs/textures/item/light_gray_cell.png"
 hash = "ad5ccda5f0494ae0f85273d6839c8fd328fce50cae6126da262e0477a64816ba"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/lightning_eye.png"
+file = "kubejs/assets/kubejs/textures/item/lightning_eye.png"
 hash = "aa5f935dcf5610231e3e467d9e6b33b93b1393341d9dc0cf128c22e92dddc3b7"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/lightning_pearl.png"
+file = "kubejs/assets/kubejs/textures/item/lightning_pearl.png"
 hash = "3bed330e10ae65f99c39009818af611a14b0727dbe7affdb18b2f25af449bc05"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/lime_cell.png"
+file = "kubejs/assets/kubejs/textures/item/lime_cell.png"
 hash = "8d394757f4a3afe15a9d2091a8046f8a4cc5cfd030038d97135758dbf1a58a22"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/magenta_cell.png"
+file = "kubejs/assets/kubejs/textures/item/magenta_cell.png"
 hash = "eff8b73f05207c463e460fd318ca1f4363a55fb3514461d0eb48ee286d427ce0"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/moss_cell.png"
+file = "kubejs/assets/kubejs/textures/item/moss_cell.png"
 hash = "000aa527c67d6f4a67b1ba1b39c2be80143a3ed70a2f5fb4076013fd728326c5"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/netherrack_cell.png"
+file = "kubejs/assets/kubejs/textures/item/netherrack_cell.png"
 hash = "727cbb6c5eb839ef2f958741bf748aef2672f1e07fcf61fa4e8d3222b5404499"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/orange_cell.png"
+file = "kubejs/assets/kubejs/textures/item/orange_cell.png"
 hash = "a2f497d8cd969e3356eb7c75042a8902258ab84a775f392e8d9507d8687e2988"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/pink_cell.png"
+file = "kubejs/assets/kubejs/textures/item/pink_cell.png"
 hash = "8296638f82ccb597e5bf332eadc49a5d48033b6586ad044617ca220bc0847f87"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/purple_cell.png"
+file = "kubejs/assets/kubejs/textures/item/purple_cell.png"
 hash = "073648723c47b3bcfaea3bb27725c25ccc7ce02d168caa98cdaa8479d01bf3a9"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/red_cell.png"
+file = "kubejs/assets/kubejs/textures/item/red_cell.png"
 hash = "6a1f8bde78d23c45e77fba52b0cb843dfe8e9e12cca38aac6d5435b6d381ceab"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/red_sand_cell.png"
+file = "kubejs/assets/kubejs/textures/item/red_sand_cell.png"
 hash = "a3609dee7e49b4691f09575e1d95500862ccfc953d04d048ef8a537087d9b08b"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/sand_cell.png"
+file = "kubejs/assets/kubejs/textures/item/sand_cell.png"
 hash = "44594cf3193d4fb5713c245372d9c4336418e9e194b322c74abec5a323801154"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/silent_allthemodium_plate.png"
+file = "kubejs/assets/kubejs/textures/item/silent_allthemodium_plate.png"
 hash = "23b7f8378d92e3e51780a53071dac2ecc50827ac354fa93c9eeaebd285ca339b"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/silent_unobtainium_plate.png"
+file = "kubejs/assets/kubejs/textures/item/silent_unobtainium_plate.png"
 hash = "b1e3816a925b6ca8aeb9850f095ca8561582eb1b252ffdc36081cd81287fe51b"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/silent_vibranium_plate.png"
+file = "kubejs/assets/kubejs/textures/item/silent_vibranium_plate.png"
 hash = "1721d59e0be1affd93e403f2f93223deff7ac0b8c735234fc1f44c2828ee5293"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/sky_stone_cell.png"
+file = "kubejs/assets/kubejs/textures/item/sky_stone_cell.png"
 hash = "c0de679902c1da66dae9f76466775f79ed9ce311bc087cf722637ec1e06dcc1b"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/soul_sand_cell.png"
+file = "kubejs/assets/kubejs/textures/item/soul_sand_cell.png"
 hash = "6bdcd1b994e10a00d62d22a09f1faba5992597acb61517ceba2d3d370d0f1326"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/starlight_prediction.png"
+file = "kubejs/assets/kubejs/textures/item/starlight_prediction.png"
 hash = "a66b9f2c7736d8cbfbb52a7441c89577cb42a187391cc5b90950369641ac8563"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/superthermal_transference_coil.png"
+file = "kubejs/assets/kubejs/textures/item/superthermal_transference_coil.png"
 hash = "44fc7dcdad4a02843763dfb8918549a87d266fe976439206ee943e9598a71543"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/tuff_cell.png"
+file = "kubejs/assets/kubejs/textures/item/tuff_cell.png"
 hash = "e9f0a6f2c6dd2774b8e7729e8b91f613398c8404bc8cbaf36beb0ef8df149ba8"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/universal_press.png"
+file = "kubejs/assets/kubejs/textures/item/universal_press.png"
 hash = "1f8d9658d9e30ec514f4e623504bb8df42fa329c63b71f832613b6494fa2341e"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/unobtainium_bolt.png"
+file = "kubejs/assets/kubejs/textures/item/unobtainium_bolt.png"
 hash = "f1e4b9ec2970f50f6f239e8d6de2b7d064bfb01fb5a07bc9895b033268afcb75"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/unobtainium_curved_plate.png"
+file = "kubejs/assets/kubejs/textures/item/unobtainium_curved_plate.png"
 hash = "0f0b15f470a8d73dc8d98b06500d2743a9f0ad0e6e3f477635374462fac3b7db"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/unobtainium_drill.png"
+file = "kubejs/assets/kubejs/textures/item/unobtainium_drill.png"
 hash = "b2f78c69138995dfa0802c29ff3810d2ebea17d6699b44cb33bb40457c63eb6a"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/unobtainium_drill_head.png"
+file = "kubejs/assets/kubejs/textures/item/unobtainium_drill_head.png"
 hash = "03a29ff5a26039216a8fed140b6b2b224ea26bab3a1ae65e82e247369401a862"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/vibranium_bolt.png"
+file = "kubejs/assets/kubejs/textures/item/vibranium_bolt.png"
 hash = "0d53a044aeabe9ad35e49ec5ca0a86de27eb316389b6c98d44e58b7f6a4d549c"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/vibranium_curved_plate.png"
+file = "kubejs/assets/kubejs/textures/item/vibranium_curved_plate.png"
 hash = "c9c6b9aa538024df87942ca36e570bbcc7c13318d2b28656092dcc4b0d6ac925"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/vibranium_drill.png"
+file = "kubejs/assets/kubejs/textures/item/vibranium_drill.png"
 hash = "d53fedb34188d262ea3974062e6171a0678ba1e9bb931761d6758321ed2e36fc"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/vibranium_drill_head.png"
+file = "kubejs/assets/kubejs/textures/item/vibranium_drill_head.png"
 hash = "4a8f8e73a88a7a6e5a464bcbf0e19555a667595bc5f6555ac197238cf5339c2b"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/white_cell.png"
+file = "kubejs/assets/kubejs/textures/item/white_cell.png"
 hash = "aa14cdb8af2a22f5297e0061b962739eb6b86b6f37a3b9092a2a593e81cebf32"
 
 [[files]]
-file = "kubejs/assets/kubejs 1/textures/item/yellow_cell.png"
+file = "kubejs/assets/kubejs/textures/item/yellow_cell.png"
 hash = "e6579afb1192c474a8d6147d78ebd380bd8dabebe297b3be277fe0ea6bb7d677"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/block/example_block.png"
-hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/example_item.png"
-hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 
 [[files]]
 file = "kubejs/assets/kubejstweaks/lang/pt_br.json"
