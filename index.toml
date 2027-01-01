@@ -32841,6 +32841,10 @@ file = "kubejs/assets/zerocore/lang/pt_br.json"
 hash = "7482130091c92e3d9f54491e2f923a2aa04da796c3f555cc043aec79ae85a47f"
 
 [[files]]
+file = "kubejs/client_scripts/fds_resourcepacks_client.js"
+hash = "8abb39fe87128a76bef19d95da9e8ae8f5eed7b97b6d23a14a2bc719bfaae32a"
+
+[[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
